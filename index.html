@@ -317,6 +317,19 @@ select.zf{max-width:150px}
  .totop{width:48px;height:48px}
  .tkv{min-height:80px}.bk2{height:80px}
 }
+
+.track{cursor:pointer}
+a.go2{text-decoration:none;color:#fff}
+.bk2l{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px}
+.bk2l:hover img{outline:3px solid var(--red)}
+.bk2{aspect-ratio:.69;object-fit:cover}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin:28px 0 50px}
+.book{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px}
+.book:hover{border-color:var(--red)}.book .go2{align-self:center;margin-top:16px}
+.book img{width:min(220px,70%);aspect-ratio:.69;object-fit:cover;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.book .bn{font-size:28px;font-weight:700;color:var(--redd);margin-top:14px}.book .bf{font-size:20px;color:var(--mute)}
+.lic.cov img,.lci.book img,.shelf .cover{aspect-ratio:.69;object-fit:cover;height:auto}
+.lci.book img{height:auto}
 </style>
 </head>
 <body>
@@ -407,7 +420,7 @@ function gtLesson(L,book){
   if(p.type==='book')b=`<button class="show" type="button">Xem đáp án</button><div class="ans" hidden><table class="tbl"><tbody>${p.items.map(r=>`<tr><td>${r[0]}</td><td><div class="zh">${r[1]}</div>${r[2]?`<div class="py">${r[2]}</div>`:''}<div class="vi">${r[3]}</div></td></tr>`).join('')}</tbody></table></div>`;
   const m=p.title.match(/^Phần\s*(\d+)\s*·\s*([^—]+?)\s*(?:—\s*(.*))?$/)||[];
   return {c:'P'+(pi+1),s:m[2]?m[2].trim():(/SGK/.test(p.title)?'Đáp án SGK':p.title.split(' · ')[0]),t:p.title,h:`<p class="intro">${p.ins||''}</p>${b}`}});
- shell({id:'gt-'+book.key+'-'+L.id,ic:`<img src="assets/book-${book.key}.jpg" alt="">`,cover:1,back:'gt',backLabel:'Giáo trình HSK4',kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
+ shell({id:'gt-'+book.key+'-'+L.id,ic:`<img src="assets/book-${book.key}.jpg" alt="">`,cover:1,back:'gt-'+book.key,backLabel:book.name,kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
   secs:[{c:'T1',s:'Thẻ từ',t:'Thẻ từ vựng 生词卡',h:T1},{c:'T2',s:'Từ vựng & ví dụ',t:'Từ vựng & ví dụ 生词例句',h:T2},{c:'T3',s:'Ngữ pháp',t:'Ngữ pháp 语法',h:T3},...P]})}
 
 /* ---------- điều hướng trong bài ---------- */
@@ -487,15 +500,19 @@ function home(){const k=store.get('known',{}),dn=store.get('done',{});const L0=I
  app.innerHTML=`<div class="hero"><div class="wrap"><div style="opacity:.9">Chuẩn HSK 3.0 · cấp 4</div><div class="tgrid" aria-label="自学汉语"><span>自</span><span>学</span><span>汉</span><span>语</span></div><h1>Góc tự học tiếng Trung HSK4 của Linh</h1><div class="stats"><div class="stat"><b>${INDEX.length+nGt}</b>bài trên web</div><div class="stat"><b>${Object.keys(k).length}</b>thẻ đã nhớ</div><div class="stat"><b>${Object.values(dn).reduce((a,b)=>a+b.length,0)}</b>mục đã học xong</div></div></div></div>
  <div class="wrap"><div class="tracks">
   <a class="track" href="#nc"><div class="tk1">Phần 1</div><div class="tkt">Tự học nâng cao HSK4</div><div class="tkz zh">进阶自学</div><p>Bài chủ đề đời sống hiện đại, tiếng lóng giới trẻ, bài nói HSKK — cập nhật theo tuần.</p><div class="tkm"><b>${INDEX.length}</b> bài · mới nhất ${L0?L0.date:''}</div><div class="tkv">${INDEX.slice(0,4).map(e=>`<span class="mini" title="${esc(e.title)}">${e.ic||''}</span>`).join('')}</div><span class="go2">Vào học →</span></a>
-  <a class="track" href="#gt"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}">`).join('')}</div><span class="go2">Vào học →</span></a>
+  <div class="track" onclick="if(!event.target.closest('a'))location.hash='gt'"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<a class="bk2l" href="#gt-${b.key}" title="Mở ${b.full}"><img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><span>${b.name}</span></a>`).join('')}</div><a class="go2" href="#gt">Vào học →</a></div>
  </div></div>`;window.scrollTo(0,0)}
 function ncList(){const L0=INDEX[0];
  app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học nâng cao HSK4 · bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
  <div class="wrap"><h2 style="margin-top:28px">Tất cả bài nâng cao</h2><div class="list">${INDEX.map((l,i)=>`<button type="button" class="lc" data-open="nc:${l.id}"><span class="lci" aria-hidden="true">${l.ic||''}</span><div class="d">${l.date}${i===0?'<span class="new">Mới</span>':''}</div><div class="t">${l.title}</div><div class="lv">${l.vi}</div><div class="hint">${doneN(l.id)}/${l.n||9} mục đã xong</div></button>`).join('')}</div></div>`;
  bindOpen();window.scrollTo(0,0)}
 function gtList(){
- app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><div class="tgrid" aria-label="新HSK教程"><span>新</span><span class="p">HSK</span><span>教</span><span>程</span></div><h1>Học theo giáo trình 新HSK教程 4</h1><p>Mỗi lesson: thẻ từ, từ vựng & ví dụ, ngữ pháp, bài tập dạng đề HSK4 (chuẩn 3.0).</p></div></div>
- <div class="wrap">${TB.books.map(b=>`<div class="shelf"><img class="cover" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><div class="shi"><h2>${b.name}</h2><div class="zh">${b.full}</div><div class="hint">${b.lessons.length?b.lessons.length+' bài đã có trên web':'Sắp cập nhật'}</div></div></div>${b.lessons.length?`<div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci book" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></span><div class="d">Lesson ${l.id}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon">Quyển ${b.name} sẽ được cập nhật khi có tài liệu.</div>`}`).join('')}</div>`;
+ app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><div class="tgrid" aria-label="新HSK教程"><span>新</span><span class="p">HSK</span><span>教</span><span>程</span></div><h1>Chọn quyển để học</h1><p>Mỗi lesson: thẻ từ, từ vựng & ví dụ, ngữ pháp, bài tập dạng đề HSK4 (chuẩn 3.0).</p></div></div>
+ <div class="wrap"><div class="books">${TB.books.map(b=>`<a class="book" href="#gt-${b.key}"><img src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><div class="bn">${b.name}</div><div class="zh bf">${b.full}</div><div class="hint">${b.lessons.length?b.lessons.length+' bài đã có trên web':'Sắp cập nhật'}</div><span class="go2">Mở quyển này →</span></a>`).join('')}</div></div>`;
+ window.scrollTo(0,0)}
+function gtBook(b){
+ app.innerHTML=`<div class="hero"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><h1 style="font-size:clamp(30px,5vw,44px)">${b.name}</h1><div class="zh" style="font-size:24px">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
+ <div class="wrap">${b.lessons.length?`<h2 style="margin-top:28px">Các bài trong ${b.name}</h2><div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci book" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></span><div class="d">Lesson ${l.id}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon" style="margin-top:28px">Chưa có bài nào của ${b.name}. Khi Linh gửi tài liệu quyển này, bài học sẽ xuất hiện ở đây.</div>`}</div>`;
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
 function bindOpen(){$$('[data-open]').forEach(b=>b.onclick=()=>{location.hash=hashOf(b.dataset.open)})}
@@ -503,6 +520,7 @@ async function route(){clearMarks();const h=location.hash.slice(1)||'home';try{s
  app.removeEventListener('click',onClick);let m;
  if((m=h.match(/^bai-(\d\d-\d\d)$/))&&INDEX.some(l=>l.id===m[1])){app.innerHTML='<div class="load">Đang mở bài…</div>';CUR=await load('nc:'+m[1]);CUR.__id=CUR.id;ncLesson(CUR)}
  else if((m=h.match(/^gt-(\w+)-(\d+)$/))){const book=TB.books.find(b=>b.key===m[1]);if(!book||!book.lessons.some(l=>l.id===+m[2]))return home();app.innerHTML='<div class="load">Đang mở bài…</div>';CUR=await load('gt:'+m[1]+'-'+m[2]);CUR.__id='gt-'+m[1]+'-'+m[2];gtLesson(CUR,book)}
+ else if((m=h.match(/^gt-(\w+)$/))&&TB.books.some(b=>b.key===m[1])){CUR=null;gtBook(TB.books.find(b=>b.key===m[1]));return}
  else{CUR=null;if(h==='nc')ncList();else if(h==='gt')gtList();else home();return}
  if(PEND){const p=PEND;PEND=null;markIn(p)}}
 /* search: không phân biệt dấu (pinyin không dấu vẫn tìm được) */
