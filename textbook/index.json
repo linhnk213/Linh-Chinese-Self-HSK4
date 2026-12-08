@@ -1,0 +1,25 @@
+{
+ "books": [
+  {
+   "key": "4a",
+   "name": "HSK4上",
+   "full": "新HSK教程 4上",
+   "lessons": [
+    {
+     "id": 3,
+     "zh": "手机扫一下",
+     "py": "shǒujī sǎo yíxià",
+     "vi": "Quét bằng điện thoại thôi",
+     "topic": "Tải app, mua sắm online, thanh toán di động, bảo vệ thông tin cá nhân",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "key": "4b",
+   "name": "HSK4下",
+   "full": "新HSK教程 4下",
+   "lessons": []
+  }
+ ]
+}
