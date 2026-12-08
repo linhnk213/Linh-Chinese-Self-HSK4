@@ -18,11 +18,11 @@
 --jade:light-dark(#1f7a6d,#5cc2b2);--jadebg:light-dark(#e9f5f2,#162825);--gold:#f2b632;--py:light-dark(#2e6b8a,#8cc4e0);--card:light-dark(#fff,#211f1f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:120px}
+html{scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Be Vietnam Pro','Fira Sans','Noto Sans SC',sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
 .zh,.cw,.hz,h1 .zh,.big,.reading,.hanzi-only,.tgrid{font-family:'Noto Sans SC','Noto Sans CJK SC','PingFang SC',sans-serif}
 button{font:inherit;cursor:pointer}
-.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,14px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,14px)}
 .top{background:var(--red);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 0 14px}
 .top .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .brand{font-weight:700;font-size:17px;letter-spacing:.2px;color:#fff;text-decoration:none;flex:1}
@@ -53,8 +53,27 @@ background-size:100% 1px,1px 100%,100% 100%,100% 100%;background-position:center
 .ltop{background:var(--red);color:#fff;padding:4px 0 22px}
 .ltop h1{margin:4px 0 2px;font-size:clamp(24px,4.6vw,36px);line-height:1.15;text-wrap:balance}
 .ltop .py{color:#ffe1dd;font-style:italic}.ltop .sub{opacity:.92}
-.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin:0 calc(-1*max(4vw,14px))}
+.tabs .tl{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,14px);scrollbar-width:thin}
+.tabs .tall{display:none}
+.sh{display:flex;align-items:center;gap:10px}.sh h2{flex:1}
+.cls{flex:none;border:1.5px solid var(--line);background:var(--paper);color:var(--mute);border-radius:10px;min-height:38px;padding:0 12px;font-size:14px;font-weight:600;margin-top:14px}
+.cls:hover{border-color:var(--red);color:var(--red)}
+section.closed .sb{display:none}
+section.closed h2{opacity:.75}
+.cls2{display:block;margin:0 auto 10px;border:0;background:none;color:var(--mute);font-size:14px;min-height:40px;text-decoration:underline}
+@media(min-width:1000px){
+ html{scroll-padding-top:16px}
+ .lay{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;align-items:start}
+ .tabs{top:14px;margin:22px 0 0;border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:10px;max-height:calc(100vh - 28px);overflow:auto}
+ .tabs .tl{flex-direction:column;overflow:visible;padding:0;gap:4px}
+ .tabs a{border-radius:10px;border-color:transparent;background:transparent;min-height:38px}
+ .tabs a:hover{background:var(--redbg)}
+ .tabs .tall{display:flex;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+ .tabs .tall button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;min-height:34px;font-size:13px}
+ .cards{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+ .ltop h1{font-size:40px}
+}
 .tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:14px;font-weight:600;min-height:40px;display:flex;align-items:center;gap:5px}
 .tabs a.done{background:var(--jadebg);border-color:var(--jade);color:var(--jade)}
 .tabs a.done::after{content:'✓'}
@@ -203,7 +222,7 @@ function fcard(c,i,kind){const known=(store.get('known',{})[c.w]);
  const front=c.ic?`${c.ic}<div class="cw">${c.w}</div>`:`<div class="txt">${c.w}</div>`;
  return `<button type="button" class="fc${known?' k':''}" data-w="${esc(c.w)}" aria-label="Thẻ ${esc(c.w)} — chạm để lật"><div class="fi"><div class="ff">${front}<div class="hint">chạm để lật</div></div><div class="fb"><div class="cw">${c.w}</div><div class="cp">${c.py}</div><div class="cl">${c.cl}</div><div class="cm">${c.m}</div><div class="ct">${kind==='s'?c.lit:c.tip}</div></div></div></button>`}
 function sec(code,title,body,id){const done=(store.get('done',{})[id]||[]).includes(code);
- return `<section id="${code}"><h2><span class="n">${code}</span>${title}</h2>${body}<button type="button" class="done-btn${done?' on':''}" data-sec="${code}">${done?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button></section>`}
+ return `<section id="${code}"><div class="sh"><h2><span class="n">${code}</span>${title}</h2><button type="button" class="cls" data-cls="${code}">Đóng ✕</button></div><div class="sb">${body}<button type="button" class="done-btn${done?' on':''}" data-sec="${code}">${done?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button><button type="button" class="cls2" data-cls="${code}">Đóng mục này ↑</button></div></section>`}
 function exHTML(e,ei){let h=`<div class="bt" data-ei="${ei}"><div class="btt">${e.title}</div>`;
  if(e.type==='pick'){h+=`<div class="intro">Chọn đáp án trong ô cho từng câu, rồi bấm “Kiểm tra”.</div>`+e.qs.map((q,i)=>`<div class="it" data-k="${e.key[i]}"><div class="zh">${i+1}. ${q}</div><select aria-label="Câu ${i+1}"><option value="">— chọn —</option>${e.opts.map((o,j)=>`<option value="${j}">${o}</option>`).join('')}</select><span class="mark"></span></div>`).join('')}
  else if(e.type==='choice'){h+=e.qs.map((q,i)=>`<div class="it" data-k="${e.key[i]}"><div class="zh">${i+1}. ${q}</div><div class="chs">${e.choices[i].map(c=>`<button type="button" class="ch">${c}</button>`).join('')}</div></div>`).join('')}
@@ -226,16 +245,27 @@ function renderLesson(L){const id=L.id;
  const body={A1,A2,A3,A4,A5,B6,B7,B8,B9};
  const titles={A1:'Thẻ từ vựng chủ đề 词汇图卡',A2:'Ngữ pháp HSK4 语法',A3:'Tiếng lóng của dân mạng 网络热词',A4:'Chữ dễ nhầm 易混字',A5:'Đoạn đọc 阅读：'+R.title,B6:'Phản xạ nhanh 快速反应',B7:'Bài nói mini — HSKK trung cấp, phần 3',B8:'Câu trích dẫn nổi tiếng 名句',B9:'Bài tập tổng hợp 练习'};
  app.innerHTML=`<div class="ltop"><div class="wrap"><button class="tbtn" type="button" id="back">← Tất cả bài</button><div style="margin-top:12px;opacity:.9">${L.date} · HSK4 (HSK 3.0)</div><h1 class="zh">${L.full}</h1><div class="py">${L.py}</div><div class="sub">${L.vi}</div></div></div>
- <nav class="tabs" aria-label="Mục lục"><div class="wrap">${SECS.map(s=>`<a href="#bai-${id}" data-go="${s[0]}">${s[0]} · ${s[1]}</a>`).join('')}</div></nav>
- <div class="wrap"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label><div class="box2"><b>Mục tiêu bài học</b>${L.goals}</div>${L.teacher}${L.culture}
- ${SECS.map(s=>sec(s[0],titles[s[0]],body[s[0]],id)).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div>`;
+ <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${SECS.map(s=>`<a href="#bai-${id}" data-go="${s[0]}">${s[0]} · ${s[1]}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
+ <div class="content"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label><div class="box2"><b>Mục tiêu bài học</b>${L.goals}</div>${L.teacher}${L.culture}
+ ${SECS.map(s=>sec(s[0],titles[s[0]],body[s[0]],id)).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div></div>`;
  bindLesson(L);addSpeakers(app);markTabs(id);countKnown();window.scrollTo(0,0)}
+let NAVLOCK=0;
+const desk=()=>matchMedia('(min-width:1000px)').matches;
+function setCur(code){$$('.tabs a').forEach(a=>a.classList.toggle('cur',a.dataset.go===code));const a=$(`.tabs a[data-go="${code}"]`),tl=$('.tabs .tl');
+ /* cuộn riêng thanh mục, KHÔNG dùng scrollIntoView (sẽ huỷ việc cuộn trang đang chạy) */
+ if(a&&tl&&!desk()){tl.scrollTo({left:a.offsetLeft-(tl.clientWidth-a.offsetWidth)/2,behavior:'auto'})}}
+function setClosed(s,c){s.classList.toggle('closed',c);$$('.cls',s).forEach(b=>b.textContent=c?'Mở ▾':'Đóng ✕')}
+function goSec(code,instant){const t=document.getElementById(code);if(!t)return;setClosed(t,false);setCur(code);
+ const off=desk()?16:(($('.tabs')||{}).offsetHeight||0)+8;const y=t.getBoundingClientRect().top+scrollY-off;
+ const rm=instant||matchMedia('(prefers-reduced-motion:reduce)').matches;NAVLOCK=Date.now()+(rm?150:1200);
+ window.scrollTo({top:y,behavior:rm?'auto':'smooth'})}
 function markTabs(id){const d=store.get('done',{})[id]||[];$$('.tabs a').forEach(a=>a.classList.toggle('done',d.includes(a.dataset.go)))}
 function countKnown(){const k=store.get('known',{});const L=CUR;if(!L)return;const n=L.vocab.filter(c=>k[c.w]).length;const el=$('#kn');if(el)el.textContent=`Đã nhớ ${n}/${L.vocab.length} từ`}
 function bindLesson(L){const id=L.id;
  $('#back').onclick=()=>{location.hash='home'};
- $$('.tabs a').forEach(a=>a.onclick=ev=>{ev.preventDefault();const t=document.getElementById(a.dataset.go);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
- const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){$$('.tabs a').forEach(a=>a.classList.toggle('cur',a.dataset.go===e.target.id));const a=$(`.tabs a[data-go="${e.target.id}"]`);if(a)a.scrollIntoView({block:'nearest',inline:'center'})}})},{rootMargin:'-40% 0px -55% 0px'});
+ $$('.tabs a').forEach(a=>a.onclick=ev=>{ev.preventDefault();goSec(a.dataset.go)});
+ $$('[data-all]').forEach(b=>b.onclick=()=>{const c=b.dataset.all==='close';$$('section').forEach(s=>setClosed(s,c));if(c)goSec('A1',true)});
+ const io=new IntersectionObserver(es=>{if(Date.now()<NAVLOCK)return;es.forEach(e=>{if(e.isIntersecting)setCur(e.target.id)})},{rootMargin:'-40% 0px -55% 0px'});
  $$('section').forEach(s=>io.observe(s));
  app.addEventListener('click',onClick);
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
@@ -248,6 +278,7 @@ function onClick(ev){const t=ev.target;
  const tg=t.closest('[data-tg]');if(tg){const b=document.getElementById(tg.dataset.tg);b.hidden=!b.hidden;tg.textContent=(b.hidden?'Hiện ':'Ẩn ')+(tg.dataset.tg==='pyb'?'pinyin':'bản dịch');return}
  const db=t.closest('.done-btn');if(db){const all=store.get('done',{});const id=CUR.id;const d=new Set(all[id]||[]);const c=db.dataset.sec;if(d.has(c))d.delete(c);else d.add(c);all[id]=[...d];store.set('done',all);db.classList.toggle('on',d.has(c));db.textContent=d.has(c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này';markTabs(id);return}
  const five=t.closest('[data-five]');if(five){const sp=five.nextElementSibling;let n=5;clearInterval(five._t);sp.textContent=n;const box=five.parentElement;box.querySelector('.ans').hidden=true;five._t=setInterval(()=>{n--;sp.textContent=n>0?n:'';if(n<=0){clearInterval(five._t);box.querySelector('.ans').hidden=false;box.querySelector('.show').textContent='Ẩn đáp án'}},1000);return}
+ const cl=t.closest('[data-cls]');if(cl){const s=cl.closest('section');const c=!s.classList.contains('closed');setClosed(s,c);if(c&&cl.classList.contains('cls2')){const off=desk()?16:(($('.tabs')||{}).offsetHeight||0)+8;NAVLOCK=Date.now()+150;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-off})}return}
  if(t.id==='swb'){toggleSW();return}
  const ch=t.closest('.ch');if(ch){const it=ch.closest('.it');$$('.ch',it).forEach(b=>b.classList.remove('ok','bad','sel'));ch.classList.add('sel');it.dataset.v=ch.textContent;return}
  const tk=t.closest('.tk');if(tk){const it=tk.closest('.it');const b=$('.built',it);b.textContent+=tk.textContent;tk.disabled=true;(it._seq=it._seq||[]).push(tk);return}
@@ -314,7 +345,7 @@ function clearMarks(){$$('mark').forEach(m=>m.replaceWith(document.createTextNod
 function markIn(f){clearMarks();const w=document.createTreeWalker(app,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,svg,option')?2:1});const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(n=>{const hs=finds(n.data,f);if(!hs.length)return;let last=0;
   const frag=document.createDocumentFragment();hs.forEach(([a,b])=>{frag.append(n.data.slice(last,a));const m=document.createElement('mark');m.textContent=n.data.slice(a,b);frag.append(m);MK.push(m);last=b});frag.append(n.data.slice(last));n.replaceWith(frag)});
- MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden)p.hidden=false;if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
+ MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden)p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
  MI=0;if(MK.length){$('#snav').hidden=false;goMark()}}
 function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
 $('#sup').onclick=()=>{MI=(MI-1+MK.length)%MK.length;goMark()};$('#sdn').onclick=()=>{MI=(MI+1)%MK.length;goMark()};$('#sx').onclick=clearMarks;
