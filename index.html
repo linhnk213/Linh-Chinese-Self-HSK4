@@ -379,6 +379,7 @@ function shell(o){
  $$('section').forEach(s=>io.observe(s));
  app.addEventListener('click',onClick);
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
+ $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
  addSpeakers(app);markTabs();countKnown();window.scrollTo(0,0)}
 
 /* ---------- bài nâng cao dạng có cấu trúc (08/12 trở đi) ---------- */
@@ -409,7 +410,7 @@ function ncLesson(L){
   pre:L.fmt==='html'?L.pre:(L.teacher||'')+(L.culture||''),secs:L.fmt==='html'?L.secs:jsonLesson(L)})}
 
 /* ---------- bài giáo trình (新HSK教程) ---------- */
-const zhwrap=s=>s.replace(/([一-鿿][一-鿿，。、？！：；“”…（）／\/　_]*)/g,'<span class="zh">$1</span>');
+const zhwrap=s=>s.replace(/([一-鿿][一-鿿，。、？！：；“”…（）／\/　_]*)/g,'<span class="zh zi">$1</span>');
 function gtLesson(L,book){
  const gw=L.words.map(w=>({w:w.h,py:w.p,cl:w.t,m:w.v,tip:w.n||'',x:w.x}));L.sets={gw};
  const T1=`<p class="intro">${L.words.length} từ · ${L.topic}. Chạm thẻ để lật; “Ôn thẻ” để học từng thẻ và ghi lại thẻ đã nhớ.</p><div class="bar"><button class="pill solid" type="button" data-deck="gw">Ôn thẻ (${gw.length})</button><button class="pill" type="button" data-flip="gw">Lật tất cả</button></div>`+
@@ -495,7 +496,7 @@ function speak(text,btn){if(!('speechSynthesis' in window))return;if(TTS.cur===b
  speechSynthesis.cancel();if(TTS.cur)TTS.cur.classList.remove('on');const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=.85*TTS.speed;if(TTS.voice)u.voice=TTS.voice;
  u.onend=u.onerror=()=>{btn.classList.remove('on');if(TTS.cur===btn)TTS.cur=null};TTS.cur=btn;btn.classList.add('on');speechSynthesis.speak(u)}
 function addSpeakers(root){const S='.zh,.zhc,.zhp,.cw,.big,.reading p,.hanzi-only';
- $$(S,root).filter(e=>!e.parentElement.closest(S)&&/[一-鿿]/.test(e.textContent)&&!e.closest('.it,.ff,.btt,h1,h2,h3,.opt,.bank,.tabs')).forEach(el=>{
+ $$(S,root).filter(e=>!e.parentElement.closest(S)&&/[一-鿿]/.test(e.textContent)&&!e.closest('.it,.ff,.btt,h1,h2,h3,.opt,.bank,.tabs,.tips,.form,.zi')&&!e.classList.contains('zi')).forEach(el=>{
   if(el.classList.contains('cw')&&!el.closest('.fb'))return;
   const b=document.createElement('button');b.type='button';b.className='spk';b.setAttribute('aria-label','Nghe đọc');b.innerHTML=SPK;
   b.addEventListener('click',ev=>{ev.stopPropagation();const c=el.cloneNode(true);$$('.spk,mark',c).forEach(x=>x.replaceWith(x.textContent||''));speak(c.textContent.replace(/[_＿]{2,}/g,'，').replace(/\s+/g,''),b)});el.appendChild(b)})}
