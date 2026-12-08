@@ -330,6 +330,13 @@ a.go2{text-decoration:none;color:#fff}
 .book .bn{font-size:28px;font-weight:700;color:var(--redd);margin-top:14px}.book .bf{font-size:20px;color:var(--mute)}
 .lic.cov img,.lci.book img,.shelf .cover{aspect-ratio:.69;object-fit:cover;height:auto}
 .lci.book img{height:auto}
+
+.tabs a{display:block;padding-top:7px;padding-bottom:7px;line-height:1.45}.tabs a.done::after{margin-left:5px}
+@media(max-width:999px){.tabs a{white-space:nowrap}}
+.tabs a .tz{font-family:var(--zhf);font-size:1.3em;font-weight:700;line-height:1.1;margin-left:1px}
+.lci.book{width:70px;height:auto;min-height:70px;border-radius:0;overflow:visible;background:none}
+.lci.book img{width:54px;height:auto;aspect-ratio:.69;object-fit:contain;border-radius:4px}
+@media(min-width:1000px){.tabs a{font-size:15.5px}.tabs a .tz{font-size:1.35em}}
 </style>
 </head>
 <body>
@@ -361,7 +368,7 @@ function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L
 function shell(o){
  const done=store.get('done',{})[o.id]||[];
  app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div style="margin-top:12px;opacity:.9">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
- <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${o.secs.map(s=>`<a href="#" data-go="${s.c}">${s.c} · ${s.s}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
+ <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${o.secs.map(s=>`<a href="#" data-go="${s.c}">${s.c} · ${s.s.replace(/([一-鿿][一-鿿&＆ ]*[一-鿿]|[一-鿿])/g,'<span class="tz">$1</span>')}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
  <div class="content"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label>${o.goals?`<div class="box2"><b>Mục tiêu bài học</b>${o.goals}</div>`:''}${o.pre||''}
  ${o.secs.map(s=>`<section id="${s.c}"><div class="sh"><h2><span class="n">${s.c}</span>${s.t}</h2><button type="button" class="cls" data-cls="${s.c}">Đóng ✕</button></div><div class="sb">${s.h}<button type="button" class="done-btn${done.includes(s.c)?' on':''}" data-sec="${s.c}">${done.includes(s.c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button><button type="button" class="cls2" data-cls="${s.c}">Đóng mục này ↑</button></div></section>`).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div></div>`;
  $$('.cards[data-set]').forEach(g=>{if(!g.children.length){const k=g.dataset.set;g.innerHTML=setOf(k).map(c=>fcard(c,k==='slang'?'s':'v')).join('')}});
@@ -420,7 +427,7 @@ function gtLesson(L,book){
   if(p.type==='book')b=`<button class="show" type="button">Xem đáp án</button><div class="ans" hidden><table class="tbl"><tbody>${p.items.map(r=>`<tr><td>${r[0]}</td><td><div class="zh">${r[1]}</div>${r[2]?`<div class="py">${r[2]}</div>`:''}<div class="vi">${r[3]}</div></td></tr>`).join('')}</tbody></table></div>`;
   const m=p.title.match(/^Phần\s*(\d+)\s*·\s*([^—]+?)\s*(?:—\s*(.*))?$/)||[];
   return {c:'P'+(pi+1),s:m[2]?m[2].trim():(/SGK/.test(p.title)?'Đáp án SGK':p.title.split(' · ')[0]),t:p.title,h:`<p class="intro">${p.ins||''}</p>${b}`}});
- shell({id:'gt-'+book.key+'-'+L.id,ic:`<img src="assets/book-${book.key}.jpg" alt="">`,cover:1,back:'gt-'+book.key,backLabel:book.name,kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
+ const le=book.lessons.find(x=>x.id===L.id)||{};shell({id:'gt-'+book.key+'-'+L.id,ic:le.ic||`<img src="assets/book-${book.key}.jpg" alt="">`,cover:le.ic?0:1,back:'gt-'+book.key,backLabel:book.name,kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
   secs:[{c:'T1',s:'Thẻ từ',t:'Thẻ từ vựng 生词卡',h:T1},{c:'T2',s:'Từ vựng & ví dụ',t:'Từ vựng & ví dụ 生词例句',h:T2},{c:'T3',s:'Ngữ pháp',t:'Ngữ pháp 语法',h:T3},...P]})}
 
 /* ---------- điều hướng trong bài ---------- */
@@ -512,7 +519,7 @@ function gtList(){
  window.scrollTo(0,0)}
 function gtBook(b){
  app.innerHTML=`<div class="hero"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><h1 style="font-size:clamp(30px,5vw,44px)">${b.name}</h1><div class="zh" style="font-size:24px">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
- <div class="wrap">${b.lessons.length?`<h2 style="margin-top:28px">Các bài trong ${b.name}</h2><div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci book" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></span><div class="d">Lesson ${l.id}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon" style="margin-top:28px">Chưa có bài nào của ${b.name}. Khi Linh gửi tài liệu quyển này, bài học sẽ xuất hiện ở đây.</div>`}</div>`;
+ <div class="wrap">${b.lessons.length?`<h2 style="margin-top:28px">Các bài trong ${b.name}</h2><div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci${l.ic?'':' book'}" aria-hidden="true">${l.ic||`<img src="assets/book-${b.key}.jpg" alt="">`}</span><div class="d">Lesson ${l.id} · ${b.name}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon" style="margin-top:28px">Chưa có bài nào của ${b.name}. Khi Linh gửi tài liệu quyển này, bài học sẽ xuất hiện ở đây.</div>`}</div>`;
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
 function bindOpen(){$$('[data-open]').forEach(b=>b.onclick=()=>{location.hash=hashOf(b.dataset.open)})}
