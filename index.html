@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Linh-Chinese-Self-HSK4</title>
 <meta name="claude:search" content="Trang web tự học tiếng Trung HSK4 với các bài học theo chủ đề đời sống giới trẻ. Người học lật thẻ từ vựng có hình, ôn thẻ, nghe đọc mẫu, làm bài tập tương tác có chấm điểm, luyện nói HSKK với đồng hồ bấm giờ. Giao diện trắng đỏ như vở ô 田字格, có tìm kiếm và đánh dấu tiến độ.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+SC:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaigbscreen.css">
 <style>
 /* VOICE: thầy cô nghiêm mà ấm — rõ ràng, gọn, không màu mè
    IDEA: cuốn vở luyện chữ ô 田字格 — tiêu đề viết trong ô, bút đỏ chấm bài
@@ -16,11 +17,14 @@
 --bg:light-dark(#ffffff,#141313);--paper:light-dark(#fbfaf8,#1c1a1a);--ink:light-dark(#1f2328,#ecebea);--mute:light-dark(#5d646c,#a8a5a2);
 --red:light-dark(#c0302a,#e8574e);--redd:light-dark(#8e1e14,#ff8a80);--redbg:light-dark(#fdeeec,#2c1a19);--line:light-dark(#ecdcd8,#3a2f2d);
 --jade:light-dark(#1f7a6d,#5cc2b2);--jadebg:light-dark(#e9f5f2,#162825);--gold:#f2b632;--py:light-dark(#2e6b8a,#8cc4e0);--card:light-dark(#fff,#211f1f)}
+:root{--zhf:'LXGW WenKai Screen','Noto Sans SC','PingFang SC',sans-serif}
+:root[data-zhf=song]{--zhf:'Noto Serif SC','Songti SC',serif}
+:root[data-zhf=hei]{--zhf:'Noto Sans SC','PingFang SC',sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Be Vietnam Pro','Fira Sans','Noto Sans SC',sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
-.zh,.cw,.hz,h1 .zh,.big,.reading,.hanzi-only,.tgrid{font-family:'Noto Sans SC','Noto Sans CJK SC','PingFang SC',sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;font-family:'Be Vietnam Pro','Fira Sans',var(--zhf);overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+.zh,.cw,.hz,h1 .zh,.big,.reading,.hanzi-only,.tgrid{font-family:var(--zhf)}
 button{font:inherit;cursor:pointer}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,14px)}
 .top{background:var(--red);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 0 14px}
@@ -45,7 +49,7 @@ background-size:100% 1px,1px 100%,100% 100%,100% 100%;background-position:center
 .go{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:#fff;color:var(--red);border:0;border-radius:12px;min-height:48px;padding:0 20px;font-weight:700;font-size:16px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin:24px 0}
 .lc{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:inherit}
-.lc .d{font-size:13px;color:var(--mute)}.lc .t{font:700 20px 'Noto Sans SC',sans-serif;color:var(--redd);margin:2px 0}
+.lc .d{font-size:13px;color:var(--mute)}.lc .t{font:700 20px var(--zhf);color:var(--redd);margin:2px 0}
 .lc .new{background:var(--gold);color:#3b2a00;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px}
 .note2{color:var(--mute);font-size:14px;margin:8px 0 30px}
 .note2 a{color:var(--red)}
@@ -89,7 +93,7 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .vi{color:var(--mute)}
 .box2{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
 .teacher,.jiyu{border:2px solid var(--redd);border-radius:14px;background:var(--redbg);padding:14px 16px;margin:18px 0}
-.teacher .tt,.jiyu .tt{font:700 18px 'Noto Sans SC',sans-serif;color:var(--redd)}
+.teacher .tt,.jiyu .tt{font:700 18px var(--zhf);color:var(--redd)}
 .tt span{font:italic 400 14px 'Be Vietnam Pro',sans-serif;color:var(--py)}
 .warn{border-left:5px solid var(--red);background:var(--redbg);border-radius:8px;padding:10px 14px;margin:14px 0}
 .warn .wt{font-weight:700;color:var(--red);margin-bottom:4px}.warn .wi{margin:5px 0}
@@ -111,7 +115,7 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .fc.k .ff::after{content:'đã nhớ';position:absolute;top:6px;right:8px;font-size:11px;color:var(--jade);font-weight:700}
 .ff svg{width:84px;height:84px}
 .cw{font-size:30px;font-weight:700;color:var(--redd);line-height:1.15}
-.txt{width:84px;height:84px;display:grid;place-items:center;font:700 26px 'Noto Sans SC';color:var(--redd);background:var(--redbg);border-radius:12px}
+.txt{width:84px;height:84px;display:grid;place-items:center;font:700 26px var(--zhf);color:var(--redd);background:var(--redbg);border-radius:12px}
 .fb .cw{font-size:24px}.fb .cp{color:var(--py);font-style:italic}.fb .cl{font-size:12px;color:#7a6a00}
 .fb .cm{font-weight:700;font-size:15px;line-height:1.35}.fb .ct{font-size:13px;color:var(--mute);line-height:1.35}
 .hint{font-size:12px;color:var(--mute)}
@@ -128,7 +132,7 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .ph .hz{font-size:20px;font-weight:700}
 .lt{color:#7a6a00;font-size:13px}
 .gram{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0;background:var(--card)}
-.gt{font:700 20px 'Noto Sans SC',sans-serif;color:var(--redd)}.gt .pyc{font:italic 400 15px 'Be Vietnam Pro';color:var(--py)}
+.gt{font:700 20px var(--zhf);color:var(--redd)}.gt .pyc{font:italic 400 15px 'Be Vietnam Pro';color:var(--py)}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
 .sl,.cf{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .lit{font-size:14px;color:var(--mute)}.mean{font-weight:600}
@@ -162,21 +166,21 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .btt{display:inline-block;background:var(--py);color:#fff;font-weight:700;border-radius:8px;padding:3px 12px;margin-bottom:8px}
 .it{padding:10px 0;border-top:1px solid var(--line)}
 .it:first-of-type{border-top:0}
-.it select{font:17px 'Noto Sans SC',sans-serif;min-height:44px;border-radius:10px;border:1.5px solid var(--line);padding:0 8px;background:var(--bg);color:var(--ink);margin:6px 0;max-width:100%}
+.it select{font:17px var(--zhf);min-height:44px;border-radius:10px;border:1.5px solid var(--line);padding:0 8px;background:var(--bg);color:var(--ink);margin:6px 0;max-width:100%}
 .chs{display:flex;gap:8px;margin:6px 0}
-.ch,.tk{min-height:44px;min-width:56px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px 'Noto Sans SC',sans-serif;padding:0 12px}
+.ch,.tk{min-height:44px;min-width:56px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px var(--zhf);padding:0 12px}
 .tk{font-size:17px;font-weight:400}
 .ch.ok,.it.ok select{border-color:var(--jade);background:var(--jadebg)}
 .ch.bad,.it.bad select{border-color:var(--red);background:var(--redbg)}
 .mark{font-weight:700;margin-left:6px}.ok .mark{color:var(--jade)}.bad .mark{color:var(--red)}
-.built{min-height:48px;border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;font:18px 'Noto Sans SC',sans-serif;margin:6px 0}
+.built{min-height:48px;border:1.5px dashed var(--line);border-radius:10px;padding:6px 10px;font:18px var(--zhf);margin:6px 0}
 .toks{display:flex;gap:6px;flex-wrap:wrap}
 .tk[disabled]{opacity:.3}
 .mrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .mrow .hz{font-size:20px;font-weight:700;min-width:5em}
 .done-btn{display:block;width:100%;min-height:48px;margin:18px 0 8px;border-radius:12px;border:1.5px solid var(--jade);background:transparent;color:var(--jade);font-weight:700}
 .done-btn.on{background:var(--jade);color:#fff}
-.end{text-align:center;font:700 22px 'Noto Sans SC';color:var(--redd);margin:28px 0 60px}
+.end{text-align:center;font:700 22px var(--zhf);color:var(--redd);margin:28px 0 60px}
 .hw{padding-left:20px}
 .spk{border:0;background:var(--redbg);color:var(--red);border-radius:50%;width:32px;height:32px;display:inline-grid;place-items:center;vertical-align:middle;margin-left:6px;padding:0}
 .spk.on{background:var(--red);color:#fff}
@@ -195,7 +199,7 @@ mark.curm{background:#ff9f1c}
 .nav button{width:44px;height:44px;border-radius:10px;border:0;background:#1f2328;color:#fff}
 .nav span{background:#1f2328;color:#fff;border-radius:10px;padding:0 10px;display:grid;place-items:center;font-size:14px}
 .load{padding:60px 0;text-align:center;color:var(--mute)}
-@media(max-width:600px){select.voice{max-width:150px}.zh{font-size:18px}.reading{font-size:19px}h2{font-size:20px}}
+
 
 /* trang chủ 2 phần */
 .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin:26px 0 40px}
@@ -211,16 +215,16 @@ mark.curm{background:#ff9f1c}
 .soon{border:1.5px dashed var(--line);border-radius:14px;padding:18px;color:var(--mute);margin:12px 0 40px;background:var(--paper)}
 /* lớp của các bài cũ */
 .grid,.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px 14px}
-.box{display:inline-block;border:1.5px solid var(--py);border-radius:8px;padding:4px 12px;margin:0 6px 6px 0;font-family:'Noto Sans SC',sans-serif;font-size:18px}
+.box{display:inline-block;border:1.5px solid var(--py);border-radius:8px;padding:4px 12px;margin:0 6px 6px 0;font-family:var(--zhf);font-size:18px}
 table.voc,table.hskk,.tbl{width:100%;border-collapse:collapse;margin:6px 0}
 table.voc th,table.hskk th{background:var(--redbg);text-align:left;padding:6px 8px}
 table.voc td,table.hskk td,.tbl td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
-table.match td{padding:4px 16px 4px 0}table.match td:first-child{font-family:'Noto Sans SC',sans-serif;font-size:18px}
+table.match td{padding:4px 16px 4px 0}table.match td:first-child{font-family:var(--zhf);font-size:18px}
 td.n{color:var(--mute);width:24px}
 .sit{font-weight:600}.q .sit{color:#7a6a00;font-size:14px;margin-left:8px}
 .phr{margin:10px 0}
-.zhc{font-family:'Noto Sans SC',sans-serif;font-size:18px;font-weight:600}
-.zhp{font-family:'Noto Sans SC',sans-serif;font-size:19px;line-height:1.8}
+.zhc{font-family:var(--zhf);font-size:18px;font-weight:600}
+.zhp{font-family:var(--zhf);font-size:19px;line-height:1.8}
 .small{font-size:14px;color:var(--mute)}
 .toc{display:none}
 .task{margin:10px 0}
@@ -260,12 +264,65 @@ td.n{color:var(--mute);width:24px}
  .cw{font-size:30px}
  .tkt{font-size:28px}
 }
+
+/* phông chữ Hán: Khải (文楷) đọc thoáng, nét tự nhiên như viết tay */
+:root:not([data-zhf]) .zh,:root:not([data-zhf]) .reading,:root:not([data-zhf]) .hanzi-only{letter-spacing:.02em}
+select.zf{max-width:150px}
+.vhint{flex-basis:100%;font-size:13px;background:rgba(0,0,0,.18);border-radius:8px;padding:6px 10px;cursor:pointer}
+.vhint::after{content:'  ✕';opacity:.8}
+/* về đầu trang */
+.totop{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:52px;height:52px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.totop[hidden]{display:none}
+/* hình minh hoạ bài */
+.lc{position:relative;padding-left:96px;min-height:112px}
+.lci{position:absolute;left:12px;top:14px;width:70px;height:70px;border-radius:14px;background:var(--redbg);display:grid;place-items:center;overflow:hidden}
+.lci svg{width:58px;height:58px}
+.lci.book{background:none}.lci.book img{width:56px;height:78px;object-fit:cover;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.lhead{display:flex;gap:18px;align-items:flex-start}.lhl{flex:1}
+.lic{flex:none;width:112px;height:112px;margin-top:50px;background:#fff;border-radius:18px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.lic svg{width:92px;height:92px}
+.lic.cov{background:none;box-shadow:none;height:auto}.lic.cov img{width:100px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+/* trang chủ: hai thẻ thẳng hàng từng dòng */
+.track{display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:0}
+.track>*{margin-top:0;margin-bottom:0}
+.track .tkz{margin:2px 0 8px}.track p{margin:0 0 10px}.tkm{align-self:end}
+.tkv{display:flex;gap:10px;align-items:flex-end;margin:12px 0 4px;min-height:96px}
+.mini{width:64px;height:64px;border-radius:14px;background:var(--redbg);display:grid;place-items:center}.mini svg{width:52px;height:52px}
+.bk2{height:96px;border-radius:5px;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+.go2{justify-self:start;align-self:end}
+/* giáo trình */
+.shelf{display:flex;gap:18px;align-items:center;margin:30px 0 6px}
+.shelf .cover{width:110px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.shelf h2{margin:0}.shelf .zh{font-size:22px;color:var(--mute)}
+/* điện thoại: chữ to hơn tương ứng */
+@media(max-width:999px){
+ body{font-size:17px}
+ h2{font-size:24px}h3{font-size:19.5px}
+ .zh,.ex .zh,.aitem .zh{font-size:21px}
+ .py,.vi{font-size:16.5px}
+ .gt{font-size:22px}.ph .hz{font-size:23px}.big{font-size:34px}
+ .reading{font-size:22px}.hanzi-only{font-size:22px}.pyblock{font-size:16.5px}
+ .zhc{font-size:20px}.zhp{font-size:21px}
+ table.match td:first-child,.box,.bank span{font-size:20px}
+ .intro,.note{font-size:16px}
+ .tabs a{font-size:15px}
+}
+@media(max-width:600px){
+ .brand{flex:1 1 100%}select.voice{flex:1 1 0;max-width:none;font-size:14px}select.zf{flex:0 1 38%}
+ .lci.book img{width:46px;height:64px}
+ .top .wrap{row-gap:8px}
+ .lic{width:72px;height:72px;margin-top:56px;border-radius:14px}.lic svg{width:60px;height:60px}.lic.cov img{width:64px}
+ .lc{padding-left:88px}.lci{width:62px;height:62px}.lci svg{width:50px;height:50px}
+ .shelf .cover{width:84px}
+ .totop{width:48px;height:48px}
+ .tkv{min-height:80px}.bk2{height:80px}
+}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="#home">Linh-Chinese-Self-HSK4<small>Tự học HSK4 · chuẩn HSK 3.0</small></a><select class="voice" id="voice" aria-label="Giọng đọc và tốc độ" hidden></select></div></header>
-<main id="app"><div class="load">Đang mở bài học…</div></main>
-<button class="sbtn" id="sbtn" type="button" aria-label="Tìm kiếm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+<header class="top"><div class="wrap"><a class="brand" href="#home">Linh-Chinese-Self-HSK4<small>Tự học HSK4 · chuẩn HSK 3.0</small></a><select class="voice zf" id="zhf" aria-label="Phông chữ Hán"><option value="kai">字 Khải 文楷</option><option value="song">字 Tống 宋体</option><option value="hei">字 Hắc 黑体</option></select><select class="voice" id="voice" aria-label="Giọng đọc và tốc độ" hidden></select><div class="vhint" id="vhint" hidden>Giọng đọc trên trình duyệt này là giọng máy cơ bản. Mở web bằng <b>Microsoft Edge</b> để có giọng tự nhiên (晓晓 Xiaoxiao) miễn phí.</div></div></header>
+<script>try{const f=JSON.parse(localStorage.getItem('lcs:zhf')||'"kai"');if(f!=='kai')document.documentElement.dataset.zhf=f}catch(e){}</script><main id="app"><div class="load">Đang mở bài học…</div></main>
+<button class="totop" id="totop" type="button" aria-label="Về đầu trang" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><button class="sbtn" id="sbtn" type="button" aria-label="Tìm kiếm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
 <div class="nav" id="snav" hidden><button type="button" id="sup" aria-label="Kết quả trước">▲</button><span id="scount">0/0</span><button type="button" id="sdn" aria-label="Kết quả sau">▼</button><button type="button" id="sx" aria-label="Tắt đánh dấu">✕</button></div>
 <div class="sp" id="sp" hidden><div class="row"><input id="sq" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), tiếng Việt…" autocomplete="off"><button class="pill" id="sclose" type="button">Đóng</button></div><div id="sres"></div></div>
 <div class="deck" id="deck" hidden><div class="dk"><div class="hint" id="dkc"></div><div id="dkcard"></div><div class="row"><button class="no" id="dkno" type="button">Chưa nhớ</button><button class="yes" id="dkyes" type="button">Đã nhớ</button></div><button class="pill" id="dkx" type="button" style="margin-top:12px;width:100%">Thoát ôn thẻ</button></div></div>
@@ -290,7 +347,7 @@ function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L
 /* ---------- lesson shell (dùng chung cho mọi loại bài) ---------- */
 function shell(o){
  const done=store.get('done',{})[o.id]||[];
- app.innerHTML=`<div class="ltop"><div class="wrap"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div style="margin-top:12px;opacity:.9">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div></div>
+ app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div style="margin-top:12px;opacity:.9">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
  <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${o.secs.map(s=>`<a href="#" data-go="${s.c}">${s.c} · ${s.s}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
  <div class="content"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label>${o.goals?`<div class="box2"><b>Mục tiêu bài học</b>${o.goals}</div>`:''}${o.pre||''}
  ${o.secs.map(s=>`<section id="${s.c}"><div class="sh"><h2><span class="n">${s.c}</span>${s.t}</h2><button type="button" class="cls" data-cls="${s.c}">Đóng ✕</button></div><div class="sb">${s.h}<button type="button" class="done-btn${done.includes(s.c)?' on':''}" data-sec="${s.c}">${done.includes(s.c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button><button type="button" class="cls2" data-cls="${s.c}">Đóng mục này ↑</button></div></section>`).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div></div>`;
@@ -328,7 +385,7 @@ function jsonLesson(L){const R=L.reading;
  const titles={A1:'Thẻ từ vựng chủ đề 词汇图卡',A2:'Ngữ pháp HSK4 语法',A3:'Tiếng lóng của dân mạng 网络热词',A4:'Chữ dễ nhầm 易混字',A5:'Đoạn đọc 阅读：'+R.title,B6:'Phản xạ nhanh 快速反应',B7:'Bài nói mini — HSKK trung cấp, phần 3',B8:'Câu trích dẫn nổi tiếng 名句',B9:'Bài tập tổng hợp 练习'};
  return SECS.map(s=>({c:s[0],s:s[1],t:titles[s[0]],h:body[s[0]]}))}
 function ncLesson(L){
- shell({id:L.id,back:'nc',backLabel:'Bài nâng cao',kicker:`${L.date} · Tự học nâng cao HSK4 (HSK 3.0)`,full:L.full,py:L.py,vi:L.vi,goals:L.goals,
+ const ie=INDEX.find(e=>e.id===L.id)||{};shell({id:L.id,ic:ie.ic,back:'nc',backLabel:'Bài nâng cao',kicker:`${L.date} · Tự học nâng cao HSK4 (HSK 3.0)`,full:L.full,py:L.py,vi:L.vi,goals:L.goals,
   pre:L.fmt==='html'?L.pre:(L.teacher||'')+(L.culture||''),secs:L.fmt==='html'?L.secs:jsonLesson(L)})}
 
 /* ---------- bài giáo trình (新HSK教程) ---------- */
@@ -350,7 +407,7 @@ function gtLesson(L,book){
   if(p.type==='book')b=`<button class="show" type="button">Xem đáp án</button><div class="ans" hidden><table class="tbl"><tbody>${p.items.map(r=>`<tr><td>${r[0]}</td><td><div class="zh">${r[1]}</div>${r[2]?`<div class="py">${r[2]}</div>`:''}<div class="vi">${r[3]}</div></td></tr>`).join('')}</tbody></table></div>`;
   const m=p.title.match(/^Phần\s*(\d+)\s*·\s*([^—]+?)\s*(?:—\s*(.*))?$/)||[];
   return {c:'P'+(pi+1),s:m[2]?m[2].trim():(/SGK/.test(p.title)?'Đáp án SGK':p.title.split(' · ')[0]),t:p.title,h:`<p class="intro">${p.ins||''}</p>${b}`}});
- shell({id:'gt-'+book.key+'-'+L.id,back:'gt',backLabel:'Giáo trình HSK4',kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
+ shell({id:'gt-'+book.key+'-'+L.id,ic:`<img src="assets/book-${book.key}.jpg" alt="">`,cover:1,back:'gt',backLabel:'Giáo trình HSK4',kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
   secs:[{c:'T1',s:'Thẻ từ',t:'Thẻ từ vựng 生词卡',h:T1},{c:'T2',s:'Từ vựng & ví dụ',t:'Từ vựng & ví dụ 生词例句',h:T2},{c:'T3',s:'Ngữ pháp',t:'Ngữ pháp 语法',h:T3},...P]})}
 
 /* ---------- điều hướng trong bài ---------- */
@@ -406,10 +463,10 @@ const TTS={voice:null,cur:null,speed:store.get('speed',1)===1.25?1.25:1};
 const FEM=['tingting','ting-ting','lilian','lili','yu-shu','yushu','shasha','xiaoxiao','xiaoyi','huihui','yaoyao','xiaohan','xiaomo','google 普通话','google mandarin'];
 const MALE=['li-mu','limu','lisheng','yunxi','yunyang','yunjian','kangkang','liang','male'];
 const NOV=['eddy','shelley','grandma','grandpa','reed','rocko','sandy','flo','albert','junior','kathy','fred','ralph'];
-function tier(v){const t=((v.name||'')+' '+(v.voiceURI||'')).toLowerCase();if(/eloquence|novelty/.test(t)||NOV.includes((v.name||'').toLowerCase().split(/\s|\(/)[0]))return 0;if(/premium/.test(t))return 3;if(/enhanced|nâng cao/.test(t))return 2;return 1}
+function tier(v){const t=((v.name||'')+' '+(v.voiceURI||'')).toLowerCase();if(/eloquence|novelty/.test(t)||NOV.includes((v.name||'').toLowerCase().split(/\s|\(/)[0]))return 0;if(/premium|natural|online|neural/.test(t))return 3;if(/enhanced|nâng cao/.test(t))return 2;return 1}
 function vScore(v){const n=(v.name||'').toLowerCase();let s=tier(v)*1000+100;const fi=FEM.findIndex(x=>n.includes(x));if(fi>=0)s+=60-fi;if(MALE.some(x=>n.includes(x)))s-=80;return s}
 function zhV(){try{const seen=new Set();return speechSynthesis.getVoices().filter(v=>/zh[-_](CN|Hans)/i.test(v.lang)&&tier(v)>0).filter(v=>{const k=v.voiceURI||v.name;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>vScore(b)-vScore(a))}catch(e){return[]}}
-function pickVoice(){const vs=zhV();const saved=store.get('voice','');TTS.voice=vs.find(v=>v.name===saved)||vs[0]||null;const sel=$('#voice');sel.hidden=false;
+function pickVoice(){const vs=zhV();const saved=store.get('voice','');TTS.voice=vs.find(v=>v.name===saved)||vs[0]||null;const sel=$('#voice');sel.hidden=false;$('#vhint').hidden=!!(TTS.voice&&tier(TTS.voice)>=2)||store.get('vhintX',false);
  sel.innerHTML=`<optgroup label="Giọng">${vs.length?vs.map(v=>`<option value="${esc(v.name)}"${TTS.voice&&v.name===TTS.voice.name?' selected':''}>${esc(v.name.replace(/\s*\(.*?\)\s*/g,' ').trim())} · ${['','Phổ thông','Enhanced','Premium'][tier(v)]}</option>`).join(''):'<option value="">Chưa có giọng phổ thông</option>'}</optgroup><optgroup label="Tốc độ">${[1,1.25].map(x=>`<option value="__sp${x}">${TTS.speed===x?'✓ ':''}Tốc độ ${x}x</option>`).join('')}</optgroup>`}
 $('#voice').onchange=e=>{const v=e.target.value;if(v.startsWith('__sp')){TTS.speed=parseFloat(v.slice(4));store.set('speed',TTS.speed)}else if(v){store.set('voice',v)}pickVoice()};
 if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;[400,1500,4000].forEach(t=>setTimeout(pickVoice,t))}
@@ -429,16 +486,16 @@ const tbLessons=()=>TB.books.flatMap(b=>b.lessons.map(l=>({...l,book:b})));
 function home(){const k=store.get('known',{}),dn=store.get('done',{});const L0=INDEX[0];const nGt=tbLessons().length;
  app.innerHTML=`<div class="hero"><div class="wrap"><div style="opacity:.9">Chuẩn HSK 3.0 · cấp 4</div><div class="tgrid" aria-label="自学汉语"><span>自</span><span>学</span><span>汉</span><span>语</span></div><h1>Góc tự học tiếng Trung HSK4 của Linh</h1><div class="stats"><div class="stat"><b>${INDEX.length+nGt}</b>bài trên web</div><div class="stat"><b>${Object.keys(k).length}</b>thẻ đã nhớ</div><div class="stat"><b>${Object.values(dn).reduce((a,b)=>a+b.length,0)}</b>mục đã học xong</div></div></div></div>
  <div class="wrap"><div class="tracks">
-  <a class="track" href="#nc"><div class="tk1">Phần 1</div><div class="tkt">Tự học nâng cao HSK4</div><div class="tkz zh">进阶自学</div><p>Bài chủ đề đời sống hiện đại, tiếng lóng giới trẻ, bài nói HSKK — cập nhật theo tuần.</p><div class="tkm"><b>${INDEX.length}</b> bài · mới nhất ${L0?L0.date:''}</div>${L0?`<div class="tkl zh">${L0.title}</div>`:''}<span class="go2">Vào học →</span></a>
-  <a class="track" href="#gt"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><span class="go2">Vào học →</span></a>
+  <a class="track" href="#nc"><div class="tk1">Phần 1</div><div class="tkt">Tự học nâng cao HSK4</div><div class="tkz zh">进阶自学</div><p>Bài chủ đề đời sống hiện đại, tiếng lóng giới trẻ, bài nói HSKK — cập nhật theo tuần.</p><div class="tkm"><b>${INDEX.length}</b> bài · mới nhất ${L0?L0.date:''}</div><div class="tkv">${INDEX.slice(0,4).map(e=>`<span class="mini" title="${esc(e.title)}">${e.ic||''}</span>`).join('')}</div><span class="go2">Vào học →</span></a>
+  <a class="track" href="#gt"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}">`).join('')}</div><span class="go2">Vào học →</span></a>
  </div></div>`;window.scrollTo(0,0)}
 function ncList(){const L0=INDEX[0];
  app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học nâng cao HSK4 · bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
- <div class="wrap"><h2 style="margin-top:28px">Tất cả bài nâng cao</h2><div class="list">${INDEX.map((l,i)=>`<button type="button" class="lc" data-open="nc:${l.id}"><div class="d">${l.date}${i===0?'<span class="new">Mới</span>':''}</div><div class="t">${l.title}</div><div class="lv">${l.vi}</div><div class="hint">${doneN(l.id)}/${l.n||9} mục đã xong</div></button>`).join('')}</div></div>`;
+ <div class="wrap"><h2 style="margin-top:28px">Tất cả bài nâng cao</h2><div class="list">${INDEX.map((l,i)=>`<button type="button" class="lc" data-open="nc:${l.id}"><span class="lci" aria-hidden="true">${l.ic||''}</span><div class="d">${l.date}${i===0?'<span class="new">Mới</span>':''}</div><div class="t">${l.title}</div><div class="lv">${l.vi}</div><div class="hint">${doneN(l.id)}/${l.n||9} mục đã xong</div></button>`).join('')}</div></div>`;
  bindOpen();window.scrollTo(0,0)}
 function gtList(){
  app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><div class="tgrid" aria-label="新HSK教程"><span>新</span><span class="p">HSK</span><span>教</span><span>程</span></div><h1>Học theo giáo trình 新HSK教程 4</h1><p>Mỗi lesson: thẻ từ, từ vựng & ví dụ, ngữ pháp, bài tập dạng đề HSK4 (chuẩn 3.0).</p></div></div>
- <div class="wrap">${TB.books.map(b=>`<h2 style="margin-top:28px">${b.name} <span class="vi" style="font-size:16px;font-weight:400">· ${b.full}</span></h2>${b.lessons.length?`<div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><div class="d">Lesson ${l.id}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon">Quyển ${b.name} sẽ được cập nhật khi có tài liệu.</div>`}`).join('')}</div>`;
+ <div class="wrap">${TB.books.map(b=>`<div class="shelf"><img class="cover" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><div class="shi"><h2>${b.name}</h2><div class="zh">${b.full}</div><div class="hint">${b.lessons.length?b.lessons.length+' bài đã có trên web':'Sắp cập nhật'}</div></div></div>${b.lessons.length?`<div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci book" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></span><div class="d">Lesson ${l.id}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon">Quyển ${b.name} sẽ được cập nhật khi có tài liệu.</div>`}`).join('')}</div>`;
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
 function bindOpen(){$$('[data-open]').forEach(b=>b.onclick=()=>{location.hash=hashOf(b.dataset.open)})}
@@ -469,6 +526,9 @@ function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.cla
 $('#sup').onclick=()=>{MI=(MI-1+MK.length)%MK.length;goMark()};$('#sdn').onclick=()=>{MI=(MI+1)%MK.length;goMark()};$('#sx').onclick=clearMarks;
 $('#sbtn').onclick=()=>{$('#sp').hidden=false;$('#sq').focus()};$('#sclose').onclick=()=>{$('#sp').hidden=true};
 let st;$('#sq').oninput=e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value),200)};
+$('#zhf').value=store.get('zhf','kai');$('#zhf').onchange=e=>{const v=e.target.value;store.set('zhf',v);if(v==='kai')delete document.documentElement.dataset.zhf;else document.documentElement.dataset.zhf=v};
+$('#vhint').onclick=()=>{$('#vhint').hidden=true;store.set('vhintX',true)};
+const tt=$('#totop');addEventListener('scroll',()=>{tt.hidden=scrollY<500},{passive:true});tt.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 addEventListener('hashchange',route);
 Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;route()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});
 }
