@@ -337,6 +337,11 @@ a.go2{text-decoration:none;color:#fff}
 .lci.book{width:70px;height:auto;min-height:70px;border-radius:0;overflow:visible;background:none}
 .lci.book img{width:54px;height:auto;aspect-ratio:.69;object-fit:contain;border-radius:4px}
 @media(min-width:1000px){.tabs a{font-size:15.5px}.tabs a .tz{font-size:1.35em}}
+
+.txsel{display:inline-flex;align-items:center;gap:8px;margin:4px 0 6px;font-weight:600}
+.txsel select{min-height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px;font-size:16px;font-family:inherit;max-width:78vw}
+.gtc .ff .txt{width:auto;min-width:104px;height:104px;padding:0 10px;font-size:40px}
+.gtc .ff .txt.long{font-size:32px}
 </style>
 </head>
 <body>
@@ -378,6 +383,7 @@ function shell(o){
  const io=new IntersectionObserver(es=>{if(Date.now()<NAVLOCK)return;es.forEach(e=>{if(e.isIntersecting)setCur(e.target.id)})},{rootMargin:'-40% 0px -55% 0px'});
  $$('section').forEach(s=>io.observe(s));
  app.addEventListener('click',onClick);
+ $$('[data-txsel]').forEach(sel=>sel.onchange=()=>{const sb=sel.closest('.sb');$$('.txg',sb).forEach(g=>g.hidden=!!sel.value&&g.dataset.x!==sel.value)});
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
  $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
  addSpeakers(app);markTabs();countKnown();window.scrollTo(0,0)}
@@ -411,11 +417,12 @@ function ncLesson(L){
 
 /* ---------- bài giáo trình (新HSK教程) ---------- */
 const zhwrap=s=>s.replace(/([一-鿿][一-鿿，。、？！：；“”…（）／\/　_]*)/g,'<span class="zh zi">$1</span>');
+const txSel=L=>`<label class="txsel">Xem: <select data-txsel aria-label="Chọn bài khóa"><option value="">Tất cả bài khóa (${L.texts.length})</option>${L.texts.map(t=>`<option value="${t.n}">Bài khóa ${t.n} · ${t.zh}</option>`).join('')}</select></label>`;
 function gtLesson(L,book){
  const gw=L.words.map(w=>({w:w.h,py:w.p,cl:w.t,m:w.v,tip:w.n||'',x:w.x}));L.sets={gw};
  const T1=`<p class="intro">${L.words.length} từ · ${L.topic}. Chạm thẻ để lật; “Ôn thẻ” để học từng thẻ và ghi lại thẻ đã nhớ.</p><div class="bar"><button class="pill solid" type="button" data-deck="gw">Ôn thẻ (${gw.length})</button><button class="pill" type="button" data-flip="gw">Lật tất cả</button></div>`+
-  L.texts.map(t=>{const ws=gw.filter(w=>w.x===t.n);return `<h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3><div class="cards">${ws.map(c=>fcard(c,'v')).join('')}</div>`}).join('');
- const T2=L.texts.map(t=>`<h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3>`+L.words.filter(w=>w.x===t.n).map(w=>`<div class="box2 word"><div class="ph"><span class="hz zh">${w.h}</span><span class="py">${w.p}</span><span class="lt">${w.t}</span></div><div class="mean">${w.v}</div>${w.ex.map(ex).join('')}${w.n?`<div class="note">${w.n}</div>`:''}</div>`).join('')).join('');
+  txSel(L)+L.texts.map(t=>{const ws=gw.filter(w=>w.x===t.n);return `<div class="txg" data-x="${t.n}"><h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3><div class="cards gtc">${ws.map(c=>fcard(c,'v')).join('')}</div></div>`}).join('');
+ const T2=txSel(L)+L.texts.map(t=>`<div class="txg" data-x="${t.n}"><h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3>`+L.words.filter(w=>w.x===t.n).map(w=>`<div class="box2 word"><div class="ph"><span class="hz zh">${w.h}</span><span class="py">${w.p}</span><span class="lt">${w.t}</span></div><div class="mean">${w.v}</div>${w.ex.map(ex).join('')}${w.n?`<div class="note">${w.n}</div>`:''}</div>`).join('')+'</div>').join('');
  const T3=L.grammar.map((g,i)=>`<div class="gram"><div class="gt">${i+1}. ${g.k} <span class="pyc">${g.py}</span></div><div class="mean">${g.vi}</div><div class="form">${zhwrap(g.form)}</div><p>${g.ex1}</p>${g.ex.map(ex).join('')}${g.tips?`<ul class="tips">${g.tips.map(t=>`<li>${zhwrap(t)}</li>`).join('')}</ul>`:''}${g.book?`<div class="bk"><b>Bài “完成” trong sách</b>${g.book.map((b,j)=>`<div class="q"><div class="zh">(${j+1}) ${b[0]}</div>${ansBox([['',b[1],b[2]]])}</div>`).join('')}</div>`:''}</div>`).join('');
  let n=0;const L4='ABCDEF';
  const mc=(it,k)=>`<div class="q"><div class="zh">${k}. ${it.q}</div><div class="opts" data-a="${it.a}">${it.o.map((o,j)=>`<button type="button" class="opt" data-j="${j}"><b>${L4[j]}</b> <span class="zh">${o}</span></button>`).join('')}</div>${ansBox([[L4[it.a]+'　'+it.ans[0],it.ans[1],it.ans[2]]],it.why)}</div>`;
