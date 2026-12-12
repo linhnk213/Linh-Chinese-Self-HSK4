@@ -1,0 +1,1289 @@
+{
+"id": "12-12",
+"date": "12/12/2026",
+"full": "过年回家：抢票、催婚和“七大姑八大姨”",
+"title": "过年回家",
+"py": "guònián huí jiā: qiǎng piào, cuī hūn hé “qī dà gū bā dà yí”",
+"vi": "Tết của người trẻ Trung Quốc: săn vé xuân vận, bữa cơm tất niên, lì xì, xem mắt và những “câu hỏi xoáy” của họ hàng",
+"teacher": "<div class=\"teacher\"><div class=\"tt\">老师的话 <span>lǎoshī de huà · Lời cô giáo</span></div><div class=\"zh\">林，春节快到了！今天这一课很有“年味儿”：抢票、年夜饭、红包，还有每个年轻人都怕的“灵魂拷问”。学完以后，你要能用中文讲清楚中国人怎么过年，还要能礼貌又聪明地回答亲戚的问题。要求：“长辈”的“长”读 zhǎng，不是 cháng；“尴尬”是 gāngà，不是 gānggà。读错一次，就给老师发一个红包！</div><div class=\"py\">lín, chūnjié kuài dào le! jīntiān zhè yí kè hěn yǒu “niánwèir”: qiǎng piào, niányèfàn, hóngbāo, hái yǒu měi ge niánqīngrén dōu pà de “línghún kǎowèn”. xué wán yǐhòu, nǐ yào néng yòng zhōngwén jiǎng qīngchu zhōngguórén zěnme guònián, hái yào néng lǐmào yòu cōngming de huídá qīnqi de wèntí. yāoqiú: “zhǎngbèi” de “zhǎng” dú zhǎng, bú shì cháng; “gāngà” shì gāngà, bú shì gānggà. dú cuò yí cì, jiù gěi lǎoshī fā yí ge hóngbāo!</div><div class=\"vi\">→ Linh, Tết sắp đến rồi! Bài hôm nay đậm “vị Tết”: săn vé, cơm tất niên, lì xì, và cả những “câu hỏi xoáy” mà người trẻ nào cũng sợ. Học xong, em phải dùng tiếng Trung kể rõ người Trung Quốc ăn Tết thế nào, còn phải trả lời câu hỏi của họ hàng vừa lễ phép vừa khéo. Yêu cầu: chữ “长” trong “长辈” đọc zhǎng, không phải cháng; “尴尬” là gāngà, không phải gānggà. Đọc sai một lần — lì xì cho cô một bao!</div></div>",
+"culture": "<div class=\"culture\"><div class=\"ctt\">🇨🇳 Cô kể em nghe · Tết ở Trung Quốc khác Tết Việt chỗ nào?</div>Tết Nguyên đán 2027 rơi vào ngày <b>6/2/2027</b> (năm Đinh Mùi) — Việt Nam và Trung Quốc ăn Tết cùng ngày âm lịch. Khoảng 40 ngày quanh Tết gọi là <b>春运</b>: hàng trăm triệu người rời thành phố về quê, nên vé tàu phải “săn” trên app <b>12306</b> ngay lúc mở bán, hết vé thì đặt <b>候补</b> (hàng chờ). Đêm <b>除夕</b> (giao thừa) cả nhà ăn <b>年夜饭</b>: miền Bắc gói <b>饺子</b>, miền Nam hay ăn <b>年糕</b> và cá (年年有余 — năm nào cũng dư dả). Từ năm 1983, gần như nhà nào cũng bật <b>春晚</b> trên CCTV. Lì xì thì giống Việt Nam, nhưng người trẻ còn “<b>抢红包</b>” trong nhóm WeChat — ai bấm nhanh người đó được. Còn “nỗi sợ” lớn nhất của người trẻ là bàn ăn đầy họ hàng hỏi: có người yêu chưa, lương bao nhiêu, bao giờ mua nhà… Nghe quen không? 😄</div>",
+"goals": "<ul><li>Kể được người Trung Quốc ăn Tết thế nào: săn vé, sắm Tết, cơm tất niên, câu đối, pháo, Gala Tết, chúc Tết, lì xì.</li><li>Nắm 6 cấu trúc HSK4 mới: 好不容易(才), 每当……就……, 偏偏, 难免, 至于, 反正.</li><li>Hiểu 7 từ lóng: 灵魂拷问, 七大姑八大姨, 别人家的孩子, 社牛, 凡尔赛, 断亲, 反向春运.</li><li>Trả lời khéo “câu hỏi xoáy” của họ hàng; bài nói HSKK trung cấp phần 3 dài 1 phút 30 giây – 2 phút: “你喜欢过春节吗？现在的年轻人过年和以前有什么不一样？”</li></ul>",
+"vocab": [
+{
+"w": "春节",
+"py": "chūnjié",
+"cl": "danh từ",
+"m": "Tết Nguyên đán",
+"tip": "HV: XUÂN TIẾT. Chúc Tết: 春节快乐！",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 8v10\" stroke=\"#33414c\" stroke-width=\"3\"></path><ellipse cx=\"50\" cy=\"50\" fill=\"#c0392b\" rx=\"30\" ry=\"28\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M50 22v56M34 26q-10 24 0 48M66 26q10 24 0 48\" stroke=\"#f2b632\" stroke-width=\"2.5\"></path><rect fill=\"#f2b632\" height=\"6\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"24\" x=\"38\" y=\"18\"></rect><rect fill=\"#f2b632\" height=\"6\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"24\" x=\"38\" y=\"76\"></rect><path d=\"M44 82v10M50 82v12M56 82v10\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "春运",
+"py": "chūnyùn",
+"cl": "danh từ",
+"m": "mùa cao điểm đi lại dịp Tết",
+"tip": "春节 + 运输 (vận tải) — “cuộc di cư lớn nhất hành tinh”.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"22\" cy=\"40\" fill=\"#fbe0db\" r=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M10 70q0-18 12-18t12 18\" fill=\"#fbe0db\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"50\" cy=\"34\" fill=\"#dfeef7\" r=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M38 64q0-18 12-18t12 18\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"78\" cy=\"40\" fill=\"#fde8c4\" r=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M66 70q0-18 12-18t12 18\" fill=\"#fde8c4\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#c0392b\" height=\"16\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"18\" x=\"58\" y=\"68\"></rect><path d=\"M8 90h84\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M16 90l6-8l6 8\" stroke=\"#33414c\" stroke-width=\"2\"></path></svg>"
+},
+{
+"w": "抢票",
+"py": "qiǎng piào",
+"cl": "động từ li hợp",
+"m": "săn vé, giành vé",
+"tip": "抢 có 扌 (tay) = giành. 抢到票 / 抢不到票.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fde8c4\" height=\"36\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" transform=\"rotate(-10 40 46)\" width=\"60\" x=\"10\" y=\"28\"></rect><path d=\"M24 38l30-5M26 48l20-3\" stroke=\"#c0392b\" stroke-width=\"3\"></path><path d=\"M58 92c-4-12 0-22 8-26l10-6c4-2 7 2 5 5l-6 7l12-1c4 0 5 5 2 7l-8 12\" fill=\"#f6d5b8\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M80 18l6-8M86 28l9-3M72 14l1-9\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "高铁",
+"py": "gāotiě",
+"cl": "danh từ",
+"m": "tàu cao tốc",
+"tip": "Viết tắt 高速铁路. 坐高铁回家.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 66V46q0-14 18-16h44q22 2 24 30v6z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M70 34q14 4 18 18H70z\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#dfeef7\" height=\"10\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"12\" x=\"18\" y=\"38\"></rect><rect fill=\"#dfeef7\" height=\"10\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"12\" x=\"38\" y=\"38\"></rect><path d=\"M8 56h86\" stroke=\"#c0392b\" stroke-width=\"4\"></path><path d=\"M4 80h92\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"26\" cy=\"72\" fill=\"#33414c\" r=\"4\"></circle><circle cx=\"72\" cy=\"72\" fill=\"#33414c\" r=\"4\"></circle></svg>"
+},
+{
+"w": "老家",
+"py": "lǎojiā",
+"cl": "danh từ",
+"m": "quê nhà",
+"tip": "回老家过年 = về quê ăn Tết.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 50L50 20l36 30\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3.5\"></path><rect fill=\"#fff\" height=\"38\" stroke=\"#33414c\" stroke-width=\"3\" width=\"56\" x=\"22\" y=\"48\"></rect><rect fill=\"#c0392b\" height=\"24\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"12\" x=\"44\" y=\"62\"></rect><rect fill=\"#dfeef7\" height=\"10\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"10\" x=\"28\" y=\"56\"></rect><path d=\"M80 30q6-6 0-14q8 4 6 16\" stroke=\"#999\" stroke-width=\"2.5\"></path><path d=\"M10 88h80\" stroke=\"#3c8d40\" stroke-width=\"4\"></path></svg>"
+},
+{
+"w": "团圆",
+"py": "tuányuán",
+"cl": "động từ",
+"m": "đoàn tụ, sum họp",
+"tip": "HV: ĐOÀN VIÊN; 圆 = tròn đầy. Láy: 团团圆圆.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"54\" fill=\"#fde8c4\" r=\"22\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"50\" cy=\"20\" fill=\"#fbe0db\" r=\"7\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"50\" cy=\"88\" fill=\"#dfeef7\" r=\"7\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"16\" cy=\"54\" fill=\"#e1f0d8\" r=\"7\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"84\" cy=\"54\" fill=\"#f3e0f7\" r=\"7\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"26\" cy=\"30\" fill=\"#fbe0db\" r=\"6\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"74\" cy=\"78\" fill=\"#dfeef7\" r=\"6\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M44 50q6 8 12 0\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "年夜饭",
+"py": "niányèfàn",
+"cl": "danh từ",
+"m": "bữa cơm tất niên (tối giao thừa)",
+"tip": "年 năm + 夜 đêm + 饭 cơm.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 60h84\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M14 60q0 26 36 26t36-26\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><ellipse cx=\"50\" cy=\"52\" fill=\"#f2a541\" rx=\"26\" ry=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M30 50q20-10 40 0\" stroke=\"#c0392b\" stroke-width=\"3\"></path><path d=\"M36 34q-4-6 0-12M50 34q-4-6 0-14M64 34q-4-6 0-12\" stroke=\"#999\" stroke-width=\"2.5\"></path><path d=\"M80 20l-16 30M88 24l-18 28\" stroke=\"#8b5a3c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "饺子",
+"py": "jiǎozi",
+"cl": "danh từ",
+"m": "sủi cảo, há cảo",
+"tip": "包饺子 = gói sủi cảo; món Tết của miền Bắc Trung Quốc.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 60q4-28 38-28t38 28q-38 10-76 0z\" fill=\"#fff8ea\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M22 46q4 4 6-2q4 4 6-2q4 4 6-2q4 4 6-2q4 4 6-2q4 4 6-2q4 4 6 2\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><ellipse cx=\"50\" cy=\"80\" rx=\"40\" ry=\"8\" stroke=\"#2e6b8a\" stroke-width=\"3\"></ellipse></svg>"
+},
+{
+"w": "春联",
+"py": "chūnlián",
+"cl": "danh từ",
+"m": "câu đối Tết",
+"tip": "联 = đôi, cặp. 贴春联 dán câu đối.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#c0392b\" height=\"78\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"3\" width=\"16\" x=\"12\" y=\"10\"></rect><rect fill=\"#c0392b\" height=\"78\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"3\" width=\"16\" x=\"72\" y=\"10\"></rect><rect fill=\"#c0392b\" height=\"12\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"28\" x=\"36\" y=\"10\"></rect><path d=\"M16 22h8M16 36h8M16 50h8M16 64h8M16 78h8M76 22h8M76 36h8M76 50h8M76 64h8M76 78h8\" stroke=\"#f2b632\" stroke-width=\"3\"></path><rect fill=\"#c0392b\" height=\"24\" stroke=\"#33414c\" stroke-width=\"2.5\" transform=\"rotate(45 50 56)\" width=\"24\" x=\"38\" y=\"44\"></rect><text fill=\"#f2b632\" font-family=\"Noto Sans SC\" font-size=\"15\" text-anchor=\"middle\" transform=\"rotate(180 50 56)\" x=\"50\" y=\"62\">福</text></svg>"
+},
+{
+"w": "贴",
+"py": "tiē",
+"cl": "động từ",
+"m": "dán",
+"tip": "贝 + 占. 贴福字: dán ngược chữ 福 = “福到了”.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fbe0db\" height=\"60\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"56\" x=\"20\" y=\"20\"></rect><path d=\"M14 22l18-6l2 10l-18 6z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M68 74l18-6l2 10l-18 6z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M34 40h28M34 52h28M34 64h18\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "鞭炮",
+"py": "biānpào",
+"cl": "danh từ",
+"m": "pháo (pháo dây)",
+"tip": "炮 có 火. 放鞭炮 = đốt pháo (không nói 打鞭炮).",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 8q8 6 0 12\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M50 20v70\" stroke=\"#33414c\" stroke-width=\"2\"></path><rect fill=\"#c0392b\" height=\"18\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" transform=\"rotate(-25 40 33)\" width=\"12\" x=\"34\" y=\"24\"></rect><rect fill=\"#c0392b\" height=\"18\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" transform=\"rotate(25 60 47)\" width=\"12\" x=\"54\" y=\"38\"></rect><rect fill=\"#c0392b\" height=\"18\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" transform=\"rotate(-25 40 63)\" width=\"12\" x=\"34\" y=\"54\"></rect><rect fill=\"#c0392b\" height=\"18\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" transform=\"rotate(25 60 77)\" width=\"12\" x=\"54\" y=\"68\"></rect><path d=\"M18 18l-8-6M14 30H4M84 18l8-6M86 30h10\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "春晚",
+"py": "chūnwǎn",
+"cl": "danh từ",
+"m": "Gala Tết đêm giao thừa (CCTV)",
+"tip": "Viết tắt 春节联欢晚会. 看春晚.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#33414c\" height=\"56\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"84\" x=\"8\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"44\" rx=\"2\" width=\"72\" x=\"14\" y=\"22\"></rect><path d=\"M30 60q20-26 40 0\" stroke=\"#f2b632\" stroke-width=\"3\"></path><circle cx=\"50\" cy=\"40\" fill=\"#f2b632\" r=\"6\"></circle><path d=\"M36 86h28M50 72v14\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "守岁",
+"py": "shǒusuì",
+"cl": "động từ",
+"m": "thức đón giao thừa",
+"tip": "守 canh giữ + 岁 năm/tuổi.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"46\" cy=\"54\" fill=\"#fff\" r=\"32\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M46 54V28M46 54l2-24\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path><circle cx=\"46\" cy=\"54\" fill=\"#33414c\" r=\"3\"></circle><path d=\"M46 26v4M46 78v4M18 54h4M70 54h4\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M84 10a10 10 0 1 0 8 16a8 8 0 1 1-8-16z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "拜年",
+"py": "bàinián",
+"cl": "động từ li hợp",
+"m": "chúc Tết",
+"tip": "给奶奶拜年 ✓ — ✗ 拜年奶奶.",
+"ic": ""
+},
+{
+"w": "红包",
+"py": "hóngbāo",
+"cl": "danh từ",
+"m": "bao lì xì",
+"tip": "发红包 phát lì xì; 抢红包 giành lì xì trên WeChat.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#c0392b\" height=\"80\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"52\" x=\"24\" y=\"10\"></rect><path d=\"M24 30q26 16 52 0\" stroke=\"#8e1e14\" stroke-width=\"3\"></path><circle cx=\"50\" cy=\"38\" fill=\"#f2b632\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M38 62h24M38 72h24\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "压岁钱",
+"py": "yāsuìqián",
+"cl": "danh từ",
+"m": "tiền mừng tuổi",
+"tip": "压 đè + 岁 tuổi: “giữ tuổi” cho trẻ, trừ tà.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"40\" cy=\"74\" fill=\"#f2b632\" rx=\"24\" ry=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><ellipse cx=\"40\" cy=\"64\" fill=\"#f2b632\" rx=\"24\" ry=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><ellipse cx=\"40\" cy=\"54\" fill=\"#f2b632\" rx=\"24\" ry=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><rect fill=\"#c0392b\" height=\"40\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"3\" transform=\"rotate(12 75 42)\" width=\"26\" x=\"62\" y=\"22\"></rect><circle cx=\"74\" cy=\"36\" fill=\"#f2b632\" r=\"5\"></circle></svg>"
+},
+{
+"w": "亲戚",
+"py": "qīnqi",
+"cl": "danh từ",
+"m": "họ hàng",
+"tip": "戚 đọc nhẹ. 走亲戚 = đi thăm họ hàng.",
+"ic": ""
+},
+{
+"w": "长辈",
+"py": "zhǎngbèi",
+"cl": "danh từ",
+"m": "bề trên, người lớn trong họ",
+"tip": "长 đọc zhǎng (lớn), KHÔNG phải cháng!",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"44\" cy=\"26\" fill=\"#f6d5b8\" r=\"12\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M32 22q12-14 24 0\" stroke=\"#bbb\" stroke-width=\"4\"></path><path d=\"M24 90V62q0-18 20-18t20 18v28\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M72 50v40\" stroke=\"#8b5a3c\" stroke-width=\"4\"></path><path d=\"M64 50q8-8 14 0\" stroke=\"#8b5a3c\" stroke-width=\"4\"></path></svg>"
+},
+{
+"w": "晚辈",
+"py": "wǎnbèi",
+"cl": "danh từ",
+"m": "bề dưới, con cháu",
+"tip": "晚 muộn → thế hệ sinh sau. Đối lại 长辈.",
+"ic": ""
+},
+{
+"w": "年货",
+"py": "niánhuò",
+"cl": "danh từ",
+"m": "đồ sắm Tết",
+"tip": "办年货 = sắm Tết. 货 = hàng hoá.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 36h60l-6 54H26z\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 36q0-20 14-20t14 20\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"34\" cy=\"30\" fill=\"#f2a541\" r=\"8\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><rect fill=\"#f2b632\" height=\"18\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"14\" x=\"56\" y=\"20\"></rect><text fill=\"#f2b632\" font-family=\"Noto Sans SC\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" x=\"50\" y=\"74\">年</text></svg>"
+},
+{
+"w": "年终奖",
+"py": "niánzhōngjiǎng",
+"cl": "danh từ",
+"m": "thưởng cuối năm, thưởng Tết",
+"tip": "年终 cuối năm + 奖 thưởng. 发年终奖.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#c0392b\" height=\"48\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"3\" width=\"68\" x=\"16\" y=\"40\"></rect><rect fill=\"#e0533f\" height=\"14\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"76\" x=\"12\" y=\"30\"></rect><path d=\"M50 30v58\" stroke=\"#f2b632\" stroke-width=\"5\"></path><path d=\"M50 30q-18-20-20-6q2 6 20 6q18 0 20-6q-2-14-20 6\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><text fill=\"#f2b632\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" x=\"68\" y=\"74\">¥</text></svg>"
+},
+{
+"w": "催婚",
+"py": "cuī hūn",
+"cl": "động từ",
+"m": "giục cưới",
+"tip": "催 (亻) giục người + 婚 hôn nhân.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"60\" r=\"22\" stroke=\"#f2b632\" stroke-width=\"6\"></circle><path d=\"M30 38l8-12l8 12z\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><circle cx=\"74\" cy=\"30\" fill=\"#fff\" r=\"16\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M74 30v-9M74 30l7 4\" stroke=\"#c0392b\" stroke-width=\"3\"></path><path d=\"M60 12l-4-4M88 12l4-4\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M66 70h22M70 80h18\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "相亲",
+"py": "xiāngqīn",
+"cl": "động từ",
+"m": "đi xem mắt",
+"tip": "相 đọc xiāng (lẫn nhau). 去相亲.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 56h26v18q0 10-13 10t-13-10z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M38 62q8 0 6 8t-6 4\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M58 56h26v18q0 10-13 10t-13-10z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M58 62q-8 0-6 8t6 4\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M50 40c-8-6-14-10-14-16a7 7 0 0 1 14-2a7 7 0 0 1 14 2c0 6-6 10-14 16z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M6 90h88\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "对象",
+"py": "duìxiàng",
+"cl": "danh từ",
+"m": "người yêu (khẩu ngữ)",
+"tip": "有对象了吗？= Có người yêu chưa?",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"34\" fill=\"#f6d5b8\" r=\"12\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M14 88V66q0-16 18-16t18 16v22\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"68\" cy=\"34\" fill=\"#f6d5b8\" r=\"12\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M50 88V66q0-16 18-16t18 16v22\" fill=\"#fbe0db\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M50 22c-4-3-7-5-7-8a3.5 3.5 0 0 1 7-1a3.5 3.5 0 0 1 7 1c0 3-3 5-7 8z\" fill=\"#e0533f\"></path></svg>"
+},
+{
+"w": "单身",
+"py": "dānshēn",
+"cl": "tính từ",
+"m": "độc thân",
+"tip": "HV: ĐƠN THÂN. 我还单身.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"30\" fill=\"#f6d5b8\" r=\"13\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M30 90V68q0-18 20-18t20 18v22\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><text fill=\"#c0392b\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" x=\"82\" y=\"34\">1</text></svg>"
+},
+{
+"w": "收入",
+"py": "shōurù",
+"cl": "danh từ",
+"m": "thu nhập",
+"tip": "HV: THU NHẬP — giống hệt tiếng Việt.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#8b5a3c\" height=\"50\" rx=\"8\" stroke=\"#33414c\" stroke-width=\"3\" width=\"70\" x=\"12\" y=\"30\"></rect><rect fill=\"#a8734f\" height=\"18\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"3\" width=\"28\" x=\"60\" y=\"46\"></rect><circle cx=\"70\" cy=\"55\" fill=\"#f2b632\" r=\"3\"></circle><path d=\"M40 6v20M32 18l8 8l8-8\" stroke=\"#3c8d40\" stroke-width=\"4\"></path></svg>"
+},
+{
+"w": "唠叨",
+"py": "láodao",
+"cl": "động từ",
+"m": "cằn nhằn, nói đi nói lại",
+"tip": "Cả hai chữ đều có 口 — miệng nói mãi.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 14h40v22H26l-8 8v-8H8z\" fill=\"#fbe0db\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M52 30h40v22H82v8l-8-8H52z\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M14 58h40v22H34l-8 8v-8H14z\" fill=\"#fde8c4\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M16 25h24M60 41h24M22 69h24\" stroke=\"#33414c\" stroke-dasharray=\"3 4\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "代沟",
+"py": "dàigōu",
+"cl": "danh từ",
+"m": "khoảng cách thế hệ",
+"tip": "代 thế hệ + 沟 cái rãnh: “hố” giữa hai thế hệ.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 50h34l4 40H4z\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M96 50H62l-4 40h38z\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"20\" cy=\"30\" fill=\"#f6d5b8\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M20 37v13\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M14 22q6-6 12 0\" stroke=\"#bbb\" stroke-width=\"3\"></path><circle cx=\"80\" cy=\"30\" fill=\"#f6d5b8\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M80 37v13\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M42 30h16\" stroke=\"#c0392b\" stroke-dasharray=\"3 4\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "尴尬",
+"py": "gāngà",
+"cl": "tính từ",
+"m": "ngượng, khó xử",
+"tip": "Thanh 1 + thanh 4: gān gà. Hai chữ có 尢.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"54\" fill=\"#f2b632\" r=\"32\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M34 48h8M56 48h8\" stroke=\"#33414c\" stroke-width=\"3.5\"></path><path d=\"M36 68h24\" stroke=\"#33414c\" stroke-width=\"3.5\"></path><path d=\"M82 20q-8 12 0 16q8-4 0-16z\" fill=\"#dfeef7\" stroke=\"#2e6b8a\" stroke-width=\"2.5\"></path><path d=\"M28 60l-6 3M68 60l6 3\" stroke=\"#e0533f\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "孝顺",
+"py": "xiàoshùn",
+"cl": "động từ / tính từ",
+"m": "hiếu thảo",
+"tip": "孝: 子 cõng 老 (người già) trên lưng.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 44c-10-8-18-14-18-22a9 9 0 0 1 18-3a9 9 0 0 1 18 3c0 8-8 14-18 22z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M10 72q14-8 26-2l14 6q6 3 2 8l-20-2\" fill=\"#f6d5b8\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M90 72q-14-8-26-2l-14 6\" fill=\"#f6d5b8\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M14 90h72\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "年味",
+"py": "niánwèi",
+"cl": "danh từ",
+"m": "không khí Tết, “vị Tết”",
+"tip": "Hay nói: 年味儿越来越淡了.",
+"ic": ""
+},
+{
+"w": "攀比",
+"py": "pānbǐ",
+"cl": "động từ",
+"m": "so bì, đua đòi",
+"tip": "攀 trèo + 比 so: trèo lên để so với người khác.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#dfeef7\" height=\"30\" stroke=\"#33414c\" stroke-width=\"3\" width=\"16\" x=\"14\" y=\"58\"></rect><rect fill=\"#f2b632\" height=\"50\" stroke=\"#33414c\" stroke-width=\"3\" width=\"16\" x=\"42\" y=\"38\"></rect><rect fill=\"#c0392b\" height=\"72\" stroke=\"#33414c\" stroke-width=\"3\" width=\"16\" x=\"70\" y=\"16\"></rect><path d=\"M22 50l26-22l28-18\" stroke=\"#33414c\" stroke-dasharray=\"4 4\" stroke-width=\"2.5\"></path><path d=\"M8 90h84\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "祝福",
+"py": "zhùfú",
+"cl": "động từ / danh từ",
+"m": "chúc phúc; lời chúc",
+"tip": "Cả hai chữ đều có 礻 — liên quan điều may.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 10l9 22l24 2l-18 15l6 23l-21-13l-21 13l6-23l-18-15l24-2z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M14 80l4 8M86 80l-4 8M50 84v10\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+}
+],
+"phr": [
+{
+"w": "回家过年",
+"py": "huí jiā guònián",
+"lt": "(cụm động từ)",
+"m": "về nhà ăn Tết",
+"ex": [
+"不管多远，我每年都要回家过年。",
+"bùguǎn duō yuǎn, wǒ měi nián dōu yào huí jiā guònián.",
+"Dù xa đến mấy, năm nào mình cũng phải về nhà ăn Tết."
+]
+},
+{
+"w": "抢不到票 / 排候补",
+"py": "qiǎng bu dào piào / pái hòubǔ",
+"lt": "(cụm khẩu ngữ)",
+"m": "không giành được vé / xếp hàng chờ vé (đặt chờ)",
+"ex": [
+"票又抢不到，我只好先排候补。",
+"piào yòu qiǎng bu dào, wǒ zhǐhǎo xiān pái hòubǔ.",
+"Lại không săn được vé, mình đành đặt chờ trước."
+]
+},
+{
+"w": "一家人团团圆圆",
+"py": "yì jiā rén tuántuán yuányuán",
+"lt": "(câu chúc / miêu tả)",
+"m": "cả nhà sum vầy đông đủ",
+"ex": [
+"除夕晚上，一家人团团圆圆地吃年夜饭。",
+"chúxī wǎnshang, yì jiā rén tuántuán yuányuán de chī niányèfàn.",
+"Tối giao thừa, cả nhà quây quần ăn bữa cơm tất niên."
+]
+},
+{
+"w": "过年好！/ 新年快乐，万事如意！",
+"py": "guònián hǎo! / xīnnián kuàilè, wànshì rúyì!",
+"lt": "(câu chúc)",
+"m": "Chúc mừng năm mới! / Năm mới vui vẻ, vạn sự như ý!",
+"ex": [
+"奶奶，过年好！祝您身体健康，万事如意！",
+"nǎinai, guònián hǎo! zhù nín shēntǐ jiànkāng, wànshì rúyì!",
+"Bà ơi, chúc mừng năm mới! Chúc bà mạnh khoẻ, vạn sự như ý!"
+]
+},
+{
+"w": "有对象了吗？",
+"py": "yǒu duìxiàng le ma?",
+"lt": "(câu hỏi “kinh điển”)",
+"m": "có người yêu chưa?",
+"ex": [
+"一进门，三姨就问：“有对象了吗？”",
+"yí jìn mén, sān yí jiù wèn: “yǒu duìxiàng le ma?”",
+"Vừa bước vào nhà, dì ba đã hỏi: “Có người yêu chưa?”"
+]
+},
+{
+"w": "大过年的……",
+"py": "dà guònián de……",
+"lt": "(cụm khẩu ngữ)",
+"m": "đang ngày Tết mà… (đừng làm chuyện không vui)",
+"ex": [
+"大过年的，别吵架了，好好吃饭吧。",
+"dà guònián de, bié chǎojià le, hǎohāo chīfàn ba.",
+"Đang Tết mà, đừng cãi nhau nữa, ăn cơm đàng hoàng đi."
+]
+},
+{
+"w": "报喜不报忧",
+"py": "bào xǐ bú bào yōu",
+"lt": "(thành ngữ)",
+"m": "chỉ báo tin vui, giấu tin buồn",
+"ex": [
+"我在外面工作，跟爸妈打电话总是报喜不报忧。",
+"wǒ zài wàimiàn gōngzuò, gēn bà mā dǎ diànhuà zǒngshì bào xǐ bú bào yōu.",
+"Mình đi làm xa, gọi điện cho bố mẹ toàn báo tin vui, giấu chuyện buồn."
+]
+},
+{
+"w": "一年到头",
+"py": "yì nián dào tóu",
+"lt": "(cụm khẩu ngữ)",
+"m": "quanh năm suốt tháng",
+"ex": [
+"一年到头都在加班，过年总算能休息几天了。",
+"yì nián dào tóu dōu zài jiābān, guònián zǒngsuàn néng xiūxi jǐ tiān le.",
+"Quanh năm tăng ca, Tết cuối cùng cũng được nghỉ mấy ngày."
+]
+},
+{
+"w": "走亲戚",
+"py": "zǒu qīnqi",
+"lt": "(cụm động từ)",
+"m": "đi thăm họ hàng (dịp Tết)",
+"ex": [
+"初二我们要去外婆家走亲戚。",
+"chū’èr wǒmen yào qù wàipó jiā zǒu qīnqi.",
+"Mùng hai nhà mình phải sang nhà bà ngoại thăm họ hàng."
+]
+},
+{
+"w": "给……发红包",
+"py": "gěi……fā hóngbāo",
+"lt": "(cấu trúc)",
+"m": "lì xì cho ai",
+"ex": [
+"今年我第一次给弟弟妹妹发红包。",
+"jīnnián wǒ dì-yī cì gěi dìdi mèimei fā hóngbāo.",
+"Năm nay lần đầu tiên mình lì xì cho các em."
+]
+}
+],
+"warnA1": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Lỗi người Việt hay mắc</div><div class=\"wi\"><b>拜年, 结婚 không mang tân ngữ trực tiếp:</b> ✗ 拜年奶奶 → ✓ <b>给</b>奶奶拜年. ✗ 她结婚了一个医生 → ✓ 她<b>跟</b>一个医生结婚了 / 她<b>嫁给</b>了一个医生.</div><div class=\"wi\"><b>Đa âm:</b> 长辈 <b>zhǎng</b>bèi (không phải cháng); 相亲 <b>xiāng</b>qīn (không phải xiàng); 亲戚 qīn<b>qi</b> (chữ sau đọc nhẹ).</div><div class=\"wi\"><b>Chúc Tết đúng cách:</b> 春节快乐 / 新年快乐 / 过年好 đều đúng. Nhưng KHÔNG nói “新年好快乐”. Với người lớn dùng <b>您</b>: 祝您身体健康！</div><div class=\"wi\"><b>团圆</b> đọc tuán<b>yuán</b> — người Việt hay đọc vội thành “tuányán”, mất âm u. Tròn môi khi đọc yuán!</div></div>",
+"gram": [
+{
+"t": "1. 好不容易(才)…… <span class=\"pyc\">hǎo bù róngyì (cái)……</span>",
+"x": "“Khó khăn lắm mới…”. Đứng <b>sau chủ ngữ, trước động từ</b>, thường đi với <b>才</b>; vế sau hay là kết quả đạt được sau bao vất vả.",
+"ex": [
+[
+"我好不容易才抢到一张回家的高铁票。",
+"wǒ hǎo bù róngyì cái qiǎng dào yì zhāng huí jiā de gāotiě piào.",
+"Mình khó khăn lắm mới săn được một vé tàu cao tốc về nhà."
+],
+[
+"一年到头，好不容易放几天假，当然要回家。",
+"yì nián dào tóu, hǎo bù róngyì fàng jǐ tiān jià, dāngrán yào huí jiā.",
+"Cả năm trời, vất vả lắm mới được nghỉ mấy ngày, đương nhiên phải về nhà."
+]
+],
+"n": "<b>注意:</b> 好不容易 = 好容易 (cùng nghĩa “rất khó”!) — người Việt hay tưởng 好容易 là “rất dễ”. Còn 很容易 mới là “rất dễ”. ✗ 我很不容易抢到票 → ✓ 我好不容易才抢到票."
+},
+{
+"t": "2. 每当……(的时候)，……就/都…… <span class=\"pyc\">měi dāng……(de shíhou), ……jiù/dōu……</span>",
+"x": "“Mỗi khi… thì…” — nói chuyện <b>lặp lại có quy luật</b>. Vế sau thường có 就 hoặc 都. Văn viết có 每逢 + ngày lễ.",
+"ex": [
+[
+"每当快过年的时候，妈妈就开始打电话问我哪天回家。",
+"měi dāng kuài guònián de shíhou, māma jiù kāishǐ dǎ diànhuà wèn wǒ nǎ tiān huí jiā.",
+"Mỗi khi sắp Tết, mẹ lại bắt đầu gọi điện hỏi mình ngày nào về."
+],
+[
+"每逢春节，七大姑八大姨都会问同样的问题。",
+"měi féng chūnjié, qī dà gū bā dà yí dōu huì wèn tóngyàng de wèntí.",
+"Cứ đến Tết là cả đám họ hàng lại hỏi cùng một câu hỏi."
+]
+],
+"n": "<b>注意:</b> 每当 đi với một <b>sự việc/thời điểm</b> (+的时候/时), ✗ 每当春节 → ✓ 每当春节到来的时候 / 每逢春节. 每逢 thì đi thẳng với ngày lễ: 每逢佳节, 每逢周末."
+},
+{
+"t": "3. 偏偏 <span class=\"pyc\">piānpiān</span>",
+"x": "“Lại cứ, lại đúng…” — sự việc <b>trái với mong muốn</b> hoặc ai đó cố tình làm ngược. Mang sắc thái bực mình, bất lực.",
+"ex": [
+[
+"我最怕别人问收入，二姨偏偏问了三次。",
+"wǒ zuì pà biérén wèn shōurù, èr yí piānpiān wèn le sān cì.",
+"Mình sợ nhất người ta hỏi thu nhập, thế mà dì hai lại cứ hỏi tận ba lần."
+],
+[
+"我想早点儿回家，偏偏这时候老板让我加班。",
+"wǒ xiǎng zǎo diǎnr huí jiā, piānpiān zhè shíhou lǎobǎn ràng wǒ jiābān.",
+"Mình muốn về sớm, đúng lúc ấy sếp lại bắt tăng ca."
+]
+],
+"n": "<b>注意:</b> 偏偏 đứng được <b>trước chủ ngữ</b> (偏偏这时候…) hoặc sau chủ ngữ. 偏 (một chữ) chỉ đứng <b>trước động từ</b> và hay đi với 要/不: 你不让我去，我偏要去！ Đừng nhầm với 骗 piàn (lừa)."
+},
+{
+"t": "4. 难免 <span class=\"pyc\">nánmiǎn</span>",
+"x": "“Khó tránh khỏi” — điều không hay rất dễ xảy ra, là chuyện bình thường. Thường + 会 / 有点儿 / 有些.",
+"ex": [
+[
+"很久没回家，跟爸妈难免会有代沟。",
+"hěn jiǔ méi huí jiā, gēn bà mā nánmiǎn huì yǒu dàigōu.",
+"Lâu rồi không về nhà, khó tránh có khoảng cách thế hệ với bố mẹ."
+],
+[
+"第一次见男朋友的家人，难免有点儿紧张。",
+"dì-yī cì jiàn nán péngyou de jiārén, nánmiǎn yǒudiǎnr jǐnzhāng.",
+"Lần đầu gặp gia đình bạn trai, khó tránh khỏi hơi căng thẳng."
+]
+],
+"n": "<b>注意:</b> Sau 难免 là điều <b>không mong muốn</b>. ✗ 过年难免很开心 → ✓ 过年难免会累. Cách nói khẩu ngữ tương đương: <b>免不了</b> miǎn bu liǎo (过年免不了被催婚)."
+},
+{
+"t": "5. 至于 <span class=\"pyc\">zhìyú</span>",
+"x": "“Còn về…, còn (chuyện)…” — chuyển sang <b>một chủ đề khác</b> có liên quan, thường ở đầu vế sau.",
+"ex": [
+[
+"今年我会回家过年，至于什么时候结婚，那是我自己的事。",
+"jīnnián wǒ huì huí jiā guònián, zhìyú shénme shíhou jiéhūn, nà shì wǒ zìjǐ de shì.",
+"Năm nay con sẽ về ăn Tết, còn chuyện bao giờ cưới thì đó là việc của con."
+],
+[
+"年货我已经买好了，至于红包，你去银行换点儿新钱吧。",
+"niánhuò wǒ yǐjīng mǎi hǎo le, zhìyú hóngbāo, nǐ qù yínháng huàn diǎnr xīn qián ba.",
+"Đồ Tết mẹ mua xong rồi, còn lì xì thì con ra ngân hàng đổi ít tiền mới nhé."
+]
+],
+"n": "<b>注意:</b> Đừng nhầm với <b>关于</b> (về, liên quan đến): 关于 mở đầu câu nói về một chủ đề (关于春节，我知道很多), còn 至于 dùng khi <b>đã nói xong A, chuyển sang B</b>. ✗ 至于春节，我有一个问题 (khi chưa nói gì trước đó)."
+},
+{
+"t": "6. 反正 <span class=\"pyc\">fǎnzhèng</span>",
+"x": "“Đằng nào thì, dù sao thì” — dù hoàn cảnh thế nào, kết quả/thái độ <b>không đổi</b>; hoặc đưa ra lý do “đằng nào cũng…”.",
+"ex": [
+[
+"不管他们怎么说，反正我不去相亲。",
+"bùguǎn tāmen zěnme shuō, fǎnzhèng wǒ bú qù xiāngqīn.",
+"Dù họ nói gì, đằng nào con cũng không đi xem mắt."
+],
+[
+"别着急抢票了，反正我们开车回去。",
+"bié zháojí qiǎng piào le, fǎnzhèng wǒmen kāichē huíqu.",
+"Đừng vội săn vé nữa, đằng nào nhà mình cũng lái xe về."
+]
+],
+"n": "<b>注意:</b> 反正 hay đi sau 不管/无论 ở vế trước. Nó đứng <b>đầu vế câu hoặc trước chủ ngữ</b>: 反正我不去 ✓, ✗ 我不去反正. Đừng dịch máy móc là “ngược chính” nhé!"
+}
+],
+"warnA2": "",
+"slang": [
+{
+"w": "灵魂拷问",
+"py": "línghún kǎowèn",
+"cl": "danh từ",
+"m": "câu hỏi “xoáy”, khó trả lời mà ai cũng sợ",
+"lit": "Nghĩa đen: “tra hỏi linh hồn”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 6l-30 84h60z\" fill=\"#fff4c9\" stroke=\"#f2b632\" stroke-width=\"2\"></path><circle cx=\"50\" cy=\"12\" fill=\"#33414c\" r=\"6\"></circle><text fill=\"#c0392b\" font-family=\"Fira Sans\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" x=\"50\" y=\"76\">?</text></svg>",
+"real": "",
+"ex": [
+"“工资多少？”“有对象吗？”——过年回家的灵魂拷问又来了。",
+"“gōngzī duōshao?” “yǒu duìxiàng ma?” —— guònián huí jiā de línghún kǎowèn yòu lái le.",
+"“Lương bao nhiêu?” “Có người yêu chưa?” — những câu hỏi khó đỡ mỗi lần về quê ăn Tết lại đến rồi."
+]
+},
+{
+"w": "七大姑八大姨",
+"py": "qī dà gū bā dà yí",
+"cl": "cụm danh từ",
+"m": "cả đám họ hàng (hay hỏi han, bàn tán)",
+"lit": "Nghĩa đen: “bảy bà cô tám bà dì”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"20\" cy=\"30\" fill=\"#fbe0db\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"42\" cy=\"24\" fill=\"#dfeef7\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"64\" cy=\"26\" fill=\"#fde8c4\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"84\" cy=\"34\" fill=\"#e1f0d8\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"28\" cy=\"56\" fill=\"#f3e0f7\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"54\" cy=\"52\" fill=\"#fbe0db\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"78\" cy=\"60\" fill=\"#dfeef7\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"44\" cy=\"78\" fill=\"#fde8c4\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M56 84h28v-10\" stroke=\"#c0392b\" stroke-width=\"2.5\"></path><text fill=\"#c0392b\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" x=\"74\" y=\"94\">?!</text></svg>",
+"real": "",
+"ex": [
+"一到过年，七大姑八大姨都来关心我的婚事。",
+"yí dào guònián, qī dà gū bā dà yí dōu lái guānxīn wǒ de hūnshì.",
+"Cứ đến Tết là cả đám họ hàng lại “quan tâm” chuyện cưới xin của mình."
+]
+},
+{
+"w": "别人家的孩子",
+"py": "biérén jiā de háizi",
+"cl": "cụm danh từ",
+"m": "“con nhà người ta” (giỏi mọi mặt)",
+"lit": "Nghĩa đen: “đứa trẻ nhà người khác”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 14h40v18q0 20-20 20t-20-20z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M30 20H18q0 14 14 16M70 20h12q0 14-14 16\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M50 52v14M36 80h28v-10H36z\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M44 30l4 4l8-8\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>",
+"real": "",
+"ex": [
+"从小到大，我妈总拿我跟别人家的孩子比。",
+"cóng xiǎo dào dà, wǒ mā zǒng ná wǒ gēn biérén jiā de háizi bǐ.",
+"Từ bé đến lớn, mẹ mình lúc nào cũng đem mình so với con nhà người ta."
+]
+},
+{
+"w": "社牛",
+"py": "shèniú",
+"cl": "danh từ / tính từ",
+"m": "người cực tự tin, gặp ai cũng nói chuyện được",
+"lit": "Ngược với 社恐; “牛” = siêu, đỉnh",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 40h14l30-18v56L32 60H18z\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M72 34q8 16 0 32M80 26q14 24 0 48\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M26 60l6 20h8l-4-20\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"2.5\"></path></svg>",
+"real": "",
+"ex": [
+"我表弟是个社牛，第一次见面就能跟所有人聊起来。",
+"wǒ biǎodì shì ge shèniú, dì-yī cì jiànmiàn jiù néng gēn suǒyǒu rén liáo qǐlai.",
+"Em họ mình cực kỳ tự tin giao tiếp, lần đầu gặp đã nói chuyện được với tất cả mọi người."
+]
+},
+{
+"w": "凡尔赛",
+"py": "fán’ěrsài",
+"cl": "tính từ",
+"m": "khoe khéo (giả vờ than để khoe)",
+"lit": "Nghĩa đen: “Versailles” (cung điện xa hoa)",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 70l-4-40l20 18l18-30l18 30l20-18l-4 40z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#e0a000\" height=\"12\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"3\" width=\"68\" x=\"16\" y=\"70\"></rect><circle cx=\"50\" cy=\"56\" fill=\"#c0392b\" r=\"5\"></circle><circle cx=\"30\" cy=\"58\" fill=\"#2e6b8a\" r=\"4\"></circle><circle cx=\"70\" cy=\"58\" fill=\"#2e6b8a\" r=\"4\"></circle></svg>",
+"real": "",
+"ex": [
+"“唉，年终奖太多了，不知道怎么花。”——别凡尔赛了！",
+"“ài, niánzhōngjiǎng tài duō le, bù zhīdào zěnme huā.” —— bié fán’ěrsài le!",
+"“Haizz, thưởng Tết nhiều quá, chẳng biết tiêu sao.” — Thôi đừng khoe khéo nữa!"
+]
+},
+{
+"w": "断亲",
+"py": "duàn qīn",
+"cl": "động từ",
+"m": "ít/không qua lại với họ hàng",
+"lit": "Nghĩa đen: “cắt đứt họ hàng”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect height=\"18\" rx=\"9\" stroke=\"#33414c\" stroke-width=\"4\" transform=\"rotate(-15 23 49)\" width=\"30\" x=\"8\" y=\"40\"></rect><rect height=\"18\" rx=\"9\" stroke=\"#33414c\" stroke-width=\"4\" transform=\"rotate(-15 77 49)\" width=\"30\" x=\"62\" y=\"40\"></rect><path d=\"M46 30l4 10M54 70l-4-10M42 52h-4M58 48h4\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>",
+"real": "",
+"ex": [
+"现在不少年轻人“断亲”，过年也不想走亲戚。",
+"xiànzài bù shǎo niánqīngrén “duàn qīn”, guònián yě bù xiǎng zǒu qīnqi.",
+"Giờ không ít người trẻ ngại qua lại với họ hàng, Tết cũng chẳng muốn đi thăm."
+]
+},
+{
+"w": "反向春运",
+"py": "fǎnxiàng chūnyùn",
+"cl": "danh từ",
+"m": "bố mẹ lên thành phố ăn Tết với con",
+"lit": "Nghĩa đen: “xuân vận ngược chiều”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"24\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"3\" width=\"30\" x=\"14\" y=\"18\"></rect><path d=\"M18 18V10h22v8\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M20 26h6M32 26h6M20 34h6M32 34h6\" stroke=\"#2e6b8a\" stroke-width=\"2.5\"></path><path d=\"M58 70l14-14l14 14\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#fff\" height=\"16\" stroke=\"#33414c\" stroke-width=\"3\" width=\"20\" x=\"62\" y=\"70\"></rect><path d=\"M60 30h28M80 22l8 8l-8 8\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path><path d=\"M42 74H14M22 66l-8 8l8 8\" stroke=\"#3c8d40\" stroke-width=\"3.5\"></path></svg>",
+"real": "",
+"ex": [
+"今年我们家“反向春运”，爸妈来上海陪我过年。",
+"jīnnián wǒmen jiā “fǎnxiàng chūnyùn”, bà mā lái shànghǎi péi wǒ guònián.",
+"Năm nay nhà mình “đi ngược”, bố mẹ lên Thượng Hải ăn Tết với mình."
+]
+}
+],
+"warnA3": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Dùng tiếng lóng cho đúng chỗ</div><div class=\"wi\"><b>社牛</b> là cách nói rút gọn rất khẩu ngữ — nói với bạn bè thì vui, nhưng đừng viết vào bài thi HSK hay email công việc. Trong bài viết, dùng <b>性格外向、很会跟人打交道</b>.</div><div class=\"wi\"><b>七大姑八大姨</b> hơi có ý chê “nhiều chuyện”: đừng nói thẳng trước mặt họ hàng! Muốn nói lịch sự: <b>亲戚们</b>.</div></div>",
+"titleA3": "Tiếng lóng ngày Tết 过年热词",
+"conf": [
+{
+"b": "催 / 摧",
+"py": "cuī / cuī",
+"d": "Cùng âm 崔. 催 có 亻 (người) → giục người: 催婚, 催促. 摧 có 扌 (tay) → dùng tay phá: 摧毁 phá huỷ.",
+"tip": "Người giục người → 亻; tay đập phá → 扌.",
+"ex": [
+"妈妈天天催婚，我的耐心快被摧毁了。",
+"māma tiāntiān cuī hūn, wǒ de nàixīn kuài bèi cuīhuǐ le.",
+"Mẹ ngày nào cũng giục cưới, sự kiên nhẫn của mình sắp bị phá nát rồi."
+]
+},
+{
+"b": "婚 / 昏",
+"py": "hūn / hūn",
+"d": "昏 (氏 + 日: mặt trời xuống thấp) = hoàng hôn, choáng: 头昏. 婚 = 女 + 昏 → ngày xưa cưới vợ vào lúc hoàng hôn: 结婚.",
+"tip": "Có 女 mới là “cưới”; không có 女 chỉ là “choáng”.",
+"ex": [
+"一听到“结婚”两个字，我就头昏。",
+"yì tīng dào “jiéhūn” liǎng ge zì, wǒ jiù tóu hūn.",
+"Vừa nghe hai chữ “kết hôn”, mình đã choáng váng."
+]
+},
+{
+"b": "辈 / 悲 / 排",
+"py": "bèi / bēi / pái",
+"d": "Cùng có 非. 辈 = 非 + 车 (xe xếp hàng → thứ bậc, thế hệ): 长辈. 悲 = 非 + 心 → buồn: 悲伤. 排 = 扌 + 非 → xếp hàng: 排队.",
+"tip": "车 → thế hệ; 心 → buồn; 扌 → xếp.",
+"ex": [
+"长辈们排着队给孩子发红包。",
+"zhǎngbèi men páizhe duì gěi háizi fā hóngbāo.",
+"Người lớn xếp hàng lì xì cho bọn trẻ."
+]
+},
+{
+"b": "抢 / 枪 / 仓",
+"py": "qiǎng / qiāng / cāng",
+"d": "Cùng phần âm 仓 (kho). 抢 = 扌 + 仓 → giành bằng tay: 抢票. 枪 = 木 + 仓 → súng (cán gỗ): 开枪. 仓 đứng một mình = kho: 仓库.",
+"tip": "Giành vé phải dùng TAY → 扌. Thanh: 抢 3, 枪 1.",
+"ex": [
+"他抢票的速度快得像开枪一样。",
+"tā qiǎng piào de sùdù kuài de xiàng kāi qiāng yíyàng.",
+"Tốc độ săn vé của cậu ấy nhanh như bắn súng."
+]
+}
+],
+"warnA4": "",
+"reading": {
+"title": "张萌的春节",
+"py": "zhāng méng de chūnjié",
+"vi": "Cái Tết của Trương Manh",
+"paras": [
+[
+"张萌今年二十八岁，老家在湖南的一个小县城，大学毕业以后一直在北京做UI设计。每当快过年的时候，她就开始紧张：一是怕抢不到票，二是怕回家以后亲戚们的“灵魂拷问”。",
+"zhāng méng jīnnián èrshíbā suì, lǎojiā zài húnán de yí ge xiǎo xiànchéng, dàxué bìyè yǐhòu yìzhí zài běijīng zuò UI shèjì. měi dāng kuài guònián de shíhou, tā jiù kāishǐ jǐnzhāng: yī shì pà qiǎng bu dào piào, èr shì pà huí jiā yǐhòu qīnqi men de “línghún kǎowèn”.",
+"Trương Manh năm nay 28 tuổi, quê ở một thị trấn huyện nhỏ của Hồ Nam, tốt nghiệp đại học xong vẫn luôn làm thiết kế UI ở Bắc Kinh. Mỗi khi sắp Tết, cô lại bắt đầu căng thẳng: một là sợ không săn được vé, hai là sợ về nhà bị họ hàng hỏi những câu “xoáy”."
+],
+[
+"离春节还有半个月，火车票一开卖，她就定好闹钟在网上抢票。结果几秒钟票就没了，她只好先排候补。等了三天，她好不容易才等到一张腊月二十八的高铁票，激动得在办公室里跳了起来。",
+"lí chūnjié hái yǒu bàn ge yuè, huǒchē piào yì kāi mài, tā jiù dìng hǎo nàozhōng zài wǎngshang qiǎng piào. jiéguǒ jǐ miǎozhōng piào jiù méi le, tā zhǐhǎo xiān pái hòubǔ. děng le sān tiān, tā hǎo bù róngyì cái děng dào yì zhāng làyuè èrshíbā de gāotiě piào, jīdòng de zài bàngōngshì li tiào le qǐlai.",
+"Còn nửa tháng nữa là Tết, vé tàu vừa mở bán, cô đã đặt sẵn báo thức để săn vé trên mạng. Kết quả vài giây là hết vé, cô đành đặt chờ trước. Chờ ba ngày, cô khó khăn lắm mới được một vé tàu cao tốc ngày 28 tháng Chạp, mừng đến mức nhảy cẫng lên trong văn phòng."
+],
+[
+"除夕晚上，一家人团团圆圆地吃年夜饭。饭桌上，七大姑八大姨的问题一个接一个：“萌萌，有对象了吗？”“一个月挣多少钱啊？”“什么时候在北京买房？”张萌最怕别人问收入，二姨偏偏问了三次。更让她尴尬的是，大姨还拿表姐跟她比：“你看你表姐，孩子都上小学了！”“别人家的孩子”又出现了。",
+"chúxī wǎnshang, yì jiā rén tuántuán yuányuán de chī niányèfàn. fànzhuō shang, qī dà gū bā dà yí de wèntí yí ge jiē yí ge: “méngmeng, yǒu duìxiàng le ma?” “yí ge yuè zhèng duōshao qián a?” “shénme shíhou zài běijīng mǎi fáng?” zhāng méng zuì pà biérén wèn shōurù, èr yí piānpiān wèn le sān cì. gèng ràng tā gāngà de shì, dà yí hái ná biǎojiě gēn tā bǐ: “nǐ kàn nǐ biǎojiě, háizi dōu shàng xiǎoxué le!” “biérén jiā de háizi” yòu chūxiàn le.",
+"Tối giao thừa, cả nhà quây quần ăn cơm tất niên. Trên bàn ăn, câu hỏi của họ hàng cứ nối nhau: “Manh Manh, có người yêu chưa?” “Một tháng kiếm bao nhiêu tiền?” “Bao giờ mua nhà ở Bắc Kinh?” Trương Manh sợ nhất bị hỏi thu nhập, thế mà dì hai lại hỏi tận ba lần. Khó xử hơn nữa là dì cả còn đem chị họ ra so: “Nhìn chị họ cháu kìa, con đã vào tiểu học rồi!” — “con nhà người ta” lại xuất hiện."
+],
+[
+"好在表弟是个社牛，他马上站起来，给每位长辈敬酒、拜年，还拉着大家一起看春晚、在家庭群里抢红包。饭桌上的气氛一下子就轻松了。",
+"hǎozài biǎodì shì ge shèniú, tā mǎshàng zhàn qǐlai, gěi měi wèi zhǎngbèi jìng jiǔ, bàinián, hái lāzhe dàjiā yìqǐ kàn chūnwǎn, zài jiātíng qún li qiǎng hóngbāo. fànzhuō shang de qìfēn yíxiàzi jiù qīngsōng le.",
+"May mà cậu em họ là “thánh giao tiếp”, lập tức đứng dậy mời rượu, chúc Tết từng người lớn, còn kéo mọi người cùng xem Gala Tết, giành lì xì trong nhóm chat gia đình. Không khí bàn ăn bỗng chốc nhẹ nhõm hẳn."
+],
+[
+"守岁的时候，妈妈悄悄告诉她：“初三给你安排了一个相亲。”张萌没有生气，而是认真地跟妈妈聊了很久：“妈，我知道你们是为我好。工作和生活我会安排好，至于什么时候结婚，让我自己决定，好吗？”妈妈叹了一口气，说：“反正你过得开心就好。”",
+"shǒusuì de shíhou, māma qiāoqiāo gàosu tā: “chūsān gěi nǐ ānpái le yí ge xiāngqīn.” zhāng méng méiyǒu shēngqì, ér shì rènzhēn de gēn māma liáo le hěn jiǔ: “mā, wǒ zhīdào nǐmen shì wèi wǒ hǎo. gōngzuò hé shēnghuó wǒ huì ānpái hǎo, zhìyú shénme shíhou jiéhūn, ràng wǒ zìjǐ juédìng, hǎo ma?” māma tàn le yì kǒu qì, shuō: “fǎnzhèng nǐ guò de kāixīn jiù hǎo.”",
+"Lúc thức đón giao thừa, mẹ khẽ nói với cô: “Mùng ba mẹ sắp xếp cho con một buổi xem mắt.” Trương Manh không giận, mà nghiêm túc nói chuyện với mẹ rất lâu: “Mẹ, con biết bố mẹ muốn tốt cho con. Công việc và cuộc sống con sẽ lo chu toàn, còn bao giờ cưới thì để con tự quyết, được không mẹ?” Mẹ thở dài một tiếng: “Thôi, đằng nào con sống vui là được.”"
+],
+[
+"回北京的高铁上，张萌想：亲戚的问题难免让人头疼，可是一年到头，一家人能坐在一起吃顿饭，已经很不容易了。她决定，明年来一次“反向春运”，把爸妈接到北京过年。",
+"huí běijīng de gāotiě shang, zhāng méng xiǎng: qīnqi de wèntí nánmiǎn ràng rén tóuténg, kěshì yì nián dào tóu, yì jiā rén néng zuò zài yìqǐ chī dùn fàn, yǐjīng hěn bù róngyì le. tā juédìng, míngnián lái yí cì “fǎnxiàng chūnyùn”, bǎ bà mā jiē dào běijīng guònián.",
+"Trên chuyến tàu cao tốc về Bắc Kinh, Trương Manh nghĩ: câu hỏi của họ hàng khó tránh khiến người ta đau đầu, nhưng quanh năm suốt tháng, cả nhà ngồi được với nhau ăn một bữa cơm đã là chuyện không dễ. Cô quyết định sang năm sẽ “xuân vận ngược chiều”, đón bố mẹ lên Bắc Kinh ăn Tết."
+]
+],
+"words": "<div class=\"note\"><b>Từ mới trong bài:</b> 县城 xiànchéng thị trấn huyện · 候补 hòubǔ đặt chờ · 腊月 làyuè tháng Chạp · 除夕 chúxī đêm giao thừa · 挣 zhèng kiếm (tiền) · 表姐/表弟 biǎojiě/biǎodì chị họ/em họ (bên ngoại hoặc con cô) · 敬酒 jìng jiǔ mời rượu · 家庭群 jiātíng qún nhóm chat gia đình · 初三 chūsān mùng ba · 悄悄 qiāoqiāo khẽ khàng · 叹气 tàn qì thở dài.</div>",
+"qs": [
+{
+"q": [
+"1. 每当快过年的时候，张萌为什么紧张？",
+"měi dāng kuài guònián de shíhou, zhāng méng wèishénme jǐnzhāng?",
+"Mỗi khi sắp Tết, vì sao Trương Manh căng thẳng?"
+],
+"a": [
+"因为她一是怕抢不到票，二是怕回家以后亲戚们的“灵魂拷问”。",
+"yīnwèi tā yī shì pà qiǎng bu dào piào, èr shì pà huí jiā yǐhòu qīnqi men de “línghún kǎowèn”.",
+"Vì một là cô sợ không săn được vé, hai là sợ về nhà bị họ hàng hỏi những câu khó đỡ."
+]
+},
+{
+"q": [
+"2. 她是怎么买到高铁票的？",
+"tā shì zěnme mǎi dào gāotiě piào de?",
+"Cô mua được vé tàu cao tốc bằng cách nào?"
+],
+"a": [
+"她先在网上抢票，没抢到，就排了候补，等了三天才等到一张腊月二十八的票。",
+"tā xiān zài wǎngshang qiǎng piào, méi qiǎng dào, jiù pái le hòubǔ, děng le sān tiān cái děng dào yì zhāng làyuè èrshíbā de piào.",
+"Cô săn vé trên mạng trước, không được thì đặt chờ, đợi ba ngày mới có một vé ngày 28 tháng Chạp."
+]
+},
+{
+"q": [
+"3. 年夜饭的时候，亲戚们问了哪些问题？张萌最怕哪个问题？",
+"niányèfàn de shíhou, qīnqi men wèn le nǎxiē wèntí? zhāng méng zuì pà nǎ ge wèntí?",
+"Lúc ăn cơm tất niên, họ hàng hỏi những câu gì? Trương Manh sợ câu nào nhất?"
+],
+"a": [
+"他们问她有没有对象、一个月挣多少钱、什么时候在北京买房。她最怕别人问收入。",
+"tāmen wèn tā yǒu méiyǒu duìxiàng, yí ge yuè zhèng duōshao qián, shénme shíhou zài běijīng mǎi fáng. tā zuì pà biérén wèn shōurù.",
+"Họ hỏi cô có người yêu chưa, một tháng kiếm bao nhiêu, bao giờ mua nhà ở Bắc Kinh. Cô sợ nhất bị hỏi thu nhập."
+]
+},
+{
+"q": [
+"4. 表弟做了什么让气氛轻松了？",
+"biǎodì zuò le shénme ràng qìfēn qīngsōng le?",
+"Em họ đã làm gì khiến không khí nhẹ nhõm hơn?"
+],
+"a": [
+"他给每位长辈敬酒、拜年，还拉着大家看春晚、在家庭群里抢红包。",
+"tā gěi měi wèi zhǎngbèi jìng jiǔ, bàinián, hái lāzhe dàjiā kàn chūnwǎn, zài jiātíng qún li qiǎng hóngbāo.",
+"Cậu mời rượu, chúc Tết từng người lớn, còn kéo mọi người xem Gala Tết và giành lì xì trong nhóm chat gia đình."
+]
+},
+{
+"q": [
+"5. 听说妈妈安排了相亲，张萌是什么态度？明年她打算怎么过年？",
+"tīngshuō māma ānpái le xiāngqīn, zhāng méng shì shénme tàidu? míngnián tā dǎsuàn zěnme guònián?",
+"Nghe mẹ sắp xếp xem mắt, Trương Manh có thái độ thế nào? Sang năm cô định ăn Tết ra sao?"
+],
+"a": [
+"她没有生气，而是认真地跟妈妈沟通，希望结婚的事让自己决定。明年她打算“反向春运”，把爸妈接到北京过年。",
+"tā méiyǒu shēngqì, ér shì rènzhēn de gēn māma gōutōng, xīwàng jiéhūn de shì ràng zìjǐ juédìng. míngnián tā dǎsuàn “fǎnxiàng chūnyùn”, bǎ bà mā jiē dào běijīng guònián.",
+"Cô không giận mà nghiêm túc nói chuyện với mẹ, mong chuyện cưới xin để mình tự quyết. Sang năm cô định đón bố mẹ lên Bắc Kinh ăn Tết."
+]
+}
+]
+},
+"reflex": [
+{
+"s": "Gặp bà nội sáng mùng một, chúc Tết bà.",
+"a": [
+"奶奶，过年好！祝您身体健康，长命百岁！",
+"nǎinai, guònián hǎo! zhù nín shēntǐ jiànkāng, cháng mìng bǎi suì!",
+"Bà ơi, chúc mừng năm mới! Chúc bà mạnh khoẻ, sống lâu trăm tuổi!"
+]
+},
+{
+"s": "Dì hỏi “有对象了吗？” — bạn chưa có, muốn trả lời vui vẻ cho qua.",
+"a": [
+"还没呢，缘分还在路上，您别着急！",
+"hái méi ne, yuánfèn hái zài lùshang, nín bié zháojí!",
+"Chưa ạ, duyên vẫn đang trên đường tới, dì đừng sốt ruột!"
+]
+},
+{
+"s": "Chú hỏi “一个月挣多少钱？” — bạn không muốn nói số cụ thể.",
+"a": [
+"够花，够花！反正养活自己没问题。",
+"gòu huā, gòu huā! fǎnzhèng yǎnghuo zìjǐ méi wèntí.",
+"Đủ tiêu ạ! Dù sao nuôi bản thân thì không thành vấn đề."
+]
+},
+{
+"s": "Bạn thân than không săn được vé về quê.",
+"a": [
+"别急，先排个候补，说不定过两天就有了。",
+"bié jí, xiān pái ge hòubǔ, shuōbudìng guò liǎng tiān jiù yǒu le.",
+"Đừng vội, đặt chờ trước đã, biết đâu vài hôm nữa là có."
+]
+},
+{
+"s": "Đồng nghiệp hỏi Tết này bạn về quê không.",
+"a": [
+"回！我好不容易才抢到票，腊月二十七就走。",
+"huí! wǒ hǎo bù róngyì cái qiǎng dào piào, làyuè èrshíqī jiù zǒu.",
+"Về chứ! Mình khó khăn lắm mới săn được vé, 27 tháng Chạp là đi."
+]
+},
+{
+"s": "Bạn nhận lì xì của bác, cảm ơn lễ phép.",
+"a": [
+"谢谢大伯！祝您新年快乐，万事如意！",
+"xièxie dàbó! zhù nín xīnnián kuàilè, wànshì rúyì!",
+"Cháu cảm ơn bác! Chúc bác năm mới vui vẻ, vạn sự như ý!"
+]
+},
+{
+"s": "Bạn bè khoe “thưởng Tết nhiều quá không biết tiêu gì” — bạn trêu lại.",
+"a": [
+"行了行了，别凡尔赛了，请我们吃饭吧！",
+"xíng le xíng le, bié fán’ěrsài le, qǐng wǒmen chīfàn ba!",
+"Thôi thôi, đừng khoe khéo nữa, mời bọn mình đi ăn đi!"
+]
+},
+{
+"s": "Mẹ bảo mùng ba đi xem mắt — bạn từ chối nhẹ nhàng.",
+"a": [
+"妈，大过年的，我想多陪陪你们，相亲的事以后再说吧。",
+"mā, dà guònián de, wǒ xiǎng duō péipei nǐmen, xiāngqīn de shì yǐhòu zài shuō ba.",
+"Mẹ ơi, đang Tết mà, con muốn ở bên bố mẹ nhiều hơn, chuyện xem mắt để sau hẵng tính."
+]
+}
+],
+"warnB6": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Biến điệu</div><div class=\"wi\">长命百岁 <b>cháng</b> mìng bǎi suì — ở đây 长 = dài, đọc cháng (khác 长辈 zhǎngbèi!). 不急 → 别急 bié jí; 说不定 shuō<b>bu</b>dìng (不 đọc nhẹ). 一样 <b>yí</b>yàng, 一口气 <b>yì</b> kǒu qì.</div></div>",
+"task": "<div class=\"task\"><div class=\"zh\">题目：你喜欢过春节吗？你觉得现在的年轻人过年和以前有什么不一样？</div><div class=\"py\">tímù: nǐ xǐhuan guò chūnjié ma? nǐ juéde xiànzài de niánqīngrén guònián hé yǐqián yǒu shénme bù yíyàng?</div><div class=\"vi\">→ Đề: Bạn có thích ăn Tết không? Bạn thấy người trẻ bây giờ ăn Tết khác trước kia thế nào?</div><div class=\"note\"><b>Lưu ý:</b> Format HSKK trung cấp phần 3: đọc đề, có thời gian chuẩn bị (ghi dàn ý), trả lời khoảng 2 phút. Đề có HAI câu hỏi — phải trả lời đủ cả hai. Em là người Việt: cứ kể Tết Việt Nam, giám khảo sẽ rất thích vì có nội dung riêng! Dàn ý: ① thái độ của tôi → ② Tết là gì với tôi → ③ trước kia ăn Tết thế nào → ④ người trẻ bây giờ ăn Tết thế nào → ⑤ nhìn nhận + kết luận.</div></div>",
+"mindmap": "<div class=\"mm\"><svg aria-label=\"Sơ đồ tư duy bài nói\" font-family=\"Noto Sans SC, Noto Sans CJK SC, Fira Sans\" role=\"img\" viewBox=\"0 0 820 640\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M410 312 Q 280.0 312 150 94\" fill=\"none\" opacity=\".75\" stroke=\"#c0392b\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 94\" fill=\"none\" opacity=\".75\" stroke=\"#d35400\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 518\" fill=\"none\" opacity=\".75\" stroke=\"#3c8d40\" stroke-width=\"5\"></path><path d=\"M410 312 Q 410.0 312 410 535\" fill=\"none\" opacity=\".75\" stroke=\"#2e6b8a\" stroke-width=\"5\"></path><path d=\"M410 312 Q 280.0 312 150 518\" fill=\"none\" opacity=\".75\" stroke=\"#8e44ad\" stroke-width=\"5\"></path><rect fill=\"#fff8f5\" height=\"124\" rx=\"60\" stroke=\"#8e1e14\" stroke-width=\"3\" width=\"360\" x=\"230\" y=\"250\"></rect><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"285\">你喜欢过春节吗？</text><text fill=\"#8e1e14\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"308\">年轻人过年和以前有什么不一样？</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" x=\"410\" y=\"331\">niánqīngrén guònián hé yǐqián yǒu shénme bù yíyàng?</text><text fill=\"#444\" font-family=\"Fira Sans\" font-size=\"11.5\" text-anchor=\"middle\" x=\"410\" y=\"350\">Thích Tết không? Người trẻ ăn Tết khác xưa thế nào?</text><rect fill=\"#fff\" height=\"156\" rx=\"12\" stroke=\"#c0392b\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"14\" width=\"250\" x=\"25\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"37\">① 我的态度</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"54\">wǒ de tàidu · thái độ của tôi</text><circle cx=\"41\" cy=\"76\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"81\">很喜欢过春节</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"95\">hěn xǐhuan guò chūnjié</text><circle cx=\"41\" cy=\"110\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"115\">越南也过春节</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"129\">yuènán yě guò chūnjié</text><circle cx=\"41\" cy=\"144\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"149\">每当快过年就想回家</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"163\">měi dāng kuài guònián jiù xiǎng huí jiā</text><rect fill=\"#fff\" height=\"156\" rx=\"12\" stroke=\"#d35400\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"14\" width=\"250\" x=\"545\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"37\">② 春节的意义</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"54\">chūnjié de yìyì · ý nghĩa của Tết</text><circle cx=\"561\" cy=\"76\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"81\">最重要的是团圆</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"95\">zuì zhòngyào de shì tuányuán</text><circle cx=\"561\" cy=\"110\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"115\">好不容易放几天假</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"129\">hǎo bù róngyì fàng jǐ tiān jià</text><circle cx=\"561\" cy=\"144\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"149\">一家人吃顿饭</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"163\">yì jiā rén chī dùn fàn</text><rect fill=\"#fff\" height=\"156\" rx=\"12\" stroke=\"#3c8d40\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"14\" width=\"250\" x=\"545\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"461\">③ 以前怎么过</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"478\">yǐqián zěnme guò · trước kia</text><circle cx=\"561\" cy=\"500\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"505\">贴春联、包粽子</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"519\">tiē chūnlián, bāo zòngzi</text><circle cx=\"561\" cy=\"534\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"539\">守岁、给长辈拜年</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"553\">shǒusuì, gěi zhǎngbèi bàinián</text><circle cx=\"561\" cy=\"568\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"573\">收红包最开心</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"587\">shōu hóngbāo zuì kāixīn</text><rect fill=\"#fff\" height=\"156\" rx=\"12\" stroke=\"#2e6b8a\" stroke-width=\"2.5\" width=\"250\" x=\"285\" y=\"457\"></rect><rect fill=\"#2e6b8a\" height=\"44\" rx=\"12\" width=\"250\" x=\"285\" y=\"457\"></rect><rect fill=\"#2e6b8a\" height=\"14\" width=\"250\" x=\"285\" y=\"487\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"297\" y=\"478\">④ 现在的年轻人</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"297\" y=\"495\">xiànzài de niánqīngrén · bây giờ</text><circle cx=\"301\" cy=\"517\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"522\">用手机拜年、抢红包</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"536\">yòng shǒujī bàinián, qiǎng hóngbāo</text><circle cx=\"301\" cy=\"551\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"556\">怕亲戚的灵魂拷问</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"570\">pà qīnqi de línghún kǎowèn</text><circle cx=\"301\" cy=\"585\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"590\">旅游 / 反向春运</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"604\">lǚyóu / fǎnxiàng chūnyùn</text><rect fill=\"#fff\" height=\"156\" rx=\"12\" stroke=\"#8e44ad\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"14\" width=\"250\" x=\"25\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"461\">⑤ 我的看法</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"478\">wǒ de kànfǎ · nhìn nhận + kết luận</text><circle cx=\"41\" cy=\"500\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"505\">变化难免会有</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"519\">biànhuà nánmiǎn huì yǒu</text><circle cx=\"41\" cy=\"534\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"539\">至于怎么过……</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"553\">zhìyú zěnme guò……</text><circle cx=\"41\" cy=\"568\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"573\">反正和家人在一起最好</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"587\">fǎnzhèng hé jiārén zài yìqǐ zuì hǎo</text></svg></div>",
+"mmtip": "<div class=\"note\"><b>Mẹo:</b> Mỗi nhánh: 1 câu mở + 2 ý + 1 từ nối. Từ nối gợi ý: 说实话 → 对我来说 → 以前 / 小时候 → 可是现在 / 比如 → 当然 / 不过 → 总之.</div>",
+"speech": [
+[
+"我很喜欢过春节。我是越南人，越南也过春节，我们叫“Tết”。每当快过年的时候，不管离家多远，我都想马上回家。",
+"wǒ hěn xǐhuan guò chūnjié. wǒ shì yuènánrén, yuènán yě guò chūnjié, wǒmen jiào “Tết”. měi dāng kuài guònián de shíhou, bùguǎn lí jiā duō yuǎn, wǒ dōu xiǎng mǎshàng huí jiā.",
+"Mình rất thích ăn Tết. Mình là người Việt Nam, Việt Nam cũng ăn Tết Nguyên đán, bọn mình gọi là “Tết”. Mỗi khi sắp Tết, dù xa nhà đến đâu, mình cũng muốn về nhà ngay."
+],
+[
+"对我来说，春节最重要的是团圆。一年到头大家都很忙，好不容易放几天假，一家人坐在一起吃顿饭、聊聊天，这种感觉是什么都比不上的。",
+"duì wǒ lái shuō, chūnjié zuì zhòngyào de shì tuányuán. yì nián dào tóu dàjiā dōu hěn máng, hǎo bù róngyì fàng jǐ tiān jià, yì jiā rén zuò zài yìqǐ chī dùn fàn, liáoliao tiān, zhè zhǒng gǎnjué shì shénme dōu bǐ bu shàng de.",
+"Với mình, điều quan trọng nhất của Tết là đoàn tụ. Quanh năm ai cũng bận, khó khăn lắm mới được nghỉ mấy ngày, cả nhà ngồi bên nhau ăn bữa cơm, trò chuyện — cảm giác ấy không gì sánh được."
+],
+[
+"小时候，过年很简单，也很热闹。我们一起贴春联、包粽子，晚上守岁，第二天穿上新衣服去给长辈拜年，最开心的当然是收红包。",
+"xiǎo shíhou, guònián hěn jiǎndān, yě hěn rènao. wǒmen yìqǐ tiē chūnlián, bāo zòngzi, wǎnshang shǒusuì, dì-èr tiān chuān shang xīn yīfu qù gěi zhǎngbèi bàinián, zuì kāixīn de dāngrán shì shōu hóngbāo.",
+"Hồi nhỏ, Tết rất giản dị mà cũng rất rộn ràng. Cả nhà cùng dán câu đối, gói bánh chưng, tối thức đón giao thừa, hôm sau mặc quần áo mới đi chúc Tết người lớn, vui nhất đương nhiên là được nhận lì xì."
+],
+[
+"可是现在，年轻人过年和以前很不一样。第一，很多人用手机拜年、在群里抢红包；第二，有的人不想回家，因为怕亲戚问“有对象了吗”“工资多少”这些灵魂拷问；第三，还有人选择出去旅游，或者“反向春运”，把爸妈接到大城市过年。",
+"kěshì xiànzài, niánqīngrén guònián hé yǐqián hěn bù yíyàng. dì-yī, hěn duō rén yòng shǒujī bàinián, zài qún li qiǎng hóngbāo; dì-èr, yǒu de rén bù xiǎng huí jiā, yīnwèi pà qīnqi wèn “yǒu duìxiàng le ma” “gōngzī duōshao” zhèxiē línghún kǎowèn; dì-sān, hái yǒu rén xuǎnzé chūqu lǚyóu, huòzhě “fǎnxiàng chūnyùn”, bǎ bà mā jiē dào dà chéngshì guònián.",
+"Nhưng bây giờ, người trẻ ăn Tết khác trước nhiều. Thứ nhất, nhiều người chúc Tết qua điện thoại, giành lì xì trong nhóm chat; thứ hai, có người không muốn về nhà vì sợ họ hàng hỏi những câu khó đỡ như “có người yêu chưa”, “lương bao nhiêu”; thứ ba, có người chọn đi du lịch, hoặc “xuân vận ngược chiều”, đón bố mẹ lên thành phố lớn ăn Tết."
+],
+[
+"我觉得，有的人说“年味儿越来越淡了”，变化难免会有，但是过年的意义没有变。至于怎么过，在家也好，出去也好，反正只要和家人在一起，就是最好的春节。",
+"wǒ juéde, yǒu de rén shuō “niánwèir yuè lái yuè dàn le”, biànhuà nánmiǎn huì yǒu, dànshì guònián de yìyì méiyǒu biàn. zhìyú zěnme guò, zài jiā yě hǎo, chūqu yě hǎo, fǎnzhèng zhǐyào hé jiārén zài yìqǐ, jiù shì zuì hǎo de chūnjié.",
+"Mình nghĩ, có người nói “vị Tết ngày càng nhạt”, thay đổi là khó tránh, nhưng ý nghĩa của Tết thì không đổi. Còn ăn Tết thế nào — ở nhà cũng được, đi chơi cũng được — đằng nào chỉ cần ở bên gia đình thì đó là cái Tết tuyệt nhất."
+]
+],
+"warnB7": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · 说的时候注意</div><div class=\"wi\"><b>Biến điệu 一/不:</b> 一年到头 <b>yì</b> nián, 一家人 <b>yì</b> jiā rén, 一起 <b>yì</b>qǐ, 不一样 <b>bù</b> <b>yí</b>yàng — nhưng 第一 dì-<b>yī</b> giữ nguyên thanh 1. 不想 <b>bù</b> xiǎng, 不管 <b>bù</b>guǎn; 比不上 bǐ <b>bu</b> shàng đọc nhẹ.</div><div class=\"wi\"><b>Đa âm 长:</b> 长辈 <b>zhǎng</b>bèi. <b>都</b> trong 不管……都 đọc dōu; <b>还</b> trong 还有人 đọc hái.</div><div class=\"wi\"><b>Âm uốn lưỡi:</b> 春节 <b>ch</b>ūnjié, 春联 <b>ch</b>ūnlián, 守岁 <b>sh</b>ǒusuì, 什么 <b>sh</b>énme — đừng đọc ch thành “tr” kiểu tiếng Việt quá nặng, cũng đừng đọc thành c.</div></div>",
+"quotes": [
+{
+"src": "王维《九月九日忆山东兄弟》— thơ Đường, có trong sách giáo khoa tiểu học Trung Quốc",
+"zh": "独在异乡为异客，每逢佳节倍思亲。",
+"py": "dú zài yìxiāng wéi yìkè, měi féng jiājié bèi sī qīn.",
+"vi": "Một mình nơi đất khách làm khách lạ, mỗi dịp lễ Tết lại càng nhớ người thân gấp bội.",
+"n": "Câu mà người Trung Quốc xa nhà nào cũng nhắc khi gần Tết — và em vừa học <b>每逢</b> trong A2 đấy! 为 đọc <b>wéi</b> (làm, là), không phải wèi; 倍 bèi = gấp bội. Dùng để mở bài HSKK về xa nhà/Tết: “古人说：每逢佳节倍思亲……”"
+},
+{
+"src": "余光中《乡愁》(1972) — khổ thơ đầu, có trong sách giáo khoa Ngữ văn THCS Trung Quốc",
+"zh": "小时候，乡愁是一枚小小的邮票，我在这头，母亲在那头。",
+"py": "xiǎo shíhou, xiāngchóu shì yì méi xiǎoxiǎo de yóupiào, wǒ zài zhè tóu, mǔqin zài nà tóu.",
+"vi": "Thuở nhỏ, nỗi nhớ quê là một con tem nho nhỏ, tôi ở đầu này, mẹ ở đầu kia.",
+"n": "Học lượng từ <b>枚</b> méi (con tem, đồng xu) và cách dùng từ láy <b>小小的</b>. Giới trẻ bây giờ hay “chế”: <b>长大后，乡愁是一张小小的高铁票，我在这头，老家在那头</b> — lớn lên, nỗi nhớ quê là tấm vé tàu cao tốc nho nhỏ. Rất hợp mùa xuân vận!"
+},
+{
+"src": "龙应台《目送》(2008) — tản văn được giới trẻ chia sẻ rất nhiều",
+"zh": "所谓父女母子一场，只不过意味着，你和他的缘分就是今生今世不断地在目送他的背影渐行渐远。",
+"py": "suǒwèi fù nǚ mǔ zǐ yì chǎng, zhǐ búguò yìwèizhe, nǐ hé tā de yuánfèn jiù shì jīnshēng jīnshì búduàn de zài mùsòng tā de bèiyǐng jiàn xíng jiàn yuǎn.",
+"vi": "Cái gọi là duyên cha con, mẹ con, chẳng qua chỉ có nghĩa là: duyên phận giữa ta và con chính là cả đời này không ngừng dõi theo bóng lưng con mỗi lúc một xa dần.",
+"n": "Mỗi lần hết Tết, bố mẹ tiễn con ra ga — người Trung Quốc lại nhớ đến câu này. Học: 所谓 suǒwèi (cái gọi là), 只不过 zhǐ búguò (chẳng qua), 渐行渐远 (càng đi càng xa). Chú ý: 一场 yì <b>chǎng</b> (lượng từ cho một cuộc/một trận), không đọc cháng."
+}
+],
+"ex": [
+{
+"title": "Bài 1. Chọn từ điền vào chỗ trống",
+"box": "团圆 · 拜年 · 唠叨 · 尴尬 · 孝顺 · 攀比 · 催 · 抢",
+"qs": [
+"今年过年我们一家人终于可以____了。",
+"大年初一早上，我们要先给爷爷奶奶____。",
+"我妈总是____我多穿点儿衣服，说了一百遍了。",
+"二姨当着大家的面问我工资，我觉得特别____。",
+"他工作再忙，每个周末都给父母打电话，真____。",
+"过年别总跟别人____，谁的工资高、谁的车贵，有什么意思？",
+"我还不想结婚，可是家里一直____我。",
+"火车票一开卖，几秒钟就被____光了。"
+],
+"ans": [
+[
+"1. 今年过年我们一家人终于可以<u><b>团圆</b></u>了。",
+"jīnnián guònián wǒmen yì jiā rén zhōngyú kěyǐ tuányuán le.",
+"Tết năm nay cả nhà mình cuối cùng cũng được đoàn tụ. — chủ ngữ “一家人” + “được sum họp” → 团圆."
+],
+[
+"2. 大年初一早上，我们要先给爷爷奶奶<u><b>拜年</b></u>。",
+"dà nián chū yī zǎoshang, wǒmen yào xiān gěi yéye nǎinai bàinián.",
+"Sáng mùng một Tết, chúng mình phải chúc Tết ông bà trước. — cấu trúc 给 + người + 拜年."
+],
+[
+"3. 我妈总是<u><b>唠叨</b></u>我多穿点儿衣服，说了一百遍了。",
+"wǒ mā zǒngshì láodao wǒ duō chuān diǎnr yīfu, shuō le yìbǎi biàn le.",
+"Mẹ mình cứ cằn nhằn bảo mình mặc thêm áo, nói cả trăm lần rồi. — “nói đi nói lại” → 唠叨."
+],
+[
+"4. 二姨当着大家的面问我工资，我觉得特别<u><b>尴尬</b></u>。",
+"èr yí dāngzhe dàjiā de miàn wèn wǒ gōngzī, wǒ juéde tèbié gāngà.",
+"Dì hai hỏi lương mình trước mặt mọi người, mình thấy cực kỳ khó xử. — cảm xúc khó xử → 尴尬."
+],
+[
+"5. 他工作再忙，每个周末都给父母打电话，真<u><b>孝顺</b></u>。",
+"tā gōngzuò zài máng, měi ge zhōumò dōu gěi fùmǔ dǎ diànhuà, zhēn xiàoshùn.",
+"Công việc bận mấy, cuối tuần nào anh ấy cũng gọi cho bố mẹ, thật hiếu thảo. — khen thái độ với bố mẹ → 孝顺."
+],
+[
+"6. 过年别总跟别人<u><b>攀比</b></u>，谁的工资高、谁的车贵，有什么意思？",
+"guònián bié zǒng gēn biérén pānbǐ, shéi de gōngzī gāo, shéi de chē guì, yǒu shénme yìsi?",
+"Tết đừng cứ so bì với người khác, lương ai cao, xe ai đắt, có ý nghĩa gì? — 跟 + người + 攀比."
+],
+[
+"7. 我还不想结婚，可是家里一直<u><b>催</b></u>我。",
+"wǒ hái bù xiǎng jiéhūn, kěshì jiā li yìzhí cuī wǒ.",
+"Mình chưa muốn cưới, nhưng nhà cứ giục mãi. — 催 + người (giục ai đó); 催婚 không mang tân ngữ người."
+],
+[
+"8. 火车票一开卖，几秒钟就被<u><b>抢</b></u>光了。",
+"huǒchē piào yì kāi mài, jǐ miǎozhōng jiù bèi qiǎng guāng le.",
+"Vé tàu vừa mở bán, vài giây đã bị giành sạch. — 被 + 抢光 (giành hết)."
+]
+],
+"type": "pick",
+"opts": [
+"团圆",
+"拜年",
+"唠叨",
+"尴尬",
+"孝顺",
+"攀比",
+"催",
+"抢"
+],
+"key": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+]
+},
+{
+"title": "Bài 2. Chọn cấu trúc thích hợp",
+"box": "好不容易 · 每当 · 偏偏 · 难免 · 至于 · 反正",
+"qs": [
+"我排了三天候补，____才买到一张票。",
+"____过年的时候，我就特别想吃妈妈包的饺子。",
+"我最不想谈结婚的事，大姨____一直问。",
+"第一次一个人坐这么久的车，____会觉得累。",
+"我初一回老家，____初几回来，还没决定。",
+"不管你同不同意，____我今年要去旅游过年。"
+],
+"ans": [
+[
+"1. 我排了三天候补，<u><b>好不容易</b></u>才买到一张票。",
+"wǒ pái le sān tiān hòubǔ, hǎo bù róngyì cái mǎi dào yì zhāng piào.",
+"Mình đặt chờ ba ngày, khó khăn lắm mới mua được một vé. — có 才 + kết quả sau vất vả → 好不容易."
+],
+[
+"2. <u><b>每当</b></u>过年的时候，我就特别想吃妈妈包的饺子。",
+"měi dāng guònián de shíhou, wǒ jiù tèbié xiǎng chī māma bāo de jiǎozi.",
+"Mỗi khi Tết đến, mình lại cực kỳ thèm sủi cảo mẹ gói. — ……的时候 + 就 → 每当."
+],
+[
+"3. 我最不想谈结婚的事，大姨<u><b>偏偏</b></u>一直问。",
+"wǒ zuì bù xiǎng tán jiéhūn de shì, dà yí piānpiān yìzhí wèn.",
+"Mình ngại nhất nói chuyện cưới xin, dì cả lại cứ hỏi mãi. — trái mong muốn → 偏偏."
+],
+[
+"4. 第一次一个人坐这么久的车，<u><b>难免</b></u>会觉得累。",
+"dì-yī cì yí ge rén zuò zhème jiǔ de chē, nánmiǎn huì juéde lèi.",
+"Lần đầu ngồi xe một mình lâu như vậy, khó tránh thấy mệt. — điều không hay dễ xảy ra + 会 → 难免."
+],
+[
+"5. 我初一回老家，<u><b>至于</b></u>初几回来，还没决定。",
+"wǒ chū yī huí lǎojiā, zhìyú chū jǐ huílai, hái méi juédìng.",
+"Mùng một mình về quê, còn mùng mấy quay lại thì chưa quyết. — chuyển sang việc khác có liên quan → 至于."
+],
+[
+"6. 不管你同不同意，<u><b>反正</b></u>我今年要去旅游过年。",
+"bùguǎn nǐ tóng bu tóngyì, fǎnzhèng wǒ jīnnián yào qù lǚyóu guònián.",
+"Dù anh đồng ý hay không, đằng nào năm nay em cũng đi du lịch ăn Tết. — 不管…… + kết quả không đổi → 反正."
+]
+],
+"type": "pick",
+"opts": [
+"好不容易",
+"每当",
+"偏偏",
+"难免",
+"至于",
+"反正"
+],
+"key": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+},
+{
+"title": "Bài 3. Chọn chữ đúng",
+"box": "",
+"qs": [
+"妈妈又在（催 / 摧）我找对象了。",
+"表姐去年结（婚 / 昏）了，今年带老公回家过年。",
+"过年的时候，晚（辈 / 悲 / 排）要给长辈拜年。",
+"火车站前，大家在（辈 / 悲 / 排）队买票。",
+"我用了三个手机一起（抢 / 枪）票。"
+],
+"ans": [
+[
+"1. 妈妈又在<u><b>催</b></u>我找对象了。",
+"māma yòu zài cuī wǒ zhǎo duìxiàng le.",
+"Mẹ lại đang giục mình tìm người yêu rồi. — giục người → 亻 催; 摧 (扌) là phá huỷ."
+],
+[
+"2. 表姐去年结<u><b>婚</b></u>了，今年带老公回家过年。",
+"biǎojiě qùnián jiéhūn le, jīnnián dài lǎogōng huí jiā guònián.",
+"Chị họ cưới năm ngoái, năm nay dẫn chồng về ăn Tết. — câu gốc là 结婚; chữ có 女 mới là “cưới”."
+],
+[
+"3. 过年的时候，晚<u><b>辈</b></u>要给长辈拜年。",
+"guònián de shíhou, wǎnbèi yào gěi zhǎngbèi bàinián.",
+"Dịp Tết, con cháu phải chúc Tết người lớn. — thế hệ → 辈 (có 车)."
+],
+[
+"4. 火车站前，大家在<u><b>排</b></u>队买票。",
+"huǒchēzhàn qián, dàjiā zài páiduì mǎi piào.",
+"Trước ga tàu, mọi người xếp hàng mua vé. — xếp hàng → 排 (có 扌)."
+],
+[
+"5. 我用了三个手机一起<u><b>抢</b></u>票。",
+"wǒ yòng le sān ge shǒujī yìqǐ qiǎng piào.",
+"Mình dùng ba chiếc điện thoại cùng lúc để săn vé. — giành bằng tay → 扌 抢; 枪 (木) là súng."
+]
+],
+"type": "choice",
+"choices": [
+[
+"催",
+"摧"
+],
+[
+"婚",
+"昏"
+],
+[
+"辈",
+"悲",
+"排"
+],
+[
+"辈",
+"悲",
+"排"
+],
+[
+"抢",
+"枪"
+]
+],
+"key": [
+"催",
+"婚",
+"辈",
+"排",
+"抢"
+]
+},
+{
+"title": "Bài 4. Sửa câu sai",
+"box": "",
+"qs": [
+"我们明天去拜年奶奶。",
+"她去年结婚了一个北京人。",
+"我很不容易才抢到票。",
+"过年难免很开心。",
+"我不去相亲反正。"
+],
+"ans": [
+[
+"1. ✗ 我们明天去拜年奶奶。 → ✓ 我们明天去<u><b>给奶奶拜年</b></u>。",
+"wǒmen míngtiān qù gěi nǎinai bàinián.",
+"Ngày mai chúng mình đi chúc Tết bà. — 拜年 là động từ li hợp, không mang tân ngữ; người nhận lời chúc đặt sau 给, trước 拜年."
+],
+[
+"2. ✗ 她去年结婚了一个北京人。 → ✓ 她去年<u><b>跟一个北京人结婚了</b></u>。",
+"tā qùnián gēn yí ge běijīngrén jiéhūn le.",
+"Năm ngoái cô ấy kết hôn với một người Bắc Kinh. — 结婚 không mang tân ngữ: 跟 + người + 结婚 (hoặc 嫁给 + người)."
+],
+[
+"3. ✗ 我很不容易才抢到票。 → ✓ 我<u><b>好不容易</b></u>才抢到票。",
+"wǒ hǎo bù róngyì cái qiǎng dào piào.",
+"Mình khó khăn lắm mới săn được vé. — cấu trúc cố định là 好不容易才…; 很不容易 dùng làm vị ngữ (这件事很不容易), không đi với 才 kiểu này."
+],
+[
+"4. ✗ 过年难免很开心。 → ✓ 过年难免<u><b>会累</b></u>。",
+"guònián nánmiǎn huì lèi.",
+"Ăn Tết khó tránh khỏi mệt. — sau 难免 phải là điều không mong muốn; “vui” không phải điều cần “tránh”."
+],
+[
+"5. ✗ 我不去相亲反正。 → ✓ <u><b>反正我不去相亲</b></u>。",
+"fǎnzhèng wǒ bú qù xiāngqīn.",
+"Đằng nào con cũng không đi xem mắt. — 反正 đứng đầu câu/trước chủ ngữ hoặc trước vị ngữ, không đứng cuối câu."
+]
+],
+"type": "reveal"
+},
+{
+"title": "Bài 5. Sắp xếp thành câu hoàn chỉnh",
+"box": "",
+"qs": [
+"才 / 好不容易 / 他 / 回到老家 / 坐了十个小时的车",
+"就 / 每当 / 听到这首歌的时候 / 想家 / 我",
+"给 / 发红包 / 今年 / 第一次 / 我 / 侄子",
+"偏偏 / 下大雪 / 回家那天 / 了"
+],
+"ans": [
+[
+"1. 他坐了十个小时的车，好不容易才回到老家。",
+"tā zuò le shí ge xiǎoshí de chē, hǎo bù róngyì cái huí dào lǎojiā.",
+"Anh ấy ngồi xe mười tiếng, khó khăn lắm mới về đến quê."
+],
+[
+"2. 每当听到这首歌的时候，我就想家。",
+"měi dāng tīng dào zhè shǒu gē de shíhou, wǒ jiù xiǎng jiā.",
+"Mỗi khi nghe bài hát này, mình lại nhớ nhà."
+],
+[
+"3. 今年我第一次给侄子发红包。",
+"jīnnián wǒ dì-yī cì gěi zhízi fā hóngbāo.",
+"Năm nay lần đầu tiên mình lì xì cho cháu trai."
+],
+[
+"4. 回家那天偏偏下大雪了。",
+"huí jiā nà tiān piānpiān xià dà xuě le.",
+"Đúng hôm về nhà thì lại có tuyết rơi dày."
+]
+],
+"type": "order",
+"tokens": [
+[
+"才",
+"好不容易",
+"他",
+"回到老家",
+"坐了十个小时的车"
+],
+[
+"就",
+"每当",
+"听到这首歌的时候",
+"想家",
+"我"
+],
+[
+"给",
+"发红包",
+"今年",
+"第一次",
+"我",
+"侄子"
+],
+[
+"偏偏",
+"下大雪",
+"回家那天",
+"了"
+]
+]
+},
+{
+"title": "Bài 6. Nối từ lóng với nghĩa",
+"box": "<table class=\"match\"><tr><td>1. 灵魂拷问</td><td>a. người cực tự tin giao tiếp</td></tr><tr><td>2. 别人家的孩子</td><td>b. ít qua lại với họ hàng</td></tr><tr><td>3. 社牛</td><td>c. bố mẹ lên thành phố ăn Tết với con</td></tr><tr><td>4. 凡尔赛</td><td>d. câu hỏi khó đỡ</td></tr><tr><td>5. 断亲</td><td>e. khoe khéo</td></tr><tr><td>6. 反向春运</td><td>f. “con nhà người ta”</td></tr></table>",
+"qs": [],
+"ans": [
+[
+"1–d：过年最怕的就是亲戚的灵魂拷问。",
+"guònián zuì pà de jiù shì qīnqi de línghún kǎowèn.",
+"1–d: Tết sợ nhất là những câu hỏi khó đỡ của họ hàng."
+],
+[
+"2–f：别人家的孩子考上了名牌大学，我妈又开始念叨了。",
+"biérén jiā de háizi kǎo shang le míngpái dàxué, wǒ mā yòu kāishǐ niàndao le.",
+"2–f: Con nhà người ta đỗ đại học danh tiếng, mẹ mình lại bắt đầu lải nhải."
+],
+[
+"3–a：她真是个社牛，在火车上都能交到朋友。",
+"tā zhēn shì ge shèniú, zài huǒchē shang dōu néng jiāo dào péngyou.",
+"3–a: Cô ấy đúng là siêu giao tiếp, trên tàu cũng kết bạn được."
+],
+[
+"4–e：“我男朋友又给我买了个包，好烦啊。”——太凡尔赛了！",
+"“wǒ nán péngyou yòu gěi wǒ mǎi le ge bāo, hǎo fán a.” —— tài fán’ěrsài le!",
+"4–e: “Bạn trai lại mua cho mình cái túi, phiền ghê.” — Khoe khéo quá đi!"
+],
+[
+"5–b：他工作以后几乎断亲了，好几年没见过表哥。",
+"tā gōngzuò yǐhòu jīhū duàn qīn le, hǎo jǐ nián méi jiàn guo biǎogē.",
+"5–b: Đi làm rồi anh ấy gần như không qua lại với họ hàng, mấy năm chưa gặp anh họ."
+],
+[
+"6–c：反向春运越来越多，大城市过年也不冷清了。",
+"fǎnxiàng chūnyùn yuè lái yuè duō, dà chéngshì guònián yě bù lěngqing le.",
+"6–c: Bố mẹ lên thành phố ăn Tết ngày càng nhiều, Tết ở thành phố lớn cũng không vắng vẻ nữa."
+]
+],
+"type": "match",
+"pairs": [
+[
+"灵魂拷问",
+"a",
+"người cực tự tin giao tiếp"
+],
+[
+"别人家的孩子",
+"b",
+"ít qua lại với họ hàng"
+],
+[
+"社牛",
+"c",
+"bố mẹ lên thành phố ăn Tết với con"
+],
+[
+"凡尔赛",
+"d",
+"câu hỏi khó đỡ"
+],
+[
+"断亲",
+"e",
+"khoe khéo"
+],
+[
+"反向春运",
+"f",
+"“con nhà người ta”"
+]
+],
+"key": [
+"d",
+"f",
+"a",
+"e",
+"b",
+"c"
+]
+},
+{
+"title": "Bài 7. Dịch sang tiếng Trung",
+"box": "",
+"qs": [
+"Mỗi khi sắp Tết, mẹ lại gọi điện giục mình về nhà.",
+"Mình khó khăn lắm mới săn được vé, thế mà sếp lại bắt tăng ca.",
+"Lâu rồi không gặp họ hàng, khó tránh hơi ngượng.",
+"Năm nay con về ăn Tết, còn chuyện xem mắt thì để sau hẵng nói."
+],
+"ans": [
+[
+"1. 每当快过年的时候，妈妈就打电话催我回家。",
+"měi dāng kuài guònián de shíhou, māma jiù dǎ diànhuà cuī wǒ huí jiā.",
+""
+],
+[
+"2. 我好不容易才抢到票，老板偏偏让我加班。",
+"wǒ hǎo bù róngyì cái qiǎng dào piào, lǎobǎn piānpiān ràng wǒ jiābān.",
+""
+],
+[
+"3. 很久没见亲戚了，难免有点儿尴尬。",
+"hěn jiǔ méi jiàn qīnqi le, nánmiǎn yǒudiǎnr gāngà.",
+""
+],
+[
+"4. 今年我回家过年，至于相亲的事，以后再说吧。",
+"jīnnián wǒ huí jiā guònián, zhìyú xiāngqīn de shì, yǐhòu zài shuō ba.",
+""
+]
+],
+"type": "reveal"
+}
+],
+"jiyu": "<div class=\"jiyu\"><div class=\"tt\">老师寄语 · 作业 <span>lǎoshī jìyǔ · zuòyè</span></div><div class=\"zh\">林，过年是“回家”，学语言也是一样：不管走多远，每天都要回到中文身边。亲戚的问题可以不回答，老师的作业可不行！</div><div class=\"py\">lín, guònián shì “huí jiā”, xué yǔyán yě shì yíyàng: bùguǎn zǒu duō yuǎn, měi tiān dōu yào huí dào zhōngwén shēnbiān. qīnqi de wèntí kěyǐ bù huídá, lǎoshī de zuòyè kě bù xíng!</div><div class=\"vi\">→ Linh, ăn Tết là “về nhà”, học ngoại ngữ cũng vậy: dù đi xa đến đâu, ngày nào cũng phải quay về bên tiếng Trung. Câu hỏi của họ hàng có thể không trả lời, nhưng bài tập của cô thì không được đâu!</div><ol class=\"hw\"><li>Viết 6–8 câu kể Tết Việt Nam của em cho một người bạn Trung Quốc: ăn gì, làm gì, ai lì xì cho ai. Bắt buộc dùng 每当……就…… và 好不容易才. Nhớ: 给奶奶拜年, không phải 拜年奶奶!</li><li>Đóng vai: cô là “dì hai” hỏi em ba câu — 有对象了吗？一个月挣多少？什么时候结婚？ Em trả lời khéo, mỗi câu dùng một cấu trúc: 偏偏 / 至于 / 反正. Ghi âm và nghe lại.</li><li>Nhìn sơ đồ tư duy, nói đề HSKK 1 phút 30 giây trở lên, không nhìn bài mẫu. Kiểm tra: 长辈 zhǎngbèi, 团圆 tuányuán, 尴尬 gāngà.</li><li>Học thuộc câu thơ 王维 “独在异乡为异客，每逢佳节倍思亲”, rồi tự viết lại “乡愁” phiên bản của em: “长大后，乡愁是……，我在这头，……在那头”.</li></ol><div class=\"note\"><b>Cô khen thật:</b> Bài trước em đã có 随着, 往往, 以免 để nói “hiện tượng → nguyên nhân → giải pháp”. Hôm nay thêm 好不容易 (kể chuyện có cảm xúc), 偏偏 (than phiền tự nhiên như người bản ngữ), 至于 và 反正 (chuyển ý, kết luận gọn). Đây chính là những từ làm câu nói của em “có hồn” — giám khảo HSKK nghe là biết em không học thuộc lòng. Tết này nói tiếng Trung với cô nhiều vào nhé. 加油！</div></div>"
+}

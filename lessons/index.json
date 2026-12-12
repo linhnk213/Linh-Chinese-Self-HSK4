@@ -1,5 +1,16 @@
 [
 {
+"id": "12-12",
+"date": "12/12/2026",
+"title": "过年回家",
+"full": "过年回家：抢票、催婚和“七大姑八大姨”",
+"py": "guònián huí jiā: qiǎng piào, cuī hūn hé “qī dà gū bā dà yí”",
+"vi": "Tết của người trẻ: săn vé, cơm tất niên, lì xì & câu hỏi xoáy của họ hàng",
+"n": 9,
+"ic": "<svg fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#c0392b\" height=\"80\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"52\" x=\"24\" y=\"10\"></rect><path d=\"M24 30q26 16 52 0\" stroke=\"#8e1e14\" stroke-width=\"3\"></path><circle cx=\"50\" cy=\"38\" fill=\"#f2b632\" r=\"9\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M38 62h24M38 72h24\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>",
+"icw": "红包"
+},
+{
 "id": "08-12",
 "date": "08/12/2026",
 "title": "一刷就停不下来",
