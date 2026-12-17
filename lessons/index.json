@@ -1,5 +1,16 @@
 [
 {
+"id": "17-12",
+"date": "17/12/2026",
+"title": "今天吃什么？",
+"full": "今天吃什么？外卖、预制菜和“厨房小白”",
+"py": "jīntiān chī shénme? wàimài, yùzhìcài hé “chúfáng xiǎobái”",
+"vi": "Đồ ăn giao tận nơi, món chế biến sẵn & tự học nấu ăn",
+"n": 9,
+"ic": "<svg fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 34h60l-6 56H26z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 34q0-18 14-18t14 18\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#fff\" height=\"22\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"32\" x=\"34\" y=\"50\"></rect><path d=\"M40 58h20M40 65h12\" stroke=\"#c0392b\" stroke-width=\"2.5\"></path></svg>",
+"icw": "外卖"
+},
+{
 "id": "12-12",
 "date": "12/12/2026",
 "title": "过年回家",

@@ -1,0 +1,1308 @@
+{
+"id": "17-12",
+"date": "17/12/2026",
+"full": "今天吃什么？外卖、预制菜和“厨房小白”",
+"title": "今天吃什么？",
+"py": "jīntiān chī shénme? wàimài, yùzhìcài hé “chúfáng xiǎobái”",
+"vi": "Gọi đồ ăn ngoài hay tự nấu? Shipper, món chế biến sẵn và hành trình “gà mờ vào bếp” của người trẻ Trung Quốc",
+"teacher": "<div class=\"teacher\"><div class=\"tt\">老师的话 <span>lǎoshī de huà · Lời cô giáo</span></div><div class=\"zh\">林，中国人见面常说“吃了吗？”——吃饭在中国是天大的事！今天我们聊年轻人每天最头疼的问题：今天到底吃什么？学完以后，你要能用中文点外卖、写备注、说清楚一道菜怎么做。要求：“炒”是第三声 chǎo，不是 chāo；“咸”是 xián，不要写成“减”。“做饭做得很好吃”，动词要重复，别再写“做饭得很好”了！</div><div class=\"py\">lín, zhōngguórén jiànmiàn cháng shuō “chī le ma?” —— chī fàn zài zhōngguó shì tiān dà de shì! jīntiān wǒmen liáo niánqīngrén měi tiān zuì tóuténg de wèntí: jīntiān dàodǐ chī shénme? xué wán yǐhòu, nǐ yào néng yòng zhōngwén diǎn wàimài, xiě bèizhù, shuō qīngchu yí dào cài zěnme zuò. yāoqiú: “chǎo” shì dì-sān shēng chǎo, bú shì chāo; “xián” shì xián, bú yào xiě chéng “jiǎn”. “zuò fàn zuò de hěn hǎochī”, dòngcí yào chóngfù, bié zài xiě “zuò fàn de hěn hǎo” le!</div><div class=\"vi\">→ Linh, người Trung Quốc gặp nhau hay hỏi “Ăn chưa?” — ăn uống ở Trung Quốc là chuyện “to như trời”! Hôm nay chúng ta bàn câu hỏi đau đầu nhất mỗi ngày của người trẻ: rốt cuộc hôm nay ăn gì? Học xong, em phải dùng tiếng Trung để gọi đồ ăn, viết ghi chú, nói rõ một món làm thế nào. Yêu cầu: “炒” là thanh 3 chǎo, không phải chāo; “咸” là xián, đừng viết thành “减”. “做饭做得很好吃” — phải lặp lại động từ, đừng viết “做饭得很好” nữa!</div></div>",
+"culture": "<div class=\"culture\"><div class=\"ctt\">🇨🇳 Cô kể em nghe · Thành phố Trung Quốc “sống nhờ” đồ ăn giao tận nơi</div>Ở Trung Quốc gọi đồ ăn chủ yếu qua hai app lớn là <b>美团</b> và <b>饿了么</b>; đội shipper mặc áo vàng/xanh gọi là <b>外卖骑手</b>, nửa tiếng là cơm tới tận cửa. Nhưng mấy năm gần đây người trẻ bắt đầu lo: phí ship, đồ ăn nhiều dầu muối, và nhất là <b>预制菜</b> — món làm sẵn ở nhà máy, đến quán chỉ hâm lại. Năm 2023, chuyện đưa 预制菜 vào bữa trưa ở trường học từng gây tranh cãi lớn trên mạng. Vì thế phong trào <b>“厨房小白”</b> (gà mờ vào bếp) tự học nấu ăn, mang <b>便当</b> đi làm rất thịnh. Món nhập môn quốc dân là <b>番茄炒蛋</b> (trứng xào cà chua) — ai học nấu cũng bắt đầu từ đây! Còn khẩu hiệu <b>光盘行动</b> (ăn sạch đĩa, không lãng phí) thì em sẽ thấy dán ở rất nhiều căng tin và nhà hàng.</div>",
+"goals": "<ul><li>Nói được chuyện ăn uống hằng ngày: gọi đồ ăn ngoài, ghi chú, đánh giá, đi chợ, nấu nướng (xào, luộc, hấp, thái), nêm nếm mặn nhạt.</li><li>Nắm 6 điểm ngữ pháp HSK4 mới: 到底, đại từ nghi vấn phiếm chỉ (什么/怎么……都/也), bổ ngữ khả năng V得了/V不了, 拿……来说, 光 (= chỉ), 于是.</li><li>Hiểu 8 từ lóng bàn ăn: 干饭人, 一人食, 预制菜, 黑暗料理, 下饭, 绝绝子, yyds, 碳水快乐.</li><li>Bài nói HSKK trung cấp phần 3 dài 1 phút 30 giây – 2 phút: “你平时喜欢自己做饭还是点外卖？为什么？”</li></ul>",
+"vocab": [
+{
+"w": "外卖",
+"py": "wàimài",
+"cl": "danh từ",
+"m": "đồ ăn giao tận nơi, đồ ăn ngoài",
+"tip": "外 ngoài + 卖 bán. 点外卖 = gọi đồ ăn ngoài.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 34h60l-6 56H26z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 34q0-18 14-18t14 18\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#fff\" height=\"22\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"32\" x=\"34\" y=\"50\"></rect><path d=\"M40 58h20M40 65h12\" stroke=\"#c0392b\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "骑手",
+"py": "qíshǒu",
+"cl": "danh từ",
+"m": "shipper (giao đồ ăn)",
+"tip": "骑 cưỡi (xe) + 手 người làm nghề. 外卖骑手.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"24\" cy=\"76\" fill=\"#fff\" r=\"10\" stroke=\"#33414c\" stroke-width=\"3\"></circle><circle cx=\"78\" cy=\"76\" fill=\"#fff\" r=\"10\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M24 76h32l8-24h10\" stroke=\"#33414c\" stroke-width=\"3.5\"></path><path d=\"M66 52l12 24\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#f2b632\" height=\"24\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"28\" x=\"12\" y=\"38\"></rect><circle cx=\"56\" cy=\"24\" fill=\"#f2b632\" r=\"9\" stroke=\"#33414c\" stroke-width=\"3\"></circle><path d=\"M54 34l-4 20h12\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M4 50h6M2 60h8\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "配送费",
+"py": "pèisòngfèi",
+"cl": "danh từ",
+"m": "phí giao hàng, phí ship",
+"tip": "配送 giao hàng + 费 phí. 免配送费 = miễn phí ship.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"58\" fill=\"#f2b632\" r=\"26\" stroke=\"#33414c\" stroke-width=\"3\"></circle><text fill=\"#33414c\" font-family=\"Fira Sans\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" x=\"38\" y=\"68\">¥</text><path d=\"M64 26h26M80 16l10 10l-10 10\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path></svg>"
+},
+{
+"w": "备注",
+"py": "bèizhù",
+"cl": "danh từ / động từ",
+"m": "ghi chú (khi đặt món)",
+"tip": "备 chuẩn bị + 注 chú thích. 备注：不要葱.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff8ea\" height=\"74\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"56\" x=\"16\" y=\"12\"></rect><path d=\"M26 30h36M26 42h36M26 54h22\" stroke=\"#c0392b\" stroke-width=\"3\"></path><path d=\"M84 40L56 80l-8 4l2-8l28-40z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "差评",
+"py": "chàpíng",
+"cl": "danh từ",
+"m": "đánh giá xấu, “1 sao”",
+"tip": "差 đọc chà (kém) ở đây. Đối lại: 好评. 给差评.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 18h72v46H44l-14 14V64H14z\" fill=\"#fdecea\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"38\" cy=\"36\" fill=\"#33414c\" r=\"3\"></circle><circle cx=\"62\" cy=\"36\" fill=\"#33414c\" r=\"3\"></circle><path d=\"M36 54q14-12 28 0\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path></svg>"
+},
+{
+"w": "菜单",
+"py": "càidān",
+"cl": "danh từ",
+"m": "thực đơn",
+"tip": "菜 món + 单 tờ, danh sách. 看菜单点菜.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"84\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"60\" x=\"20\" y=\"8\"></rect><path d=\"M34 34h32\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 34q0-14 14-14t14 14\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M30 50h40M30 62h40M30 74h28\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "食材",
+"py": "shícái",
+"cl": "danh từ",
+"m": "nguyên liệu nấu ăn",
+"tip": "食 ăn + 材 vật liệu (bộ 木).",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 86L56 34l14 12z\" fill=\"#f2a541\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M62 38l6-18M66 40l18-8M60 34l-2-16\" stroke=\"#3c8d40\" stroke-width=\"3.5\"></path><ellipse cx=\"34\" cy=\"40\" fill=\"#fff8ea\" rx=\"14\" ry=\"18\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M38 66l6 2M44 58l6 2\" stroke=\"#33414c\" stroke-width=\"2\"></path></svg>"
+},
+{
+"w": "菜市场",
+"py": "càishìchǎng",
+"cl": "danh từ",
+"m": "chợ (bán rau, thịt, cá)",
+"tip": "去菜市场买菜 = đi chợ. Khẩu ngữ: 菜场.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 34h80l-6-20H16z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M26 14l-4 20M42 14l-2 20M58 14l2 20M74 14l4 20\" stroke=\"#c0392b\" stroke-width=\"5\"></path><path d=\"M16 34v52M84 34v52M10 64h80\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"30\" cy=\"56\" fill=\"#e0533f\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2\"></circle><circle cx=\"48\" cy=\"56\" fill=\"#3c8d40\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2\"></circle><circle cx=\"66\" cy=\"56\" fill=\"#f2b632\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2\"></circle></svg>"
+},
+{
+"w": "新鲜",
+"py": "xīnxiān",
+"cl": "tính từ",
+"m": "tươi, mới",
+"tip": "鲜 = 鱼 + 羊: cá và dê tươi là ngon nhất!",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 52q22-26 50 0q-28 26-50 0z\" fill=\"#9fd3e6\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M64 52l20-14v28z\" fill=\"#9fd3e6\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"28\" cy=\"48\" fill=\"#33414c\" r=\"3\"></circle><path d=\"M78 14v12M72 20h12M24 80v8M20 84h8\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "厨房",
+"py": "chúfáng",
+"cl": "danh từ",
+"m": "nhà bếp",
+"tip": "厨 bếp + 房 phòng. 厨师 = đầu bếp.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 8h40l12 24H18z\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#fff\" height=\"34\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"80\" x=\"10\" y=\"56\"></rect><path d=\"M10 56h80\" stroke=\"#33414c\" stroke-width=\"3\"></path><ellipse cx=\"32\" cy=\"52\" fill=\"#33414c\" rx=\"14\" ry=\"4\"></ellipse><ellipse cx=\"68\" cy=\"52\" fill=\"#33414c\" rx=\"14\" ry=\"4\"></ellipse><circle cx=\"28\" cy=\"74\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"50\" cy=\"74\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"72\" cy=\"74\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle></svg>"
+},
+{
+"w": "锅",
+"py": "guō",
+"cl": "danh từ",
+"m": "nồi, chảo",
+"tip": "Bộ 钅 (kim loại). Lượng từ: 一口锅.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 46h68q0 30-34 30T12 46z\" fill=\"#5d6d7a\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M80 50h16\" stroke=\"#8b5a3c\" stroke-width=\"6\"></path><path d=\"M34 34q-4-8 0-14M48 34q-4-8 0-16M62 34q-4-8 0-14\" stroke=\"#999\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "炒",
+"py": "chǎo",
+"cl": "động từ",
+"m": "xào, rang",
+"tip": "火 + 少: lửa to, đảo nhanh. 番茄炒蛋, 炒饭.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 40h64q0 26-32 26T10 40z\" fill=\"#5d6d7a\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M74 44h20\" stroke=\"#8b5a3c\" stroke-width=\"6\"></path><circle cx=\"30\" cy=\"22\" fill=\"#e0533f\" r=\"5\"></circle><circle cx=\"46\" cy=\"14\" fill=\"#f2b632\" r=\"4\"></circle><circle cx=\"58\" cy=\"26\" fill=\"#3c8d40\" r=\"4\"></circle><path d=\"M26 92q-6-10 4-16q-2 8 6 10q2-10 10-14q-2 12 8 14q4-6 2-12q10 8 4 18z\" fill=\"#f2a541\" stroke=\"#33414c\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "煮",
+"py": "zhǔ",
+"cl": "động từ",
+"m": "luộc, nấu (trong nước)",
+"tip": "者 + 灬 (lửa ở dưới). 煮面条, 煮饺子.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#dfeef7\" height=\"44\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"64\" x=\"18\" y=\"38\"></rect><path d=\"M10 44h8M82 44h8\" stroke=\"#33414c\" stroke-width=\"4\"></path><circle cx=\"36\" cy=\"30\" r=\"5\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"52\" cy=\"22\" r=\"6\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"66\" cy=\"31\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M26 92q-4-6 2-10M50 92q-4-6 2-10M74 92q-4-6 2-10\" stroke=\"#e0533f\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "蒸",
+"py": "zhēng",
+"cl": "động từ",
+"m": "hấp",
+"tip": "Có 灬 lửa ở đáy, hơi nước bốc lên. 蒸鱼, 蒸包子.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#e8c88f\" height=\"18\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"3\" width=\"68\" x=\"16\" y=\"40\"></rect><rect fill=\"#e8c88f\" height=\"18\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"3\" width=\"68\" x=\"16\" y=\"58\"></rect><path d=\"M20 40q30-14 60 0\" fill=\"#d9a066\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M34 26q-4-6 0-12M50 24q-4-6 0-14M66 26q-4-6 0-12\" stroke=\"#999\" stroke-width=\"2.5\"></path><path d=\"M26 49h48M26 67h48\" stroke=\"#8b5a3c\" stroke-dasharray=\"4 4\" stroke-width=\"2\"></path></svg>"
+},
+{
+"w": "切",
+"py": "qiē",
+"cl": "động từ",
+"m": "thái, cắt",
+"tip": "七 + 刀. 切菜, 切成丝.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#d9a066\" height=\"22\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"80\" x=\"10\" y=\"60\"></rect><path d=\"M30 18l44 0l-6 36H36z\" fill=\"#dfe6ee\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M52 8v10\" stroke=\"#8b5a3c\" stroke-width=\"6\"></path><circle cx=\"24\" cy=\"54\" fill=\"#3c8d40\" r=\"5\" stroke=\"#33414c\" stroke-width=\"2\"></circle><circle cx=\"80\" cy=\"54\" fill=\"#3c8d40\" r=\"5\" stroke=\"#33414c\" stroke-width=\"2\"></circle></svg>"
+},
+{
+"w": "调料",
+"py": "tiáoliào",
+"cl": "danh từ",
+"m": "gia vị",
+"tip": "调 đọc tiáo (điều vị), KHÔNG phải diào.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 40h22v46H20z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M24 40v-10h14v10\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"31\" cy=\"30\" fill=\"#33414c\" r=\"3\"></circle><path d=\"M56 32h26v54H56z\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M62 32V20h14v12\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M24 60h14M60 56h18\" stroke=\"#f2b632\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "酱油",
+"py": "jiàngyóu",
+"cl": "danh từ",
+"m": "nước tương, xì dầu",
+"tip": "酱 tương + 油 dầu. 放点儿酱油.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M36 22h28v8l8 12v46H28V42l8-12z\" fill=\"#4a2c1a\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#c0392b\" height=\"12\" rx=\"2\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"20\" x=\"40\" y=\"10\"></rect><rect fill=\"#f2b632\" height=\"22\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"36\" x=\"32\" y=\"52\"></rect><path d=\"M38 63h24\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "盐",
+"py": "yán",
+"cl": "danh từ",
+"m": "muối",
+"tip": "HV: DIÊM. 少放点儿盐 = cho ít muối thôi.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 34h40l-4 54H34z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M30 34q20-28 40 0\" fill=\"#dfe6ee\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"44\" cy=\"24\" fill=\"#33414c\" r=\"1.8\"></circle><circle cx=\"56\" cy=\"24\" fill=\"#33414c\" r=\"1.8\"></circle><circle cx=\"50\" cy=\"18\" fill=\"#33414c\" r=\"1.8\"></circle><path d=\"M40 60h20\" stroke=\"#2e6b8a\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "味道",
+"py": "wèidao",
+"cl": "danh từ",
+"m": "mùi vị",
+"tip": "道 đọc nhẹ. 味道怎么样？味道不错！",
+"ic": ""
+},
+{
+"w": "咸",
+"py": "xián",
+"cl": "tính từ",
+"m": "mặn",
+"tip": "Đừng nhầm với 减 jiǎn (giảm) và 喊 hǎn (hét).",
+"ic": ""
+},
+{
+"w": "淡",
+"py": "dàn",
+"cl": "tính từ",
+"m": "nhạt",
+"tip": "氵 + 炎: cho nhiều nước quá → nhạt.",
+"ic": ""
+},
+{
+"w": "辣",
+"py": "là",
+"cl": "tính từ",
+"m": "cay",
+"tip": "辛 (cay) + 束. 辣椒 = ớt. 不辣 / 微辣 / 特辣.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 30q-14 30 10 54q30 10 34-20q-4 20-20 12q-22-12-14-40\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M28 32q-2-14 10-18\" stroke=\"#3c8d40\" stroke-width=\"5\"></path><path d=\"M78 20l6-8M86 30l8-2\" stroke=\"#e0533f\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "香",
+"py": "xiāng",
+"cl": "tính từ",
+"m": "thơm",
+"tip": "禾 lúa + 日: cơm mới thơm. 好香啊！",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 56h72q0 32-36 32T14 56z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M30 48q-6-10 0-18t0-18M50 48q-6-10 0-18t0-18M70 48q-6-10 0-18t0-18\" stroke=\"#f2a541\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "营养",
+"py": "yíngyǎng",
+"cl": "danh từ",
+"m": "dinh dưỡng",
+"tip": "HV: DOANH DƯỠNG. 有营养 = bổ dưỡng.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 30q-18-10-30 4q-12 20 4 42q12 14 26 6q14 8 26-6q16-22 4-42q-12-14-30-4z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M50 30q0-12 8-18\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M56 18q12-8 20 2q-12 6-20-2z\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"2\"></path></svg>"
+},
+{
+"w": "卫生",
+"py": "wèishēng",
+"cl": "tính từ / danh từ",
+"m": "vệ sinh, sạch sẽ",
+"tip": "HV: VỆ SINH — giống hệt tiếng Việt. 不卫生.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 10l32 12v24q0 26-32 42q-32-16-32-42V22z\" fill=\"#dff3e4\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 50l10 10l20-22\" stroke=\"#3c8d40\" stroke-width=\"5\"></path><circle cx=\"84\" cy=\"80\" r=\"6\" stroke=\"#33414c\" stroke-width=\"2\"></circle><circle cx=\"14\" cy=\"78\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2\"></circle></svg>"
+},
+{
+"w": "剩菜",
+"py": "shèngcài",
+"cl": "danh từ",
+"m": "đồ ăn thừa",
+"tip": "剩 = còn thừa lại (剩下). 剩饭剩菜.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"50\" cy=\"62\" fill=\"#fff\" rx=\"40\" ry=\"16\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M30 60q8-12 22-8q-6 8 6 12q-16 6-28-4z\" fill=\"#f2a541\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M70 22h20v20H70z\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M64 44l-8 8\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "冰箱",
+"py": "bīngxiāng",
+"cl": "danh từ",
+"m": "tủ lạnh",
+"tip": "冰 băng + 箱 hòm: “hòm băng”.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#dfeef7\" height=\"88\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"52\" x=\"24\" y=\"6\"></rect><path d=\"M24 40h52\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M34 18v12M34 52v18\" stroke=\"#33414c\" stroke-width=\"4\"></path><path d=\"M60 16l6 6M66 16l-6 6\" stroke=\"#2e6b8a\" stroke-width=\"2.5\"></path></svg>"
+},
+{
+"w": "微波炉",
+"py": "wēibōlú",
+"cl": "danh từ",
+"m": "lò vi sóng",
+"tip": "微波 vi ba + 炉 lò. 用微波炉热一下.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"56\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"84\" x=\"8\" y=\"22\"></rect><rect fill=\"#33414c\" height=\"40\" rx=\"3\" width=\"52\" x=\"16\" y=\"30\"></rect><path d=\"M26 50q6-6 12 0t12 0t12 0\" stroke=\"#f2b632\" stroke-width=\"3\"></path><circle cx=\"80\" cy=\"38\" r=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M76 52h8M76 60h8\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M18 84v4M82 84v4\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "便当",
+"py": "biàndāng",
+"cl": "danh từ",
+"m": "cơm hộp (mang đi làm)",
+"tip": "便 đọc biàn ở đây (≠ 便宜 piányi). 带便当.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#c0392b\" height=\"54\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"80\" x=\"10\" y=\"26\"></rect><rect fill=\"#fff\" height=\"42\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"38\" x=\"16\" y=\"32\"></rect><rect fill=\"#3c8d40\" height=\"19\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"26\" x=\"58\" y=\"32\"></rect><rect fill=\"#f2b632\" height=\"19\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"26\" x=\"58\" y=\"55\"></rect><circle cx=\"35\" cy=\"53\" fill=\"#e0533f\" r=\"5\"></circle></svg>"
+},
+{
+"w": "食堂",
+"py": "shítáng",
+"cl": "danh từ",
+"m": "căng tin, nhà ăn",
+"tip": "食 ăn + 堂 gian nhà lớn. 公司食堂.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#dfe6ee\" height=\"48\" rx=\"5\" stroke=\"#33414c\" stroke-width=\"3\" width=\"84\" x=\"8\" y=\"34\"></rect><circle cx=\"30\" cy=\"54\" fill=\"#fff\" r=\"12\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><rect fill=\"#f2b632\" height=\"12\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"34\" x=\"50\" y=\"44\"></rect><rect fill=\"#3c8d40\" height=\"12\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"34\" x=\"50\" y=\"62\"></rect><path d=\"M22 18h56\" stroke=\"#c0392b\" stroke-width=\"5\"></path><path d=\"M28 18v16M72 18v16\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "厨艺",
+"py": "chúyì",
+"cl": "danh từ",
+"m": "tay nghề nấu ăn",
+"tip": "厨 bếp + 艺 nghệ. 厨艺进步了.",
+"ic": ""
+},
+{
+"w": "洗碗",
+"py": "xǐ wǎn",
+"cl": "động từ li hợp",
+"m": "rửa bát",
+"tip": "碗 có bộ 石. Li hợp: 洗了三个碗.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 46h72q0 34-36 34T14 46z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><circle cx=\"30\" cy=\"34\" r=\"8\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"50\" cy=\"26\" r=\"10\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><circle cx=\"70\" cy=\"34\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M50 84v8M40 86l-2 6M60 86l2 6\" stroke=\"#2e6b8a\" stroke-width=\"3\"></path></svg>"
+},
+{
+"w": "省钱",
+"py": "shěng qián",
+"cl": "động từ li hợp",
+"m": "tiết kiệm tiền",
+"tip": "省 shěng = tiết kiệm (cũng là “tỉnh”: 省份). 省了不少钱.",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"48\" cy=\"58\" fill=\"#f6b8c3\" rx=\"34\" ry=\"26\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><circle cx=\"80\" cy=\"56\" fill=\"#f6b8c3\" r=\"7\" stroke=\"#33414c\" stroke-width=\"2.5\"></circle><path d=\"M28 82v8M64 82v8\" stroke=\"#33414c\" stroke-width=\"4\"></path><circle cx=\"38\" cy=\"50\" fill=\"#33414c\" r=\"3\"></circle><rect fill=\"#f2b632\" height=\"22\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"16\" x=\"42\" y=\"12\"></rect><path d=\"M40 34h20\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>"
+}
+],
+"phr": [
+{
+"w": "今天吃什么？",
+"py": "jīntiān chī shénme?",
+"lt": "(câu hỏi “quốc dân”)",
+"m": "hôm nay ăn gì? — “bài toán khó nhất thế giới” của dân văn phòng",
+"ex": [
+"每天中午，办公室里最难的问题就是：今天吃什么？",
+"měi tiān zhōngwǔ, bàngōngshì li zuì nán de wèntí jiù shì: jīntiān chī shénme?",
+"Trưa nào cũng vậy, câu hỏi khó nhất trong văn phòng là: hôm nay ăn gì?"
+]
+},
+{
+"w": "点个外卖吧",
+"py": "diǎn ge wàimài ba",
+"lt": "(câu đề nghị)",
+"m": "gọi đồ ăn ngoài đi",
+"ex": [
+"太累了，不想做饭，点个外卖吧。",
+"tài lèi le, bù xiǎng zuò fàn, diǎn ge wàimài ba.",
+"Mệt quá, không muốn nấu, gọi đồ ăn ngoài đi."
+]
+},
+{
+"w": "满……起送",
+"py": "mǎn……qǐ sòng",
+"lt": "(cụm cố định trên app)",
+"m": "đơn đủ … tệ mới giao",
+"ex": [
+"这家店满二十起送，我们一起点吧。",
+"zhè jiā diàn mǎn èrshí qǐ sòng, wǒmen yìqǐ diǎn ba.",
+"Quán này đơn từ 20 tệ mới giao, mình gọi chung đi."
+]
+},
+{
+"w": "备注：不要香菜",
+"py": "bèizhù: bú yào xiāngcài",
+"lt": "(ghi chú khi đặt món)",
+"m": "ghi chú: không cho rau mùi",
+"ex": [
+"我每次点面都会备注：不要香菜，少放辣。",
+"wǒ měi cì diǎn miàn dōu huì bèizhù: bú yào xiāngcài, shǎo fàng là.",
+"Lần nào gọi mì mình cũng ghi chú: không rau mùi, ít cay."
+]
+},
+{
+"w": "少放点儿盐",
+"py": "shǎo fàng diǎnr yán",
+"lt": "(cụm khẩu ngữ)",
+"m": "cho ít muối thôi",
+"ex": [
+"医生让我爸少放点儿盐，多吃蔬菜。",
+"yīshēng ràng wǒ bà shǎo fàng diǎnr yán, duō chī shūcài.",
+"Bác sĩ dặn bố mình nêm ít muối, ăn nhiều rau."
+]
+},
+{
+"w": "打包带走",
+"py": "dǎbāo dài zǒu",
+"lt": "(cụm động từ)",
+"m": "gói mang về",
+"ex": [
+"菜没吃完，服务员，麻烦帮我们打包带走。",
+"cài méi chī wán, fúwùyuán, máfan bāng wǒmen dǎbāo dài zǒu.",
+"Đồ ăn chưa hết, em ơi, phiền gói giúp bọn chị mang về."
+]
+},
+{
+"w": "光盘行动",
+"py": "guāngpán xíngdòng",
+"lt": "(khẩu hiệu)",
+"m": "phong trào “ăn sạch đĩa”, không lãng phí",
+"ex": [
+"公司食堂贴着“光盘行动”，大家都不浪费。",
+"gōngsī shítáng tiē zhe “guāngpán xíngdòng”, dàjiā dōu bú làngfèi.",
+"Căng tin công ty dán khẩu hiệu “ăn sạch đĩa”, mọi người đều không lãng phí."
+]
+},
+{
+"w": "下厨",
+"py": "xiàchú",
+"lt": "(động từ)",
+"m": "vào bếp, nấu ăn",
+"ex": [
+"周末我亲自下厨，给爸妈做了一桌菜。",
+"zhōumò wǒ qīnzì xiàchú, gěi bà mā zuò le yì zhuō cài.",
+"Cuối tuần mình tự vào bếp, nấu cho bố mẹ cả một mâm."
+]
+},
+{
+"w": "饿得前胸贴后背",
+"py": "è de qiánxiōng tiē hòubèi",
+"lt": "(cách nói phóng đại)",
+"m": "đói meo, đói rã ruột",
+"ex": [
+"加班到九点，我饿得前胸贴后背。",
+"jiābān dào jiǔ diǎn, wǒ è de qiánxiōng tiē hòubèi.",
+"Tăng ca đến 9 giờ, mình đói rã cả ruột."
+]
+},
+{
+"w": "熟能生巧",
+"py": "shú néng shēng qiǎo",
+"lt": "(thành ngữ)",
+"m": "làm nhiều thì quen tay, “trăm hay không bằng tay quen”",
+"ex": [
+"第一次炒菜炒糊了没关系，熟能生巧嘛。",
+"dì-yī cì chǎo cài chǎo hú le méi guānxi, shú néng shēng qiǎo ma.",
+"Lần đầu xào bị cháy cũng không sao, làm nhiều sẽ quen tay mà."
+]
+}
+],
+"warnA1": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Lỗi người Việt hay mắc</div><div class=\"wi\"><b>“Nấu ăn” là 做饭, không phải 煮饭:</b> 煮饭 chỉ là nấu cơm (gạo). ✗ 我喜欢煮 → ✓ 我喜欢<b>做饭</b> / 我喜欢<b>做菜</b>.</div><div class=\"wi\"><b>Đừng dịch “nhạt vị” từng chữ:</b> ✗ 这个菜很淡味 → ✓ 这个菜<b>味道</b>很淡 / 这个菜<b>有点儿淡</b>.</div><div class=\"wi\"><b>Đa âm:</b> 调料 <b>tiáo</b>liào (không phải diào); 便当 <b>biàn</b>dāng (không phải pián); 差评 <b>chà</b>píng (không phải chā/chāi); 盛饭 <b>chéng</b> fàn (múc cơm), khác 盛开 shèng.</div><div class=\"wi\"><b>Thanh điệu:</b> 炒 chǎo (thanh 3) — đọc thành chāo nghe như 抄 (chép); 咸 xián (thanh 2), 盐 yán (thanh 2).</div></div>",
+"gram": [
+{
+"t": "1. 到底 <span class=\"pyc\">dàodǐ</span>",
+"x": "“Rốt cuộc, cuối cùng thì…” — dùng trong <b>câu hỏi</b> khi người nói sốt ruột, muốn biết câu trả lời thật. Đặt <b>trước động từ</b> hoặc trước chủ ngữ (khi chủ ngữ là đại từ nghi vấn).",
+"ex": [
+[
+"你到底想吃什么？我都问了三遍了！",
+"nǐ dàodǐ xiǎng chī shénme? wǒ dōu wèn le sān biàn le!",
+"Rốt cuộc em muốn ăn gì? Anh hỏi ba lần rồi đấy!"
+],
+[
+"这道菜到底是不是预制菜？",
+"zhè dào cài dàodǐ shì bu shì yùzhìcài?",
+"Món này rốt cuộc có phải món chế biến sẵn không?"
+]
+],
+"n": "<b>注意:</b> 到底 KHÔNG đi với 吗. ✗ 你到底想吃火锅吗？ → ✓ 你到底想<b>不想</b>吃火锅？ / 你到底想吃<b>什么</b>？ (phải dùng câu hỏi có từ nghi vấn hoặc dạng chính phản)."
+},
+{
+"t": "2. 什么 / 谁 / 哪儿 / 怎么 + 都 / 也 <span class=\"pyc\">(phiếm chỉ)</span>",
+"x": "Đại từ nghi vấn + <b>都/也</b> = “bất cứ… cũng…”, không phải câu hỏi. Phủ định: <b>什么都不 / 怎么……都不</b>.",
+"ex": [
+[
+"下班以后我累得什么都不想做。",
+"xiàbān yǐhòu wǒ lèi de shénme dōu bù xiǎng zuò.",
+"Tan làm xong mình mệt đến mức chẳng muốn làm gì cả."
+],
+[
+"这道菜我怎么做都做不好吃。",
+"zhè dào cài wǒ zěnme zuò dōu zuò bu hǎochī.",
+"Món này mình làm kiểu gì cũng không ngon."
+]
+],
+"n": "<b>注意:</b> Thứ tự là <b>什么 + 都 + 不</b>: ✗ 我不什么都想吃 → ✓ 我什么都不想吃. Thiếu 都/也 thì nghĩa khác: 我不想吃什么 = “mình chẳng muốn ăn gì mấy” (nhẹ hơn)."
+},
+{
+"t": "3. Bổ ngữ khả năng V得了 / V不了 <span class=\"pyc\">V de liǎo / V bu liǎo</span>",
+"x": "“Có thể / không thể (làm được, ăn hết…)”. 了 ở đây đọc <b>liǎo</b>. Hay gặp: 吃不了 (ăn không hết), 去不了 (không đi được), 做得了 (làm được).",
+"ex": [
+[
+"点这么多菜，我们两个人吃得了吗？",
+"diǎn zhème duō cài, wǒmen liǎng ge rén chī de liǎo ma?",
+"Gọi nhiều món thế, hai đứa mình ăn hết được không?"
+],
+[
+"我今天要加班，回不了家做饭了。",
+"wǒ jīntiān yào jiābān, huí bu liǎo jiā zuò fàn le.",
+"Hôm nay mình phải tăng ca, không về nhà nấu cơm được rồi."
+]
+],
+"n": "<b>注意:</b> Người Việt hay nói “không thể ăn hết” → ✗ 我们不能吃完. Người Trung Quốc nói <b>吃不完 / 吃不了</b>. 不能 thiên về “không được phép”: 你不能吃 = em không được ăn."
+},
+{
+"t": "4. 拿……来说 <span class=\"pyc\">ná……lái shuō</span>",
+"x": "“Lấy … làm ví dụ” — nêu một ví dụ cụ thể để chứng minh ý vừa nói. Thường đứng đầu vế sau.",
+"ex": [
+[
+"现在很多年轻人不会做饭，拿我同事来说，她连鸡蛋都不会煮。",
+"xiànzài hěn duō niánqīngrén bú huì zuò fàn, ná wǒ tóngshì lái shuō, tā lián jīdàn dōu bú huì zhǔ.",
+"Giờ nhiều người trẻ không biết nấu ăn, lấy đồng nghiệp mình làm ví dụ, đến trứng cô ấy cũng không biết luộc."
+],
+[
+"外卖越来越贵了，拿这碗面来说，加上配送费要三十块。",
+"wàimài yuè lái yuè guì le, ná zhè wǎn miàn lái shuō, jiā shang pèisòngfèi yào sānshí kuài.",
+"Đồ ăn ngoài ngày càng đắt, như bát mì này, cộng phí ship là 30 tệ."
+]
+],
+"n": "<b>注意:</b> Đừng nhầm với <b>对……来说</b> (bài 04/12): 对我来说 = “đối với tôi” (quan điểm); <b>拿</b>我<b>来说</b> = “lấy tôi làm ví dụ”."
+},
+{
+"t": "5. 光 <span class=\"pyc\">guāng</span> (= 只 / 仅)",
+"x": "Phó từ “chỉ, chỉ riêng” — đứng <b>trước động từ</b> hoặc <b>trước danh từ/chủ ngữ</b>. Rất khẩu ngữ, người trẻ dùng nhiều hơn 仅.",
+"ex": [
+[
+"光吃外卖可不行，你得多吃点儿蔬菜。",
+"guāng chī wàimài kě bù xíng, nǐ děi duō chī diǎnr shūcài.",
+"Chỉ ăn đồ ngoài thì không được đâu, em phải ăn thêm rau."
+],
+[
+"上个月光配送费就花了两百多块。",
+"shàng ge yuè guāng pèisòngfèi jiù huā le liǎngbǎi duō kuài.",
+"Tháng trước chỉ riêng phí ship đã tốn hơn 200 tệ."
+]
+],
+"n": "<b>注意:</b> 光 <b>trước</b> động từ = “chỉ”; 光 <b>sau</b> động từ là bổ ngữ = “hết sạch”: 吃<b>光</b>了 (ăn sạch), 光盘行动. Phân biệt: 光吃 (chỉ ăn) ≠ 吃光 (ăn hết)."
+},
+{
+"t": "6. 于是 <span class=\"pyc\">yúshì</span>",
+"x": "“Thế là, liền” — nối việc <b>xảy ra tiếp theo</b>, do việc trước dẫn đến. Dùng khi <b>kể chuyện đã xảy ra</b>; đứng đầu vế sau.",
+"ex": [
+[
+"外卖太贵了，于是我开始自己做饭。",
+"wàimài tài guì le, yúshì wǒ kāishǐ zìjǐ zuò fàn.",
+"Đồ ăn ngoài đắt quá, thế là mình bắt đầu tự nấu."
+],
+[
+"他看到冰箱里有鸡蛋和番茄，于是做了一个番茄炒蛋。",
+"tā kàn dào bīngxiāng li yǒu jīdàn hé fānqié, yúshì zuò le yí ge fānqié chǎo dàn.",
+"Anh ấy thấy trong tủ lạnh có trứng và cà chua, thế là làm món trứng xào cà chua."
+]
+],
+"n": "<b>注意:</b> 于是 KHÔNG dùng cho câu khuyên/ra lệnh hay việc tương lai. ✗ 外卖太贵了，于是你自己做吧 → ✓ ……，<b>所以</b>你自己做吧."
+}
+],
+"warnA2": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Ôn 地 / 得 với “nấu ăn”</div><div class=\"wi\"><b>做饭 là động từ li hợp + tân ngữ:</b> muốn khen “nấu ngon” phải <b>lặp động từ</b>: ✗ 她做饭得很好吃 → ✓ 她<b>做饭做得</b>很好吃 (hoặc đảo tân ngữ: 她饭做得很好吃).</div><div class=\"wi\"><b>地 trước động từ:</b> 她认真<b>地</b>切菜 (cô ấy cẩn thận thái rau). <b>得 sau động từ:</b> 她切<b>得</b>很细 (cô ấy thái rất mảnh).</div></div>",
+"slang": [
+{
+"w": "干饭人",
+"py": "gānfànrén",
+"cl": "danh từ",
+"m": "người mê ăn, đến bữa là “chiến”",
+"lit": "Nghĩa đen: “người làm cơm khô” (干饭 = cơm khô / ăn cơm hăng say)",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 52h64q0 34-32 34T18 52z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M22 52q4-26 28-26t28 26\" fill=\"#fff8ea\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M66 6L46 44M80 10L54 46\" stroke=\"#8b5a3c\" stroke-width=\"4\"></path><path d=\"M4 30h10M2 44h10M6 58h8\" stroke=\"#c0392b\" stroke-width=\"3\"></path></svg>",
+"real": "",
+"ex": [
+"中午十二点一到，我们这群干饭人就冲向食堂。",
+"zhōngwǔ shí’èr diǎn yí dào, wǒmen zhè qún gānfànrén jiù chōng xiàng shítáng.",
+"Vừa đúng 12 giờ trưa, hội mê ăn bọn mình lao thẳng xuống căng tin."
+]
+},
+{
+"w": "一人食",
+"py": "yì rén shí",
+"cl": "cụm danh từ",
+"m": "bữa ăn cho một người",
+"lit": "Nghĩa đen: “một người ăn”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 58h52q0 26-26 26T24 58z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M34 50q-4-8 0-14M50 50q-4-8 0-16M66 50q-4-8 0-14\" stroke=\"#999\" stroke-width=\"2.5\"></path><rect fill=\"#f2b632\" height=\"24\" rx=\"4\" stroke=\"#33414c\" stroke-width=\"2.5\" width=\"18\" x=\"74\" y=\"10\"></rect><text fill=\"#33414c\" font-family=\"Fira Sans\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" x=\"83\" y=\"28\">1</text><path d=\"M10 90h80\" stroke=\"#33414c\" stroke-width=\"3\"></path></svg>",
+"real": "",
+"ex": [
+"周末给自己做一顿一人食，一个人也要好好吃饭。",
+"zhōumò gěi zìjǐ zuò yí dùn yì rén shí, yí ge rén yě yào hǎohāo chī fàn.",
+"Cuối tuần tự nấu một bữa cho mình, ở một mình cũng phải ăn uống tử tế."
+]
+},
+{
+"w": "预制菜",
+"py": "yùzhìcài",
+"cl": "danh từ",
+"m": "món chế biến sẵn (chỉ cần hâm nóng)",
+"lit": "Nghĩa đen: “món làm trước”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"46\" rx=\"6\" stroke=\"#33414c\" stroke-width=\"3\" width=\"76\" x=\"12\" y=\"36\"></rect><path d=\"M12 36h76\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M12 36l8-12h60l8 12\" fill=\"#dfeef7\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#f2a541\" height=\"20\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"2\" width=\"56\" x=\"22\" y=\"48\"></rect><path d=\"M28 86q6-6 12 0t12 0t12 0\" stroke=\"#e0533f\" stroke-width=\"3\"></path><text fill=\"#33414c\" font-family=\"Fira Sans\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" x=\"50\" y=\"62\">3 min</text></svg>",
+"real": "",
+"ex": [
+"这家店上菜这么快，估计都是预制菜。",
+"zhè jiā diàn shàng cài zhème kuài, gūjì dōu shì yùzhìcài.",
+"Quán này lên món nhanh thế, chắc toàn đồ làm sẵn."
+]
+},
+{
+"w": "黑暗料理",
+"py": "hēi’àn liàolǐ",
+"cl": "cụm danh từ",
+"m": "món ăn “thảm hoạ” (trông hoặc vị rất kinh)",
+"lit": "Nghĩa đen: “món ăn bóng tối”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"50\" cy=\"70\" fill=\"#fff\" rx=\"40\" ry=\"14\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M28 66q4-18 22-18t22 18q-22 10-44 0z\" fill=\"#222\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><path d=\"M36 40q-8-10 0-18t0-16M56 40q-8-10 0-18t0-16\" stroke=\"#555\" stroke-width=\"3.5\"></path><path d=\"M74 20l10 10M84 20l-10 10\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path></svg>",
+"real": "",
+"ex": [
+"我第一次做的番茄炒蛋黑乎乎的，简直是黑暗料理。",
+"wǒ dì-yī cì zuò de fānqié chǎo dàn hēihūhū de, jiǎnzhí shì hēi’àn liàolǐ.",
+"Đĩa trứng xào cà chua đầu tiên mình làm đen thui, đúng là món thảm hoạ."
+]
+},
+{
+"w": "下饭",
+"py": "xiàfàn",
+"cl": "tính từ",
+"m": "rất “đưa cơm”; (phim, video) hợp để xem khi ăn",
+"lit": "Nghĩa đen: “đưa cơm xuống”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 54h44q0 26-22 26T14 54z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M16 54q2-18 20-18t20 18\" fill=\"#fff8ea\" stroke=\"#33414c\" stroke-width=\"2.5\"></path><ellipse cx=\"74\" cy=\"66\" fill=\"#fff\" rx=\"20\" ry=\"8\" stroke=\"#33414c\" stroke-width=\"3\"></ellipse><path d=\"M60 62q6-8 14-2q6-8 14 2\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"2\"></path><path d=\"M74 16v26M66 34l8 8l8-8\" stroke=\"#c0392b\" stroke-width=\"3.5\"></path></svg>",
+"real": "",
+"ex": [
+"这个辣椒炒肉太下饭了，我吃了两碗米饭。",
+"zhège làjiāo chǎo ròu tài xiàfàn le, wǒ chī le liǎng wǎn mǐfàn.",
+"Món thịt xào ớt này đưa cơm quá, mình ăn hết hai bát cơm."
+]
+},
+{
+"w": "绝绝子",
+"py": "juéjuézǐ",
+"cl": "tính từ",
+"m": "đỉnh, tuyệt cú mèo (đôi khi nói mỉa)",
+"lit": "Nghĩa đen: “tuyệt tuyệt tử”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M36 90V50h-14v40z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M36 52l12-30q8 0 6 12l-2 12h24q8 2 6 10l-6 28q-2 6-8 6H36\" fill=\"#f6d5b8\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M80 10l3 8l8 3l-8 3l-3 8l-3-8l-8-3l8-3z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2\"></path></svg>",
+"real": "",
+"ex": [
+"这家小店的牛肉面真是绝绝子！",
+"zhè jiā xiǎo diàn de niúròumiàn zhēn shì juéjuézǐ!",
+"Mì bò của quán nhỏ này đỉnh thật sự!"
+]
+},
+{
+"w": "yyds",
+"py": "yǒngyuǎn de shén",
+"cl": "viết tắt",
+"m": "“đỉnh nhất”, “thần thánh mãi mãi”",
+"lit": "Viết tắt pinyin của 永远的神 “vị thần mãi mãi”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 70L20 26l18 20l12-26l12 26l18-20l6 44z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"></path><rect fill=\"#e0b02a\" height=\"12\" rx=\"3\" stroke=\"#33414c\" stroke-width=\"3\" width=\"72\" x=\"14\" y=\"70\"></rect><circle cx=\"50\" cy=\"52\" fill=\"#c0392b\" r=\"5\"></circle><circle cx=\"30\" cy=\"58\" fill=\"#2e6b8a\" r=\"4\"></circle><circle cx=\"70\" cy=\"58\" fill=\"#2e6b8a\" r=\"4\"></circle></svg>",
+"real": "",
+"ex": [
+"我妈做的红烧肉，yyds！",
+"wǒ mā zuò de hóngshāoròu, yǒngyuǎn de shén!",
+"Thịt kho tàu mẹ mình làm là số một!"
+]
+},
+{
+"w": "碳水快乐",
+"py": "tànshuǐ kuàilè",
+"cl": "cụm danh từ",
+"m": "niềm vui từ đồ tinh bột (cơm, mì, bánh…)",
+"lit": "Nghĩa đen: “niềm vui carbohydrate”",
+"ic": "<svg fill=\"none\" height=\"74\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 100 100\" width=\"74\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 50h72q0 34-36 34T14 50z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"></path><path d=\"M24 50q4-14 8 0q4-14 8 0q4-14 8 0q4-14 8 0q4-14 8 0q4-14 8 0\" stroke=\"#e8c88f\" stroke-width=\"3\"></path><path d=\"M50 30c-8-6-14-10-14-16a7 7 0 0 1 14-2a7 7 0 0 1 14 2c0 6-6 10-14 16z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"2.5\"></path></svg>",
+"real": "",
+"ex": [
+"减肥的事明天再说，今天先享受碳水快乐。",
+"jiǎnféi de shì míngtiān zài shuō, jīntiān xiān xiǎngshòu tànshuǐ kuàilè.",
+"Chuyện giảm cân mai tính, hôm nay cứ tận hưởng niềm vui tinh bột đã."
+]
+}
+],
+"warnA3": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Dùng tiếng lóng cho đúng chỗ</div><div class=\"wi\"><b>干饭</b> đọc <b>gān</b>fàn (thanh 1) — đọc gàn là sai. <b>绝绝子, yyds</b> chỉ dùng khi chat với bạn bè; bài thi HSK, email công việc thì viết <b>非常好吃 / 特别棒</b>.</div><div class=\"wi\"><b>黑暗料理</b> chỉ nên tự giễu món mình nấu. Nói món người khác mời là “黑暗料理” thì rất bất lịch sự! Khen lịch sự: <b>味道不错 / 你的厨艺真好</b>.</div></div>",
+"titleA3": "Tiếng lóng bàn ăn 饭桌热词",
+"conf": [
+{
+"b": "炒 / 抄 / 吵",
+"py": "chǎo / chāo / chǎo",
+"d": "Cùng phần 少. 炒 có 火 → xào bằng lửa. 抄 có 扌 → chép bằng tay (抄笔记). 吵 có 口 → ồn, cãi nhau bằng miệng (吵架).",
+"tip": "Lửa thì xào, tay thì chép, miệng thì cãi.",
+"ex": [
+"厨房里炒菜的声音太吵了，我没法儿抄笔记。",
+"chúfáng li chǎo cài de shēngyīn tài chǎo le, wǒ méi fǎr chāo bǐjì.",
+"Tiếng xào nấu trong bếp ồn quá, mình không chép bài được."
+]
+},
+{
+"b": "煮 / 者 / 著",
+"py": "zhǔ / zhě / zhù",
+"d": "者 = người (记者 phóng viên). 煮 = 者 + 灬 (lửa dưới đáy) → nấu, luộc. 著 = 艹 + 者 → nổi tiếng (著名).",
+"tip": "Có lửa 灬 ở dưới mới nấu được.",
+"ex": [
+"那位著名记者在节目里教大家煮面。",
+"nà wèi zhùmíng jìzhě zài jiémù li jiāo dàjiā zhǔ miàn.",
+"Vị phóng viên nổi tiếng ấy dạy mọi người nấu mì trên chương trình."
+]
+},
+{
+"b": "咸 / 减 / 喊",
+"py": "xián / jiǎn / hǎn",
+"d": "咸 = mặn. 减 có 冫 (nước) → giảm (减肥, 减盐). 喊 có 口 → hét, gọi to.",
+"tip": "Thêm nước 冫 thì bớt mặn = giảm; thêm miệng 口 thì hét lên.",
+"ex": [
+"菜太咸了，妈妈喊我以后一定要减盐。",
+"cài tài xián le, māma hǎn wǒ yǐhòu yídìng yào jiǎn yán.",
+"Món mặn quá, mẹ gọi to dặn mình sau này nhất định phải giảm muối."
+]
+},
+{
+"b": "锅 / 祸 / 蜗",
+"py": "guō / huò / wō",
+"d": "Cùng phần 呙. 锅 có 钅 (kim loại) → nồi. 祸 có 礻 → tai hoạ (车祸). 蜗 có 虫 → ốc sên (蜗牛).",
+"tip": "Nồi làm bằng sắt 钅; tai hoạ liên quan thần linh 礻; ốc sên là con vật 虫.",
+"ex": [
+"我忘了关火，锅烧黑了，差点儿闯祸；外卖又慢得像蜗牛。",
+"wǒ wàng le guān huǒ, guō shāo hēi le, chàdiǎnr chuǎng huò; wàimài yòu màn de xiàng wōniú.",
+"Mình quên tắt bếp, nồi cháy đen, suýt gây hoạ; còn đồ ăn gọi ngoài thì chậm như rùa (ốc sên)."
+]
+}
+],
+"warnA4": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Viết chữ cho đúng</div><div class=\"wi\"><b>鲜</b> = 鱼 + 羊 (đừng viết thành 牛). <b>蒸</b> có 灬 ở đáy, phần giữa là 丞. <b>碗</b> bộ 石 bên trái (không phải 王). <b>辣</b> bên trái là 辛, đừng thiếu nét ngang.</div></div>",
+"reading": {
+"title": "程程的“厨房小白”日记",
+"py": "chéngchéng de “chúfáng xiǎobái” rìjì",
+"vi": "Nhật ký “gà mờ vào bếp” của Trình Trình",
+"paras": [
+[
+"程程今年二十五岁，在武汉一家公司做财务。工作以后，她几乎每天都点外卖。拿上个月来说，三十天里她点了五十多次，光配送费就花了两百多块。每到中午，她都要问自己那个“世界难题”：今天到底吃什么？",
+"chéngchéng jīnnián èrshíwǔ suì, zài wǔhàn yì jiā gōngsī zuò cáiwù. gōngzuò yǐhòu, tā jīhū měi tiān dōu diǎn wàimài. ná shàng ge yuè lái shuō, sānshí tiān li tā diǎn le wǔshí duō cì, guāng pèisòngfèi jiù huā le liǎngbǎi duō kuài. měi dào zhōngwǔ, tā dōu yào wèn zìjǐ nàge “shìjiè nántí”: jīntiān dàodǐ chī shénme?",
+"Trình Trình năm nay 25 tuổi, làm tài chính – kế toán cho một công ty ở Vũ Hán. Từ khi đi làm, gần như ngày nào cô cũng gọi đồ ăn ngoài. Như tháng trước chẳng hạn, 30 ngày cô đặt hơn 50 lần, chỉ riêng phí ship đã tốn hơn 200 tệ. Cứ đến trưa, cô lại phải tự hỏi “bài toán khó nhất thế giới”: rốt cuộc hôm nay ăn gì?"
+],
+[
+"有一天下大雨，她的外卖晚了一个小时才到，饭菜都凉了。她本来想给个差评，可是看到骑手全身都湿了，还一直说“对不起”，她什么也说不出来了。那天晚上，她又刷到一条新闻：很多外卖其实是预制菜，在工厂里做好，到店里用微波炉热一下就送出来。于是，她决定：自己学做饭！",
+"yǒu yì tiān xià dà yǔ, tā de wàimài wǎn le yí ge xiǎoshí cái dào, fàncài dōu liáng le. tā běnlái xiǎng gěi ge chàpíng, kěshì kàn dào qíshǒu quánshēn dōu shī le, hái yìzhí shuō “duìbuqǐ”, tā shénme yě shuō bu chūlái le. nà tiān wǎnshang, tā yòu shuā dào yì tiáo xīnwén: hěn duō wàimài qíshí shì yùzhìcài, zài gōngchǎng li zuò hǎo, dào diàn li yòng wēibōlú rè yíxià jiù sòng chūlai. yúshì, tā juédìng: zìjǐ xué zuò fàn!",
+"Có hôm trời mưa to, đồ ăn của cô muộn tận một tiếng mới tới, cơm canh nguội hết. Cô đã định đánh giá xấu, nhưng thấy anh shipper ướt sũng cả người mà vẫn luôn miệng xin lỗi, cô chẳng nói được gì nữa. Tối hôm ấy, cô lại lướt thấy một tin: nhiều đồ ăn giao tận nơi thật ra là món làm sẵn, nấu ở nhà máy, đến quán chỉ cho vào lò vi sóng hâm một chút rồi giao đi. Thế là cô quyết định: tự học nấu ăn!"
+],
+[
+"第一个周末，她去菜市场买了很多新鲜的食材，准备做最简单的番茄炒蛋。结果呢？油放多了，盐也放多了，鸡蛋炒得黑乎乎的，又咸又苦——一道标准的“黑暗料理”。她拍了张照片发到朋友圈，同事老高马上评论：“这是什么菜？我怎么看都看不出来。”",
+"dì-yī ge zhōumò, tā qù càishìchǎng mǎi le hěn duō xīnxiān de shícái, zhǔnbèi zuò zuì jiǎndān de fānqié chǎo dàn. jiéguǒ ne? yóu fàng duō le, yán yě fàng duō le, jīdàn chǎo de hēihūhū de, yòu xián yòu kǔ —— yí dào biāozhǔn de “hēi’àn liàolǐ”. tā pāi le zhāng zhàopiàn fā dào péngyouquān, tóngshì lǎo gāo mǎshàng pínglùn: “zhè shì shénme cài? wǒ zěnme kàn dōu kàn bu chūlái.”",
+"Cuối tuần đầu tiên, cô ra chợ mua rất nhiều nguyên liệu tươi, định làm món đơn giản nhất là trứng xào cà chua. Kết quả thế nào? Dầu cho nhiều, muối cũng cho nhiều, trứng xào đen thui, vừa mặn vừa đắng — đúng chuẩn một món “thảm hoạ”. Cô chụp ảnh đăng lên vòng bạn bè, đồng nghiệp lão Cao lập tức bình luận: “Đây là món gì vậy? Tôi nhìn kiểu gì cũng không nhận ra.”"
+],
+[
+"程程没有放弃。她跟妈妈视频，妈妈一边做一边教她：“火别太大，鸡蛋先炒，盛出来，再炒番茄。急什么？熟能生巧嘛！”一个月以后，她的厨艺进步了不少：番茄炒蛋、土豆丝、蒸鱼都做得了，味道也越来越像妈妈做的了。",
+"chéngchéng méiyǒu fàngqì. tā gēn māma shìpín, māma yìbiān zuò yìbiān jiāo tā: “huǒ bié tài dà, jīdàn xiān chǎo, chéng chūlai, zài chǎo fānqié. jí shénme? shú néng shēng qiǎo ma!” yí ge yuè yǐhòu, tā de chúyì jìnbù le bù shǎo: fānqié chǎo dàn, tǔdòusī, zhēng yú dōu zuò de liǎo, wèidao yě yuè lái yuè xiàng māma zuò de le.",
+"Trình Trình không bỏ cuộc. Cô gọi video cho mẹ, mẹ vừa nấu vừa dạy: “Lửa đừng to quá, xào trứng trước, múc ra, rồi mới xào cà chua. Vội gì? Làm nhiều sẽ quen tay thôi!” Một tháng sau, tay nghề của cô tiến bộ không ít: trứng xào cà chua, khoai tây sợi, cá hấp đều làm được cả, vị cũng ngày càng giống mẹ nấu."
+],
+[
+"现在，程程每个星期有三天带便当上班，中午在公司用微波炉热一下，跟老高一起吃。她算了一下，一个月能省六百多块钱，吃得也更卫生、更有营养。不过，星期五晚上她还是会点一碗热干面，给自己一点儿“碳水快乐”。她笑着说：“做饭不是为了跟外卖比谁更好，而是为了好好照顾自己。”",
+"xiànzài, chéngchéng měi ge xīngqī yǒu sān tiān dài biàndāng shàngbān, zhōngwǔ zài gōngsī yòng wēibōlú rè yíxià, gēn lǎo gāo yìqǐ chī. tā suàn le yíxià, yí ge yuè néng shěng liùbǎi duō kuài qián, chī de yě gèng wèishēng, gèng yǒu yíngyǎng. búguò, xīngqīwǔ wǎnshang tā háishi huì diǎn yì wǎn règānmiàn, gěi zìjǐ yìdiǎnr “tànshuǐ kuàilè”. tā xiàozhe shuō: “zuò fàn bú shì wèile gēn wàimài bǐ shéi gèng hǎo, ér shì wèile hǎohāo zhàogù zìjǐ.”",
+"Giờ đây, mỗi tuần Trình Trình có ba ngày mang cơm hộp đi làm, trưa hâm bằng lò vi sóng ở công ty rồi ăn cùng lão Cao. Cô tính thử, mỗi tháng tiết kiệm được hơn 600 tệ, ăn cũng sạch sẽ và bổ dưỡng hơn. Tuy vậy, tối thứ Sáu cô vẫn gọi một bát mì khô nóng, tự thưởng chút “niềm vui tinh bột”. Cô cười nói: “Nấu ăn không phải để thi xem ai hơn đồ ăn ngoài, mà là để chăm sóc bản thân thật tốt.”"
+]
+],
+"words": "<div class=\"note\"><b>Từ mới trong bài:</b> 财务 cáiwù tài chính – kế toán · 武汉 wǔhàn Vũ Hán · 凉 liáng nguội · 湿 shī ướt · 工厂 gōngchǎng nhà máy · 番茄炒蛋 fānqié chǎo dàn trứng xào cà chua · 黑乎乎 hēihūhū đen thui · 朋友圈 péngyouquān vòng bạn bè (WeChat) · 视频 shìpín gọi video · 盛 chéng múc (cơm, thức ăn) · 土豆丝 tǔdòusī khoai tây sợi · 热干面 règānmiàn mì khô nóng (đặc sản Vũ Hán).</div>",
+"qs": [
+{
+"q": [
+"1. 程程上个月点了多少次外卖？光配送费花了多少钱？",
+"chéngchéng shàng ge yuè diǎn le duōshao cì wàimài? guāng pèisòngfèi huā le duōshao qián?",
+"Tháng trước Trình Trình gọi đồ ăn ngoài bao nhiêu lần? Riêng phí ship tốn bao nhiêu tiền?"
+],
+"a": [
+"她点了五十多次外卖，光配送费就花了两百多块。",
+"tā diǎn le wǔshí duō cì wàimài, guāng pèisòngfèi jiù huā le liǎngbǎi duō kuài.",
+"Cô gọi hơn 50 lần, riêng phí ship đã tốn hơn 200 tệ."
+]
+},
+{
+"q": [
+"2. 下大雨那天，她为什么没给差评？",
+"xià dà yǔ nà tiān, tā wèishénme méi gěi chàpíng?",
+"Hôm mưa to, vì sao cô không đánh giá xấu?"
+],
+"a": [
+"因为她看到骑手全身都湿了，还一直说“对不起”，她什么也说不出来了。",
+"yīnwèi tā kàn dào qíshǒu quánshēn dōu shī le, hái yìzhí shuō “duìbuqǐ”, tā shénme yě shuō bu chūlái le.",
+"Vì thấy anh shipper ướt sũng cả người mà vẫn luôn miệng xin lỗi, cô chẳng nói được gì nữa."
+]
+},
+{
+"q": [
+"3. 什么新闻让她决定自己学做饭？",
+"shénme xīnwén ràng tā juédìng zìjǐ xué zuò fàn?",
+"Tin tức nào khiến cô quyết định tự học nấu ăn?"
+],
+"a": [
+"新闻说很多外卖其实是预制菜，在工厂做好，到店里用微波炉热一下就送出来。",
+"xīnwén shuō hěn duō wàimài qíshí shì yùzhìcài, zài gōngchǎng zuò hǎo, dào diàn li yòng wēibōlú rè yíxià jiù sòng chūlai.",
+"Tin nói nhiều đồ ăn giao tận nơi thật ra là món làm sẵn ở nhà máy, đến quán chỉ hâm bằng lò vi sóng rồi giao đi."
+]
+},
+{
+"q": [
+"4. 她第一次做的番茄炒蛋怎么样？为什么？",
+"tā dì-yī cì zuò de fānqié chǎo dàn zěnmeyàng? wèishénme?",
+"Món trứng xào cà chua đầu tiên cô làm thế nào? Vì sao?"
+],
+"a": [
+"很难吃，又咸又苦，因为她油放多了，盐也放多了，鸡蛋炒得黑乎乎的。",
+"hěn nánchī, yòu xián yòu kǔ, yīnwèi tā yóu fàng duō le, yán yě fàng duō le, jīdàn chǎo de hēihūhū de.",
+"Rất dở, vừa mặn vừa đắng, vì cô cho nhiều dầu, nhiều muối, trứng xào đen thui."
+]
+},
+{
+"q": [
+"5. 现在她每个月能省多少钱？她觉得做饭是为了什么？",
+"xiànzài tā měi ge yuè néng shěng duōshao qián? tā juéde zuò fàn shì wèile shénme?",
+"Bây giờ mỗi tháng cô tiết kiệm được bao nhiêu? Cô cho rằng nấu ăn là để làm gì?"
+],
+"a": [
+"她一个月能省六百多块钱。她觉得做饭不是为了跟外卖比，而是为了好好照顾自己。",
+"tā yí ge yuè néng shěng liùbǎi duō kuài qián. tā juéde zuò fàn bú shì wèile gēn wàimài bǐ, ér shì wèile hǎohāo zhàogù zìjǐ.",
+"Mỗi tháng cô tiết kiệm hơn 600 tệ. Cô thấy nấu ăn không phải để so với đồ ăn ngoài, mà để chăm sóc bản thân thật tốt."
+]
+}
+]
+},
+"reflex": [
+{
+"s": "Shipper giao muộn vì mưa, rối rít xin lỗi. Bạn thông cảm.",
+"a": [
+"没关系，下这么大的雨，你路上小心点儿！",
+"méi guānxi, xià zhème dà de yǔ, nǐ lùshang xiǎoxīn diǎnr!",
+"Không sao đâu, mưa to thế này, anh đi đường cẩn thận nhé!"
+]
+},
+{
+"s": "Đồng nghiệp hỏi “中午吃什么？”, bạn cũng chưa nghĩ ra.",
+"a": [
+"我也不知道，到底吃什么呢？你来决定吧！",
+"wǒ yě bù zhīdào, dàodǐ chī shénme ne? nǐ lái juédìng ba!",
+"Mình cũng chẳng biết, rốt cuộc ăn gì nhỉ? Bạn quyết đi!"
+]
+},
+{
+"s": "Đặt món trên app, muốn ghi chú: không hành, ít cay.",
+"a": [
+"备注一下：不要葱，少放点儿辣椒，谢谢！",
+"bèizhù yíxià: bú yào cōng, shǎo fàng diǎnr làjiāo, xièxie!",
+"Ghi chú giúp: không hành, ít ớt thôi, cảm ơn!"
+]
+},
+{
+"s": "Bạn bè khen bạn nấu ngon, bạn khiêm tốn đáp lại.",
+"a": [
+"哪里哪里，我也是刚学的，熟能生巧嘛。",
+"nǎli nǎli, wǒ yě shì gāng xué de, shú néng shēng qiǎo ma.",
+"Đâu có, mình cũng mới học thôi, làm nhiều quen tay ấy mà."
+]
+},
+{
+"s": "Ở nhà hàng gọi nhiều quá ăn không hết, nhờ phục vụ gói lại.",
+"a": [
+"服务员，这些菜我们吃不了，麻烦帮我们打包。",
+"fúwùyuán, zhèxiē cài wǒmen chī bu liǎo, máfan bāng wǒmen dǎbāo.",
+"Em ơi, mấy món này bọn chị ăn không hết, phiền gói giúp nhé."
+]
+},
+{
+"s": "Bạn thân kể cả tuần chỉ ăn mì gói. Bạn khuyên.",
+"a": [
+"光吃方便面可不行，没什么营养，周末我教你做饭吧！",
+"guāng chī fāngbiànmiàn kě bù xíng, méi shénme yíngyǎng, zhōumò wǒ jiāo nǐ zuò fàn ba!",
+"Chỉ ăn mì gói thì không được đâu, chẳng có dinh dưỡng gì, cuối tuần mình dạy bạn nấu ăn nhé!"
+]
+},
+{
+"s": "Nếm bát canh bạn của bạn nấu, thấy hơi mặn — nói khéo.",
+"a": [
+"味道挺香的，就是有点儿咸，下次少放点儿盐就刚刚好。",
+"wèidao tǐng xiāng de, jiù shì yǒudiǎnr xián, xià cì shǎo fàng diǎnr yán jiù gānggāng hǎo.",
+"Vị thơm lắm, chỉ hơi mặn chút, lần sau cho ít muối là vừa khéo."
+]
+},
+{
+"s": "Bạn rủ đi ăn lẩu tối nay nhưng bạn đã nấu cơm rồi.",
+"a": [
+"谢谢，不过我今天已经做好饭了，下次吧，下次我请你！",
+"xièxie, búguò wǒ jīntiān yǐjīng zuò hǎo fàn le, xià cì ba, xià cì wǒ qǐng nǐ!",
+"Cảm ơn nhé, nhưng hôm nay mình nấu cơm xong rồi, để lần sau, lần sau mình mời!"
+]
+}
+],
+"warnB6": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Biến điệu &amp; khẩu ngữ</div><div class=\"wi\">不要 <b>bú</b> yào, 不行 <b>bù</b> xíng, 不过 <b>bú</b>guò; 一下 <b>yí</b>xià; 吃不了 chī <b>bu</b> liǎo (不 đọc nhẹ, 了 = liǎo). 哪里哪里 đọc nǎli nǎli — câu khiêm tốn khi được khen, đừng đáp “谢谢” cứng nhắc. 刚刚好 gānggāng hǎo = vừa khéo.</div></div>",
+"task": "<div class=\"task\"><div class=\"zh\">题目：你平时喜欢自己做饭还是点外卖？为什么？</div><div class=\"py\">tímù: nǐ píngshí xǐhuan zìjǐ zuò fàn háishi diǎn wàimài? wèishénme?</div><div class=\"vi\">→ Đề: Bình thường bạn thích tự nấu ăn hay gọi đồ ăn ngoài? Vì sao?</div><div class=\"note\"><b>Lưu ý:</b> HSKK trung cấp phần 3 (回答问题): đọc đề, có thời gian chuẩn bị ghi dàn ý, rồi nói khoảng 2 phút. Đề hỏi “A hay B + vì sao” — phải <b>chọn rõ một bên</b> (hoặc nói rõ khi nào chọn A, khi nào chọn B) và đưa <b>lý do + ví dụ</b>. Dàn ý: ① lựa chọn của tôi → ② cái lợi của đồ ăn ngoài → ③ vấn đề của đồ ăn ngoài → ④ cái lợi của tự nấu → ⑤ kết luận.</div></div>",
+"mindmap": "<div class=\"mm\"><svg aria-label=\"Sơ đồ tư duy bài nói\" font-family=\"Noto Sans SC, Noto Sans CJK SC, Fira Sans\" role=\"img\" viewBox=\"0 0 820 640\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M410 312 Q 280.0 312 150 94\" fill=\"none\" opacity=\".75\" stroke=\"#c0392b\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 94\" fill=\"none\" opacity=\".75\" stroke=\"#d35400\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 518\" fill=\"none\" opacity=\".75\" stroke=\"#3c8d40\" stroke-width=\"5\"></path><path d=\"M410 312 Q 410.0 312 410 535\" fill=\"none\" opacity=\".75\" stroke=\"#2e6b8a\" stroke-width=\"5\"></path><path d=\"M410 312 Q 280.0 312 150 518\" fill=\"none\" opacity=\".75\" stroke=\"#8e44ad\" stroke-width=\"5\"></path><rect fill=\"#fff8f5\" height=\"124\" rx=\"60\" stroke=\"#8e1e14\" stroke-width=\"3\" width=\"360\" x=\"230\" y=\"250\"></rect><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"285\">你平时喜欢自己做饭</text><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"308\">还是点外卖？为什么？</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" x=\"410\" y=\"331\">zìjǐ zuò fàn háishi diǎn wàimài? wèishénme?</text><text fill=\"#444\" font-family=\"Fira Sans\" font-size=\"11.5\" text-anchor=\"middle\" x=\"410\" y=\"350\">Tự nấu hay gọi đồ ăn ngoài? Vì sao?</text><rect fill=\"#fff\" height=\"128\" rx=\"12\" stroke=\"#c0392b\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"14\" width=\"250\" x=\"25\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"37\">① 我的选择</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"54\">wǒ de xuǎnzé · lựa chọn của tôi</text><circle cx=\"41\" cy=\"76\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"81\">以前天天点外卖</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"95\">yǐqián tiāntiān diǎn wàimài</text><circle cx=\"41\" cy=\"110\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"115\">现在自己做饭比较多</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"129\">xiànzài zìjǐ zuò fàn bǐjiào duō</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#d35400\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"14\" width=\"250\" x=\"545\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"37\">② 外卖的好处</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"54\">wàimài de hǎochu · lợi ích</text><circle cx=\"561\" cy=\"76\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"81\">方便、快</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"95\">fāngbiàn, kuài</text><circle cx=\"561\" cy=\"110\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"115\">选择多，什么都有</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"129\">xuǎnzé duō, shénme dōu yǒu</text><circle cx=\"561\" cy=\"144\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"149\">拿加班来说……</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"163\">ná jiābān lái shuō……</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#3c8d40\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"14\" width=\"250\" x=\"545\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"461\">③ 外卖的问题</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"478\">wàimài de wèntí · vấn đề</text><circle cx=\"561\" cy=\"500\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"505\">光配送费就不少</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"519\">guāng pèisòngfèi jiù bù shǎo</text><circle cx=\"561\" cy=\"534\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"539\">油多盐多，不知道卫不卫生</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"553\">yóu duō yán duō, bù zhīdào wèi bu wèishēng</text><circle cx=\"561\" cy=\"568\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"573\">胖了五公斤</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"587\">pàng le wǔ gōngjīn</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#2e6b8a\" stroke-width=\"2.5\" width=\"250\" x=\"285\" y=\"470\"></rect><rect fill=\"#2e6b8a\" height=\"44\" rx=\"12\" width=\"250\" x=\"285\" y=\"470\"></rect><rect fill=\"#2e6b8a\" height=\"14\" width=\"250\" x=\"285\" y=\"500\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"297\" y=\"491\">④ 自己做饭的好处</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"297\" y=\"508\">zìjǐ zuò fàn de hǎochu · lợi ích</text><circle cx=\"301\" cy=\"530\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"535\">省钱、更健康</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"549\">shěng qián, gèng jiànkāng</text><circle cx=\"301\" cy=\"564\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"569\">熟能生巧，做得了家常菜</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"583\">shú néng shēng qiǎo</text><circle cx=\"301\" cy=\"598\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"603\">做饭能放松</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"617\">zuò fàn néng fàngsōng</text><rect fill=\"#fff\" height=\"128\" rx=\"12\" stroke=\"#8e44ad\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"14\" width=\"250\" x=\"25\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"461\">⑤ 总结</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"478\">zǒngjié · kết luận</text><circle cx=\"41\" cy=\"500\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"505\">忙就点，有空就做</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"519\">máng jiù diǎn, yǒu kòng jiù zuò</text><circle cx=\"41\" cy=\"534\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"539\">好好吃饭 = 照顾自己</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"553\">hǎohāo chī fàn = zhàogù zìjǐ</text></svg></div>",
+"mmtip": "<div class=\"note\"><b>Mẹo:</b> Mỗi nhánh: 1 câu mở + 2 ý + 1 ví dụ. Từ nối gợi ý: 说到…… → 我承认 / 拿我自己来说 → 可是时间长了 → 所以 / 于是 → 当然 / 总之.</div>",
+"speech": [
+[
+"说到吃饭，我以前是一个标准的“外卖人”。刚工作的时候，我每天都很忙，下班回家累得什么都不想做，于是一打开手机，就点外卖。",
+"shuō dào chī fàn, wǒ yǐqián shì yí ge biāozhǔn de “wàimài rén”. gāng gōngzuò de shíhou, wǒ měi tiān dōu hěn máng, xiàbān huí jiā lèi de shénme dōu bù xiǎng zuò, yúshì yì dǎkāi shǒujī, jiù diǎn wàimài.",
+"Nói đến chuyện ăn uống, trước đây mình là “dân đồ ăn ngoài” chính hiệu. Hồi mới đi làm, ngày nào cũng bận, tan làm về nhà mệt đến mức chẳng muốn làm gì, thế là cứ mở điện thoại ra là gọi đồ ăn."
+],
+[
+"我承认，外卖确实很方便。拿我自己来说，加班到晚上九点，打开手机，三十分钟就有热饭吃。而且选择特别多，越南菜、中国菜、韩国菜，什么都有。",
+"wǒ chéngrèn, wàimài quèshí hěn fāngbiàn. ná wǒ zìjǐ lái shuō, jiābān dào wǎnshang jiǔ diǎn, dǎkāi shǒujī, sānshí fēnzhōng jiù yǒu rè fàn chī. érqiě xuǎnzé tèbié duō, yuènán cài, zhōngguó cài, hánguó cài, shénme dōu yǒu.",
+"Mình thừa nhận, đồ ăn ngoài đúng là rất tiện. Lấy chính mình làm ví dụ, tăng ca đến 9 giờ tối, mở điện thoại ra, 30 phút sau đã có cơm nóng. Hơn nữa lựa chọn cực nhiều, món Việt, món Trung, món Hàn, gì cũng có."
+],
+[
+"可是时间长了，问题也来了。第一，光配送费一个月就要好几百块。第二，外卖油多、盐多，我也不知道厨房到底卫不卫生。吃了半年，我胖了五公斤，皮肤也变差了。",
+"kěshì shíjiān cháng le, wèntí yě lái le. dì-yī, guāng pèisòngfèi yí ge yuè jiù yào hǎo jǐ bǎi kuài. dì-èr, wàimài yóu duō, yán duō, wǒ yě bù zhīdào chúfáng dàodǐ wèi bu wèishēng. chī le bàn nián, wǒ pàng le wǔ gōngjīn, pífū yě biàn chà le.",
+"Nhưng lâu dần, vấn đề cũng tới. Thứ nhất, chỉ riêng phí ship mỗi tháng đã mất mấy trăm tệ. Thứ hai, đồ ăn ngoài nhiều dầu, nhiều muối, mình cũng chẳng biết bếp của họ rốt cuộc có sạch không. Ăn nửa năm, mình tăng 5 cân, da cũng xấu đi."
+],
+[
+"所以从今年开始，我自己学做饭。一开始我做的菜常常是“黑暗料理”，不是太咸，就是炒糊了。不过熟能生巧，现在我已经做得了好几个家常菜了，周末还会煮一锅越南牛肉粉。",
+"suǒyǐ cóng jīnnián kāishǐ, wǒ zìjǐ xué zuò fàn. yì kāishǐ wǒ zuò de cài chángcháng shì “hēi’àn liàolǐ”, bú shì tài xián, jiù shì chǎo hú le. búguò shú néng shēng qiǎo, xiànzài wǒ yǐjīng zuò de liǎo hǎo jǐ ge jiāchángcài le, zhōumò hái huì zhǔ yì guō yuènán niúròufěn.",
+"Vì vậy từ năm nay, mình tự học nấu ăn. Lúc đầu món mình nấu thường là “thảm hoạ”, không quá mặn thì cũng xào cháy. Nhưng làm nhiều sẽ quen tay, giờ mình đã nấu được kha khá món cơm nhà, cuối tuần còn nấu cả nồi phở bò Việt Nam."
+],
+[
+"自己做饭的好处真的很多：能省钱，吃得也更健康。最重要的是，切菜、炒菜的时候，我可以把工作的烦恼全都忘掉，这比刷手机放松多了。",
+"zìjǐ zuò fàn de hǎochu zhēn de hěn duō: néng shěng qián, chī de yě gèng jiànkāng. zuì zhòngyào de shì, qiē cài, chǎo cài de shíhou, wǒ kěyǐ bǎ gōngzuò de fánnǎo quán dōu wàng diào, zhè bǐ shuā shǒujī fàngsōng duō le.",
+"Tự nấu ăn thật sự có nhiều cái lợi: tiết kiệm được tiền, ăn cũng lành mạnh hơn. Quan trọng nhất là lúc thái rau, xào nấu, mình có thể quên sạch phiền muộn công việc, thư giãn hơn lướt điện thoại nhiều."
+],
+[
+"当然，我也不是说外卖不好。我现在的习惯是：忙的时候点外卖，有空的时候自己做。总之，不管吃什么，好好吃饭就是好好照顾自己。",
+"dāngrán, wǒ yě bú shì shuō wàimài bù hǎo. wǒ xiànzài de xíguàn shì: máng de shíhou diǎn wàimài, yǒu kòng de shíhou zìjǐ zuò. zǒngzhī, bùguǎn chī shénme, hǎohāo chī fàn jiù shì hǎohāo zhàogù zìjǐ.",
+"Tất nhiên, mình không nói đồ ăn ngoài là không tốt. Thói quen bây giờ của mình là: bận thì gọi đồ ăn, rảnh thì tự nấu. Tóm lại, dù ăn gì, ăn uống tử tế chính là chăm sóc bản thân thật tốt."
+]
+],
+"warnB7": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · 说的时候注意</div><div class=\"wi\"><b>Biến điệu 一/不:</b> 一个 <b>yí</b> ge, 一开始 <b>yì</b> kāishǐ, 一锅 <b>yì</b> guō, 一打开 <b>yì</b> dǎkāi; 不是 <b>bú</b> shì, 不过 <b>bú</b>guò, 不想 <b>bù</b> xiǎng; 卫不卫生 wèi <b>bu</b> wèishēng (不 đọc nhẹ). 第一 dì-<b>yī</b> giữ thanh 1.</div><div class=\"wi\"><b>Âm khó:</b> 承认 <b>ch</b>éng<b>r</b>èn (r uốn lưỡi, không đọc thành “dì” hay “lèn”); 做得了 zuò de <b>liǎo</b>; 炒糊 chǎo <b>hú</b> (cháy khét); 粉 fěn.</div><div class=\"wi\"><b>Cấu trúc 不是……就是……</b> = “không… thì cũng…” (một trong hai): 不是太咸，就是炒糊了. Đừng nhầm với 不是……而是…… (không phải… mà là…).</div></div>",
+"quotes": [
+{
+"src": "苏轼《浣溪沙·细雨斜风作晓寒》(1084) — từ đời Tống, câu cuối được người Trung Quốc trích rất nhiều",
+"zh": "雪沫乳花浮午盏，蓼茸蒿笋试春盘。人间有味是清欢。",
+"py": "xuě mò rǔ huā fú wǔ zhǎn, liǎo róng hāo sǔn shì chūn pán. rénjiān yǒu wèi shì qīng huān.",
+"vi": "Bọt trà trắng như tuyết nổi trong chén trà trưa, rau rút non, măng ngải đầu xuân bày ra nếm thử. Vị ngon thật của nhân gian chính là niềm vui thanh đạm.",
+"n": "Tô Đông Pha là “吃货” nổi tiếng nhất lịch sử (món 东坡肉 mang tên ông). Năm 1084, sau bao lần bị biếm chức, ông đi chơi núi với bạn, chỉ uống trà, ăn rau dại mà thấy đủ đầy. Câu <b>人间有味是清欢</b> ngày nay hay được người trẻ viết dưới ảnh một bát cơm nhà giản dị. 蓼 đọc <b>liǎo</b>, 笋 sǔn (măng)."
+},
+{
+"src": "电影《饮食男女》(1994, đạo diễn 李安 Lý An) — câu thoại kinh điển về nấu ăn và cuộc đời",
+"zh": "人生不能像做菜，把所有的料都准备好了才下锅。",
+"py": "rénshēng bù néng xiàng zuò cài, bǎ suǒyǒu de liào dōu zhǔnbèi hǎo le cái xià guō.",
+"vi": "Đời người không thể giống nấu ăn, đợi chuẩn bị đủ hết nguyên liệu rồi mới cho vào nồi.",
+"n": "Phim kể về một bếp trưởng già và ba cô con gái, mỗi Chủ nhật cả nhà ăn một bữa thật lớn. Ý câu: đừng đợi “chuẩn bị hoàn hảo” mới bắt đầu — học tiếng Trung cũng vậy, cứ nói đi, sai thì sửa! Có bản ghi “把所有材料都准备好了才下锅” — cùng ý. Chú ý cấu trúc 把……准备好了<b>才</b>…… (mới)."
+},
+{
+"src": "电影《食神》(1996, 周星驰 Châu Tinh Trì) — câu “chốt hạ” cuối phim mà người Trung Quốc thuộc lòng",
+"zh": "只要用心，人人都可以是食神。",
+"py": "zhǐyào yòngxīn, rénrén dōu kěyǐ shì shíshén.",
+"vi": "Chỉ cần dụng tâm, ai cũng có thể trở thành “Thần ăn”.",
+"n": "Cuối phim, nhân vật “Thần ăn” thua cuộc nhưng hiểu ra: nấu ăn quan trọng nhất là cái <b>心</b>. Món 黯然销魂饭 (cơm xá xíu trứng ốp) trong phim nay thành món “check-in” ở Hồng Kông. Dùng câu này để kết bài nói về tự nấu ăn: “……正像《食神》里说的：只要用心，人人都可以是食神。”"
+}
+],
+"ex": [
+{
+"title": "Bài 1. Chọn từ điền vào chỗ trống",
+"box": "营养 · 打包 · 新鲜 · 洗碗 · 差评 · 剩菜 · 省钱 · 备注",
+"qs": [
+"这家店的鱼都是早上刚买的，特别____。",
+"外卖晚到了一个小时，饭也凉了，难怪他给了____。",
+"我不吃葱，下单的时候在____里写了“不要葱”。",
+"昨天的____放在冰箱里，今天用微波炉热一下就能吃。",
+"光吃方便面没有____，你得多吃蔬菜和水果。",
+"自己做饭比点外卖____多了，一个月能少花几百块。",
+"吃完饭以后，我们俩轮流____。",
+"菜点多了，吃不了，服务员，帮我们____一下。"
+],
+"ans": [
+[
+"1. 这家店的鱼都是早上刚买的，特别<u><b>新鲜</b></u>。",
+"zhè jiā diàn de yú dōu shì zǎoshang gāng mǎi de, tèbié xīnxiān.",
+"Cá của quán này đều mới mua sáng nay, cực kỳ tươi. — tính từ miêu tả cá vừa mua → 新鲜."
+],
+[
+"2. 外卖晚到了一个小时，饭也凉了，难怪他给了<u><b>差评</b></u>。",
+"wàimài wǎn dào le yí ge xiǎoshí, fàn yě liáng le, nánguài tā gěi le chàpíng.",
+"Đồ ăn muộn một tiếng, cơm cũng nguội, hèn gì anh ấy đánh giá xấu. — 给 + 差评 (cho đánh giá xấu)."
+],
+[
+"3. 我不吃葱，下单的时候在<u><b>备注</b></u>里写了“不要葱”。",
+"wǒ bù chī cōng, xià dān de shíhou zài bèizhù li xiě le “bú yào cōng”.",
+"Mình không ăn hành, lúc đặt đơn đã viết “không hành” trong phần ghi chú. — chỗ để “viết” yêu cầu → 备注."
+],
+[
+"4. 昨天的<u><b>剩菜</b></u>放在冰箱里，今天用微波炉热一下就能吃。",
+"zuótiān de shèngcài fàng zài bīngxiāng li, jīntiān yòng wēibōlú rè yíxià jiù néng chī.",
+"Đồ ăn thừa hôm qua để trong tủ lạnh, hôm nay hâm lò vi sóng là ăn được. — “của hôm qua” + để tủ lạnh → 剩菜."
+],
+[
+"5. 光吃方便面没有<u><b>营养</b></u>，你得多吃蔬菜和水果。",
+"guāng chī fāngbiànmiàn méiyǒu yíngyǎng, nǐ děi duō chī shūcài hé shuǐguǒ.",
+"Chỉ ăn mì gói thì không có dinh dưỡng, em phải ăn nhiều rau và hoa quả. — 有/没有 + 营养."
+],
+[
+"6. 自己做饭比点外卖<u><b>省钱</b></u>多了，一个月能少花几百块。",
+"zìjǐ zuò fàn bǐ diǎn wàimài shěng qián duō le, yí ge yuè néng shǎo huā jǐ bǎi kuài.",
+"Tự nấu tiết kiệm hơn gọi đồ ăn nhiều, mỗi tháng bớt tiêu mấy trăm tệ. — vế sau nói “bớt tiêu tiền” → 省钱."
+],
+[
+"7. 吃完饭以后，我们俩轮流<u><b>洗碗</b></u>。",
+"chī wán fàn yǐhòu, wǒmen liǎ lúnliú xǐ wǎn.",
+"Ăn xong, hai đứa mình thay phiên rửa bát. — việc làm sau bữa ăn, sau 轮流 cần động từ → 洗碗."
+],
+[
+"8. 菜点多了，吃不了，服务员，帮我们<u><b>打包</b></u>一下。",
+"cài diǎn duō le, chī bu liǎo, fúwùyuán, bāng wǒmen dǎbāo yíxià.",
+"Gọi nhiều món quá, ăn không hết, em ơi, gói giúp bọn chị với. — ăn không hết → nhờ 打包."
+]
+],
+"type": "pick",
+"opts": [
+"营养",
+"打包",
+"新鲜",
+"洗碗",
+"差评",
+"剩菜",
+"省钱",
+"备注"
+],
+"key": [
+2,
+4,
+7,
+5,
+0,
+6,
+3,
+1
+]
+},
+{
+"title": "Bài 2. Chọn cấu trúc thích hợp",
+"box": "光 · 于是 · 到底 · 拿 · 什么 · 不了",
+"qs": [
+"你____想吃火锅还是烤肉？快点儿决定吧！",
+"冰箱里只剩两个鸡蛋了，____我做了一碗鸡蛋面。",
+"____吃肉不吃菜，对身体不好。",
+"现在很多人不会做饭，____我表弟来说，他连米饭都不会煮。",
+"今天太累了，我____都不想吃，只想睡觉。",
+"这么大一锅汤，我一个人喝____。"
+],
+"ans": [
+[
+"1. 你<u><b>到底</b></u>想吃火锅还是烤肉？快点儿决定吧！",
+"nǐ dàodǐ xiǎng chī huǒguō háishi kǎoròu? kuài diǎnr juédìng ba!",
+"Rốt cuộc em muốn ăn lẩu hay thịt nướng? Quyết nhanh lên! — câu hỏi lựa chọn, giọng sốt ruột → 到底."
+],
+[
+"2. 冰箱里只剩两个鸡蛋了，<u><b>于是</b></u>我做了一碗鸡蛋面。",
+"bīngxiāng li zhǐ shèng liǎng ge jīdàn le, yúshì wǒ zuò le yì wǎn jīdàn miàn.",
+"Tủ lạnh chỉ còn hai quả trứng, thế là mình nấu một bát mì trứng. — việc đã xảy ra tiếp theo → 于是."
+],
+[
+"3. <u><b>光</b></u>吃肉不吃菜，对身体不好。",
+"guāng chī ròu bù chī cài, duì shēntǐ bù hǎo.",
+"Chỉ ăn thịt không ăn rau thì không tốt cho sức khoẻ. — “chỉ” đứng trước động từ → 光."
+],
+[
+"4. 现在很多人不会做饭，<u><b>拿</b></u>我表弟来说，他连米饭都不会煮。",
+"xiànzài hěn duō rén bú huì zuò fàn, ná wǒ biǎodì lái shuō, tā lián mǐfàn dōu bú huì zhǔ.",
+"Giờ nhiều người không biết nấu, như em họ mình, đến cơm nó cũng không biết nấu. — có 来说 phía sau, nêu ví dụ → 拿……来说."
+],
+[
+"5. 今天太累了，我<u><b>什么</b></u>都不想吃，只想睡觉。",
+"jīntiān tài lèi le, wǒ shénme dōu bù xiǎng chī, zhǐ xiǎng shuìjiào.",
+"Hôm nay mệt quá, mình chẳng muốn ăn gì, chỉ muốn ngủ. — có 都不 phía sau → đại từ phiếm chỉ 什么."
+],
+[
+"6. 这么大一锅汤，我一个人喝<u><b>不了</b></u>。",
+"zhème dà yì guō tāng, wǒ yí ge rén hē bu liǎo.",
+"Nồi canh to thế này, một mình mình uống không hết. — không có khả năng uống hết → bổ ngữ khả năng 不了 (liǎo)."
+]
+],
+"type": "pick",
+"opts": [
+"光",
+"于是",
+"到底",
+"拿",
+"什么",
+"不了"
+],
+"key": [
+2,
+1,
+0,
+3,
+4,
+5
+]
+},
+{
+"title": "Bài 3. Chọn chữ đúng",
+"box": "",
+"qs": [
+"妈妈在厨房（炒 / 抄 / 吵）菜。",
+"楼上的邻居又在（炒 / 抄 / 吵）架了。",
+"水开了，把面条放进去（煮 / 者 / 著）三分钟。",
+"这道菜太（咸 / 减 / 喊）了，我喝了三杯水。",
+"这口（锅 / 祸 / 蜗）是我妈送我的。"
+],
+"ans": [
+[
+"1. 妈妈在厨房<u><b>炒</b></u>菜。",
+"māma zài chúfáng chǎo cài.",
+"Mẹ đang xào rau trong bếp. — nấu bằng lửa → 火 炒."
+],
+[
+"2. 楼上的邻居又在<u><b>吵</b></u>架了。",
+"lóu shàng de línjū yòu zài chǎojià le.",
+"Hàng xóm tầng trên lại đang cãi nhau. — cãi bằng miệng → 口 吵."
+],
+[
+"3. 水开了，把面条放进去<u><b>煮</b></u>三分钟。",
+"shuǐ kāi le, bǎ miàntiáo fàng jìnqu zhǔ sān fēnzhōng.",
+"Nước sôi rồi, cho mì vào luộc ba phút. — cần lửa 灬 → 煮."
+],
+[
+"4. 这道菜太<u><b>咸</b></u>了，我喝了三杯水。",
+"zhè dào cài tài xián le, wǒ hē le sān bēi shuǐ.",
+"Món này mặn quá, mình uống ba cốc nước. — vị mặn → 咸; 减 là giảm, 喊 là hét."
+],
+[
+"5. 这口<u><b>锅</b></u>是我妈送我的。",
+"zhè kǒu guō shì wǒ mā sòng wǒ de.",
+"Cái nồi này là mẹ tặng mình. — lượng từ 口 + đồ bằng kim loại 钅 → 锅."
+]
+],
+"type": "choice",
+"choices": [
+[
+"炒",
+"抄",
+"吵"
+],
+[
+"炒",
+"抄",
+"吵"
+],
+[
+"煮",
+"者",
+"著"
+],
+[
+"咸",
+"减",
+"喊"
+],
+[
+"锅",
+"祸",
+"蜗"
+]
+],
+"key": [
+"炒",
+"吵",
+"煮",
+"咸",
+"锅"
+]
+},
+{
+"title": "Bài 4. Sửa câu sai",
+"box": "",
+"qs": [
+"我做饭得很好吃。",
+"你到底想吃火锅吗？",
+"我不什么都想做。",
+"菜太多了，我们不能吃完。",
+"外卖太贵了，于是你明天自己做饭吧。"
+],
+"ans": [
+[
+"1. ✗ 我做饭得很好吃。 → ✓ 我<u><b>做饭做得</b></u>很好吃。",
+"wǒ zuò fàn zuò de hěn hǎochī.",
+"Mình nấu ăn rất ngon. — 做饭 là động từ + tân ngữ; muốn thêm bổ ngữ trạng thái với 得 phải lặp lại động từ: 做饭做得…"
+],
+[
+"2. ✗ 你到底想吃火锅吗？ → ✓ 你到底<u><b>想不想</b></u>吃火锅？",
+"nǐ dàodǐ xiǎng bu xiǎng chī huǒguō?",
+"Rốt cuộc em có muốn ăn lẩu không? — 到底 không đi với 吗; đổi sang câu hỏi chính phản 想不想."
+],
+[
+"3. ✗ 我不什么都想做。 → ✓ 我<u><b>什么都不</b></u>想做。",
+"wǒ shénme dōu bù xiǎng zuò.",
+"Mình chẳng muốn làm gì cả. — thứ tự đúng: 什么 + 都 + 不 + động từ."
+],
+[
+"4. ✗ 菜太多了，我们不能吃完。 → ✓ 菜太多了，我们<u><b>吃不完</b></u>。",
+"cài tài duō le, wǒmen chī bu wán.",
+"Nhiều món quá, bọn mình ăn không hết. — “không thể làm xong” dùng bổ ngữ khả năng 吃不完 / 吃不了; 不能 là “không được phép”."
+],
+[
+"5. ✗ ……，于是你明天自己做饭吧。 → ✓ 外卖太贵了，<u><b>所以</b></u>你明天自己做饭吧。",
+"wàimài tài guì le, suǒyǐ nǐ míngtiān zìjǐ zuò fàn ba.",
+"Đồ ăn ngoài đắt quá, nên mai em tự nấu đi. — 于是 chỉ dùng kể việc đã xảy ra, không dùng cho lời khuyên → 所以."
+]
+],
+"type": "reveal"
+},
+{
+"title": "Bài 5. Sắp xếp thành câu hoàn chỉnh",
+"box": "",
+"qs": [
+"什么 / 吃 / 下班以后 / 都 / 我 / 不想",
+"是不是 / 这道菜 / 预制菜 / 到底",
+"就 / 两百块 / 光 / 上个月 / 花了 / 配送费",
+"学做饭 / 于是 / 我 / 外卖 / 开始 / 太贵了"
+],
+"ans": [
+[
+"1. 下班以后我什么都不想吃。",
+"xiàbān yǐhòu wǒ shénme dōu bù xiǎng chī.",
+"Tan làm xong mình chẳng muốn ăn gì cả."
+],
+[
+"2. 这道菜到底是不是预制菜？",
+"zhè dào cài dàodǐ shì bu shì yùzhìcài?",
+"Món này rốt cuộc có phải món làm sẵn không?"
+],
+[
+"3. 上个月光配送费就花了两百块。",
+"shàng ge yuè guāng pèisòngfèi jiù huā le liǎngbǎi kuài.",
+"Tháng trước chỉ riêng phí ship đã tốn 200 tệ."
+],
+[
+"4. 外卖太贵了，于是我开始学做饭。",
+"wàimài tài guì le, yúshì wǒ kāishǐ xué zuò fàn.",
+"Đồ ăn ngoài đắt quá, thế là mình bắt đầu học nấu ăn."
+]
+],
+"type": "order",
+"tokens": [
+[
+"什么",
+"吃",
+"下班以后",
+"都",
+"我",
+"不想"
+],
+[
+"是不是",
+"这道菜",
+"预制菜",
+"到底"
+],
+[
+"就",
+"两百块",
+"光",
+"上个月",
+"花了",
+"配送费"
+],
+[
+"学做饭",
+"于是",
+"我",
+"外卖",
+"开始",
+"太贵了"
+]
+]
+},
+{
+"title": "Bài 6. Nối từ lóng với nghĩa",
+"box": "",
+"qs": [],
+"ans": [
+[
+"1–d：一到中午，干饭人们就冲向了食堂。",
+"yí dào zhōngwǔ, gānfànrénmen jiù chōng xiàng le shítáng.",
+"1–d: Cứ đến trưa là hội mê ăn lao thẳng xuống căng tin."
+],
+[
+"2–f：一个人住也要好好做一顿一人食。",
+"yí ge rén zhù yě yào hǎohāo zuò yí dùn yì rén shí.",
+"2–f: Sống một mình cũng phải nấu một bữa tử tế cho bản thân."
+],
+[
+"3–a：很多人不喜欢饭店偷偷用预制菜。",
+"hěn duō rén bù xǐhuan fàndiàn tōutōu yòng yùzhìcài.",
+"3–a: Nhiều người không thích nhà hàng lén dùng đồ làm sẵn."
+],
+[
+"4–c：他第一次下厨，做出了一盘黑暗料理。",
+"tā dì-yī cì xiàchú, zuò chū le yì pán hēi’àn liàolǐ.",
+"4–c: Lần đầu vào bếp, anh ấy làm ra một đĩa “thảm hoạ”."
+],
+[
+"5–e：这道麻婆豆腐特别下饭。",
+"zhè dào mápó dòufu tèbié xiàfàn.",
+"5–e: Món đậu phụ Tứ Xuyên này cực kỳ đưa cơm."
+],
+[
+"6–b：累了一天，一碗面就是我的碳水快乐。",
+"lèi le yì tiān, yì wǎn miàn jiù shì wǒ de tànshuǐ kuàilè.",
+"6–b: Mệt cả ngày, một bát mì chính là niềm vui tinh bột của mình."
+]
+],
+"type": "match",
+"pairs": [
+[
+"干饭人",
+"a",
+"món chế biến sẵn, chỉ cần hâm"
+],
+[
+"一人食",
+"b",
+"niềm vui từ đồ tinh bột"
+],
+[
+"预制菜",
+"c",
+"món ăn “thảm hoạ”"
+],
+[
+"黑暗料理",
+"d",
+"người mê ăn"
+],
+[
+"下饭",
+"e",
+"rất đưa cơm"
+],
+[
+"碳水快乐",
+"f",
+"bữa ăn cho một người"
+]
+],
+"key": [
+"d",
+"f",
+"a",
+"c",
+"e",
+"b"
+]
+},
+{
+"title": "Bài 7. Dịch sang tiếng Trung",
+"box": "",
+"qs": [
+"Rốt cuộc tối nay bạn muốn ăn gì?",
+"Lấy mình làm ví dụ, tháng trước chỉ riêng phí ship đã tốn hơn 300 tệ.",
+"Món này mình làm kiểu gì cũng không ngon.",
+"Gọi nhiều quá ăn không hết, thế là chúng mình gói mang về."
+],
+"ans": [
+[
+"1. 你今天晚上到底想吃什么？",
+"nǐ jīntiān wǎnshang dàodǐ xiǎng chī shénme?",
+""
+],
+[
+"2. 拿我来说，上个月光配送费就花了三百多块。",
+"ná wǒ lái shuō, shàng ge yuè guāng pèisòngfèi jiù huā le sānbǎi duō kuài.",
+""
+],
+[
+"3. 这道菜我怎么做都做不好吃。",
+"zhè dào cài wǒ zěnme zuò dōu zuò bu hǎochī.",
+""
+],
+[
+"4. 点得太多了，吃不了，于是我们打包带走了。",
+"diǎn de tài duō le, chī bu liǎo, yúshì wǒmen dǎbāo dài zǒu le.",
+""
+]
+],
+"type": "reveal"
+}
+],
+"jiyu": "<div class=\"jiyu\"><div class=\"tt\">老师寄语 · 作业 <span>lǎoshī jìyǔ · zuòyè</span></div><div class=\"zh\">林，学中文就像做菜：一开始难免做出“黑暗料理”，没关系！火别太急，一步一步来，熟能生巧。这个周末，下厨给自己做一顿饭，然后用中文告诉我你做了什么。</div><div class=\"py\">lín, xué zhōngwén jiù xiàng zuò cài: yì kāishǐ nánmiǎn zuò chū “hēi’àn liàolǐ”, méi guānxi! huǒ bié tài jí, yí bù yí bù lái, shú néng shēng qiǎo. zhège zhōumò, xiàchú gěi zìjǐ zuò yí dùn fàn, ránhòu yòng zhōngwén gàosu wǒ nǐ zuò le shénme.</div><div class=\"vi\">→ Linh, học tiếng Trung cũng như nấu ăn: lúc đầu khó tránh làm ra “món thảm hoạ”, không sao cả! Lửa đừng vội, từng bước một, làm nhiều sẽ quen tay. Cuối tuần này, em vào bếp nấu cho mình một bữa, rồi kể cho cô bằng tiếng Trung xem em đã nấu gì.</div><ol class=\"hw\"><li>Viết 6–8 câu kể cách làm một món Việt em thích (phở, nem, canh chua…): dùng ít nhất 4 động từ 切 / 炒 / 煮 / 蒸 / 放, và cấu trúc 先……再……然后…….</li><li>Đóng vai gọi đồ ăn: viết một ghi chú (备注) gồm 3 yêu cầu, rồi viết một đánh giá 3–4 câu cho quán — dùng 到底 hoặc 光 ít nhất một lần.</li><li>Nhìn sơ đồ tư duy, nói đề HSKK 1 phút 30 giây trở lên, không nhìn bài mẫu; ghi âm và kiểm tra: 炒 chǎo, 咸 xián, 承认 chéngrèn, 做得了 zuò de liǎo.</li><li>Học thuộc câu 苏轼 “人间有味是清欢” và câu của 《饮食男女》, rồi tự đặt một câu với cấu trúc 不是……就是…….</li></ol><div class=\"note\"><b>Cô khen thật:</b> Bài Tết em đã có 好不容易, 偏偏, 反正 để kể chuyện có cảm xúc. Hôm nay thêm <b>拿……来说</b> (đưa ví dụ) và <b>于是</b> (nối chuỗi sự việc) — hai thứ giúp bài nói HSKK có “xương sống”: ý kiến → ví dụ → kết quả. Thêm <b>到底</b> và <b>光</b> nữa là em nói chuyện ăn uống tự nhiên như người bản ngữ rồi đấy. 加油，小厨师！</div></div>"
+}
