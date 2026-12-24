@@ -344,33 +344,28 @@ a.go2{text-decoration:none;color:#fff}
 .gtc .ff .txt.long{font-size:32px}
 /* máy tính: thẻ từ, chữ Hán ở đề mục và ví dụ to hơn */
 @media(min-width:1000px){
- .cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
- .fc{container-type:inline-size;height:auto;display:grid}
- .fi{display:grid;height:auto;min-height:300px}
- .ff,.fb{position:relative;inset:auto;grid-area:1/1;padding:12px;overflow-wrap:anywhere}
+ .fc{container-type:inline-size}
+ .ff,.fb{padding:10px 8px;overflow-wrap:anywhere}.fb{gap:2px}
  .ff .txt,.gtc .ff .txt,.gtc .ff .txt.long{width:auto;min-width:140px;height:auto;min-height:140px;padding:8px;font-size:max(34px,min(80px,calc(78cqw/var(--n,2))));line-height:1.2}
  .ff .cw{font-size:max(32px,min(54px,calc(82cqw/var(--n,2))))}
- .fb .cw{font-size:42px}.fb .cp{font-size:23px}.fb .cl{font-size:15px}
- .fb .cm{font-size:19px}.fb .ct{font-size:16.5px}
- .dk .fc{height:auto}.dk .fi{min-height:380px}
+ .fb .cw{font-size:calc(24px + 18px*var(--k1,1))}.fb .cp{font-size:calc(17.5px + 5.5px*var(--k1,1))}.fb .cl{font-size:calc(12px + 3px*var(--k2,1))}
+ .fb .cm{font-size:calc(15px + 4px*var(--k2,1))}.fb .ct{font-size:calc(13px + 3.5px*var(--k2,1))}
  .dk .ff .txt{font-size:min(100px,calc(80cqw/var(--n,2)));min-height:170px;min-width:170px}.dk .ff .cw{font-size:min(68px,calc(80cqw/var(--n,2)))}
- .dk .fb .cw{font-size:54px}.dk .fb .cp{font-size:27px}.dk .fb .cm{font-size:22px}.dk .fb .ct{font-size:18px}
+ .dk .fb .cw{font-size:calc(44px + 10px*var(--k1,1))}.dk .fb .cp{font-size:calc(18px + 9px*var(--k1,1))}.dk .fb .cm{font-size:calc(15px + 7px*var(--k2,1))}.dk .fb .ct{font-size:calc(13px + 5px*var(--k2,1))}
  h2 .hh{font-size:36px}h3 .hh{font-size:29px}h3 .zh{font-size:32px;line-height:1.4}
  .gt{font-size:32px;line-height:1.4}.ph .hz{font-size:38px}
  .ex .zh{font-size:29px;line-height:1.55}
 }
 /* điện thoại: thẻ từ, chữ Hán ở đề mục và ví dụ to hơn */
 @media(max-width:999px){
- .fc{container-type:inline-size;height:auto;display:grid}
- .fi{display:grid;height:auto;min-height:280px}
- .ff,.fb{position:relative;inset:auto;grid-area:1/1;padding:10px 8px;overflow-wrap:anywhere}
+ .fc{container-type:inline-size}
+ .ff,.fb{padding:10px 8px;overflow-wrap:anywhere}.fb{gap:2px}
  .ff .txt,.gtc .ff .txt,.gtc .ff .txt.long{width:auto;min-width:min(124px,80cqw);height:auto;min-height:124px;padding:6px;font-size:max(30px,min(68px,calc(80cqw/var(--n,2))));line-height:1.2}
  .ff .cw{font-size:max(28px,min(46px,calc(84cqw/var(--n,2))))}
- .fb .cw{font-size:36px}.fb .cp{font-size:21px}.fb .cl{font-size:14px}
- .fb .cm{font-size:18px}.fb .ct{font-size:15.5px}
- .dk .fc{height:auto}.dk .fi{min-height:380px}
+ .fb .cw{font-size:calc(24px + 12px*var(--k1,1))}.fb .cp{font-size:calc(16.5px + 4.5px*var(--k1,1))}.fb .cl{font-size:calc(12px + 2px*var(--k2,1))}
+ .fb .cm{font-size:calc(15px + 3px*var(--k2,1))}.fb .ct{font-size:calc(13px + 2.5px*var(--k2,1))}
  .dk .ff .txt{font-size:min(96px,calc(80cqw/var(--n,2)));min-height:160px;min-width:160px}.dk .ff .cw{font-size:min(64px,calc(80cqw/var(--n,2)))}
- .dk .fb .cw{font-size:50px}.dk .fb .cp{font-size:25px}.dk .fb .cm{font-size:21px}.dk .fb .ct{font-size:17px}
+ .dk .fb .cw{font-size:calc(44px + 6px*var(--k1,1))}.dk .fb .cp{font-size:calc(17px + 8px*var(--k1,1))}.dk .fb .cm{font-size:calc(15px + 6px*var(--k2,1))}.dk .fb .ct{font-size:calc(13px + 4px*var(--k2,1))}
  h2 .hh{font-size:30px}h3 .hh{font-size:25px}h3 .zh{font-size:27px;line-height:1.4}
  .gt{font-size:27px;line-height:1.4}.ph .hz{font-size:32px}
  .ex .zh{font-size:25px;line-height:1.55}
@@ -425,6 +420,14 @@ const ansBox=(items,extra)=>`<button class="show" type="button">Xem đáp án</b
 function fcard(c,kind){const known=(store.get('known',{})[c.w]);
  const front=c.ic?`${c.ic}<div class="cw">${c.w}</div>`:`<div class="txt${[...c.w].length>3?' long':''}">${c.w}</div>`;
  return `<button type="button" class="fc${known?' k':''}" style="--n:${Math.max(1,[...c.w].length)}" data-w="${esc(c.w)}" aria-label="Thẻ ${esc(c.w)} — chạm để lật"><div class="fi"><div class="ff">${front}<div class="hint">chạm để lật</div></div><div class="fb"><div class="cw">${c.w}</div><div class="cp">${c.py||''}</div><div class="cl">${c.cl||''}</div><div class="cm">${c.m||''}</div><div class="ct">${(kind==='s'?c.lit:c.tip)||''}</div></div></div></button>`}
+/* thẻ giữ nguyên kích thước: chữ mặt sau to hết mức còn vừa thẻ (co ghi chú trước, chữ Hán sau); ghi chú quá dài thì để chữ to và cuộn trong thẻ */
+function fitCards(r=document){$$('.fb',r).forEach(b=>{if(!b.clientHeight)return;const over=()=>b.scrollHeight>b.clientHeight+1;
+ b.style.setProperty('--k1',1);b.style.setProperty('--k2',1);
+ for(let k=.75;k>=0&&over();k-=.25)b.style.setProperty('--k2',k);
+ for(let k=.75;k>=.25&&over();k-=.25)b.style.setProperty('--k1',k);
+ if(over()){b.style.setProperty('--k1',1);b.style.setProperty('--k2',.6)}})}
+let FITW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==FITW){FITW=innerWidth;fitCards()}});
+if(document.fonts&&document.fonts.addEventListener){let ft;document.fonts.addEventListener('loadingdone',()=>{clearTimeout(ft);ft=setTimeout(()=>fitCards(),120)})}
 function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L.sets[name];return L[name]||[]}
 
 /* ---------- lesson shell (dùng chung cho mọi loại bài) ---------- */
@@ -445,7 +448,7 @@ function shell(o){
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
  $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
  $$('h2,h3',app).forEach(h=>[...h.childNodes].forEach(t=>{if(t.nodeType!==3||h.classList.contains('zh')||!/[一-鿿]/.test(t.data))return;const s=document.createElement('span');s.innerHTML=esc(t.data).replace(/[一-鿿]+/g,'<span class="hh">$&</span>');t.replaceWith(...s.childNodes)}));
- addSpeakers(app);markTabs();countKnown();window.scrollTo(0,0)}
+ addSpeakers(app);fitCards(app);markTabs();countKnown();window.scrollTo(0,0)}
 
 /* ---------- bài nâng cao dạng có cấu trúc (08/12 trở đi) ---------- */
 const SECS=[['A1','Thẻ từ vựng'],['A2','Ngữ pháp'],['A3','Tiếng lóng'],['A4','Chữ dễ nhầm'],['A5','Đoạn đọc'],['B6','Phản xạ nhanh'],['B7','Bài nói HSKK'],['B8','Trích dẫn'],['B9','Bài tập']];
@@ -542,7 +545,7 @@ let SW=null;function toggleSW(){const b=$('#swb'),c=$('#swc'),m=$('#swm');if(SW)
  SW={s:Date.now()};c.textContent='0:00';b.textContent='Dừng';SW.t=setInterval(()=>{const s=Math.floor((Date.now()-SW.s)/1000);c.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');m.style.width=Math.min(100,s/120*100)+'%';c.style.color=s>=90&&s<=120?'var(--jade)':s>120?'var(--mute)':'var(--red)'},250)}
 /* deck */
 let D=null;function openDeck(set){const k=store.get('known',{});const all=setOf(set);let arr=all.filter(c=>!k[c.w]);if(!arr.length)arr=all.slice();D={arr,i:0,set};$('#deck').hidden=false;showDeck()}
-function showDeck(){const c=D.arr[D.i];$('#dkc').textContent=`Thẻ ${D.i+1}/${D.arr.length} · chạm thẻ để lật`;$('#dkcard').innerHTML=fcard(c,D.set==='slang'?'s':'v');const f=$('#dkcard .fc');f.onclick=e=>{if(!e.target.closest('.spk'))f.classList.toggle('on')};addSpeakers($('#dkcard'))}
+function showDeck(){const c=D.arr[D.i];$('#dkc').textContent=`Thẻ ${D.i+1}/${D.arr.length} · chạm thẻ để lật`;$('#dkcard').innerHTML=fcard(c,D.set==='slang'?'s':'v');const f=$('#dkcard .fc');f.onclick=e=>{if(!e.target.closest('.spk'))f.classList.toggle('on')};addSpeakers($('#dkcard'));fitCards($('#dkcard'))}
 function deckNext(yes){const k=store.get('known',{});const w=D.arr[D.i].w;if(yes)k[w]=1;else delete k[w];store.set('known',k);$$(`.fc[data-w="${CSS.escape(w)}"]`).forEach(f=>f.classList.toggle('k',!!yes));countKnown();D.i++;if(D.i>=D.arr.length){$('#dkcard').innerHTML='<p class="zh" style="padding:40px 0">做得好！<br><span class="vi" style="font-size:16px">Xong một lượt. Thẻ “chưa nhớ” sẽ được ôn lại ở lượt sau.</span></p>';$('#dkc').textContent='';return}showDeck()}
 $('#dkyes').onclick=()=>D&&D.i<D.arr.length&&deckNext(true);$('#dkno').onclick=()=>D&&D.i<D.arr.length&&deckNext(false);$('#dkx').onclick=()=>{$('#deck').hidden=true;try{speechSynthesis.cancel()}catch(e){}};
 /* TTS — chỉ giọng phổ thông đại lục, Premium ưu tiên */
