@@ -230,6 +230,11 @@ td.n{color:var(--mute);width:24px}
 .task{margin:10px 0}
 .txt.long{width:auto;min-width:84px;padding:0 10px;font-size:22px}
 /* giáo trình */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));grid-auto-flow:row dense;gap:8px;margin:8px 0 14px}
+.wchip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;padding:8px 4px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-family:inherit;cursor:pointer;text-align:center}
+.wchip .zh{font-size:23px;line-height:1.3;font-weight:600}.sb .wchip .py{font-size:16px;line-height:1.3}
+.wchip:hover{border-color:var(--red)}.wchip.on{border-color:var(--red);background:var(--redbg)}.wchip.on .zh{color:var(--red)}
+.wgrid>.word{grid-column:1/-1;margin:0;border-color:var(--red)}.wcls{float:right;margin:0 0 6px 10px}
 .word{margin:10px 0}.word .mean{font-weight:600;margin:2px 0 4px}
 .form{background:var(--redbg);border-radius:10px;padding:8px 12px;margin:8px 0;font-weight:600}
 .tips{margin:8px 0;padding-left:20px}.tips li{margin:3px 0}
@@ -484,7 +489,7 @@ function gtLesson(L,book){
  const gw=L.words.map(w=>({w:w.h,py:w.p,cl:w.t,m:w.v,tip:w.n||'',x:w.x}));L.sets={gw};
  const T1=`<p class="intro">${L.words.length} từ · ${L.topic}. Chạm thẻ để lật; “Ôn thẻ” để học từng thẻ và ghi lại thẻ đã nhớ.</p><div class="bar"><button class="pill solid" type="button" data-deck="gw">Ôn thẻ (${gw.length})</button><button class="pill" type="button" data-flip="gw">Lật tất cả</button></div>`+
   txSel(L)+L.texts.map(t=>{const ws=gw.filter(w=>w.x===t.n);return `<div class="txg" data-x="${t.n}"><h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3><div class="cards gtc">${ws.map(c=>fcard(c,'v')).join('')}</div></div>`}).join('');
- const T2=txSel(L)+L.texts.map(t=>`<div class="txg" data-x="${t.n}"><h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3>`+L.words.filter(w=>w.x===t.n).map(w=>`<div class="box2 word"><div class="ph"><span class="hz zh">${w.h}</span><span class="py">${w.p}</span><span class="lt">${w.t}</span></div><div class="mean">${w.v}</div>${w.ex.map(ex).join('')}${w.n?`<div class="note">${w.n}</div>`:''}</div>`).join('')+'</div>').join('');
+ const T2=txSel(L)+L.texts.map(t=>`<div class="txg" data-x="${t.n}"><h3>Bài khóa ${t.n} · <span class="zh">${t.zh}</span> <span class="vi">${t.vi}</span></h3><p class="hint">Chạm vào từ để xem ví dụ.</p><div class="wgrid">`+L.words.filter(w=>w.x===t.n).map(w=>`<button type="button" class="wchip" aria-expanded="false"><span class="zh zi">${w.h}</span><span class="py">${w.p}</span></button><div class="box2 word" hidden><button type="button" class="cls wcls">Đóng ✕</button><div class="ph"><span class="hz zh">${w.h}</span><span class="py">${w.p}</span><span class="lt">${w.t}</span></div><div class="mean">${w.v}</div>${w.ex.map(ex).join('')}${w.n?`<div class="note">${w.n}</div>`:''}</div>`).join('')+'</div></div>').join('');
  const T3=L.grammar.map((g,i)=>`<div class="gram"><div class="gt">${i+1}. ${g.k} <span class="pyc">${g.py}</span></div><div class="mean">${g.vi}</div><div class="form">${zhwrap(g.form)}</div><p>${g.ex1}</p>${g.ex.map(ex).join('')}${g.tips?`<ul class="tips">${g.tips.map(t=>`<li>${zhwrap(t)}</li>`).join('')}</ul>`:''}${g.book?`<div class="bk"><b>Bài “完成” trong sách</b>${g.book.map((b,j)=>`<div class="q"><div class="zh">(${j+1}) ${b[0]}</div>${ansBox([['',b[1],b[2]]])}</div>`).join('')}</div>`:''}</div>`).join('');
  let n=0;const L4='ABCDEF';
  const mc=(it,k)=>`<div class="q"><div class="zh">${k}. ${it.q}</div><div class="opts" data-a="${it.a}">${it.o.map((o,j)=>`<button type="button" class="opt" data-j="${j}"><b>${L4[j]}</b> <span class="zh">${o}</span></button>`).join('')}</div>${ansBox([[L4[it.a]+'　'+it.ans[0],it.ans[1],it.ans[2]]],it.why)}</div>`;
@@ -514,7 +519,16 @@ function goSec(code,instant){const t=document.getElementById(code);if(!t)return;
  window.scrollTo({top:y,behavior:rm?'auto':'smooth'})}
 function markTabs(){const d=store.get('done',{})[CUR.__id]||[];$$('.tabs a').forEach(a=>a.classList.toggle('done',d.includes(a.dataset.go)))}
 function countKnown(){const k=store.get('known',{});const el=$('#kn');if(!el||!CUR||!CUR.vocab)return;const n=CUR.vocab.filter(c=>k[c.w]).length;el.textContent=`Đã nhớ ${n}/${CUR.vocab.length} từ`}
+/* T2 giáo trình: chạm từ để mở khung ví dụ ngay dưới hàng, mỗi lần chỉ mở một từ */
+function setWord(chip,open){const top=chip.getBoundingClientRect().top;
+ $$('.wchip.on',chip.closest('.sb')).forEach(c=>{c.classList.remove('on');c.setAttribute('aria-expanded','false');c.nextElementSibling.hidden=true});
+ try{speechSynthesis.cancel()}catch(e){}
+ chip.classList.toggle('on',open);chip.setAttribute('aria-expanded',open);chip.nextElementSibling.hidden=!open;
+ const now=chip.getBoundingClientRect().top;NAVLOCK=Date.now()+150;
+ window.scrollBy({top:now-Math.max(top,offTop()+8),behavior:'instant'})}
 function onClick(ev){const t=ev.target;
+ const wc=t.closest('.wchip');if(wc){setWord(wc,!wc.classList.contains('on'));return}
+ const wx=t.closest('.wcls');if(wx){const c=wx.closest('.word').previousElementSibling;setWord(c,false);c.focus({preventScroll:true});return}
  const fc=t.closest('.fc');if(fc&&!t.closest('.spk')&&!fc.closest('.deck')){fc.classList.toggle('on');return}
  const sh=t.closest('.show');if(sh){const a=sh.nextElementSibling;a.hidden=!a.hidden;sh.textContent=a.hidden?'Xem đáp án':'Ẩn đáp án';return}
  const fl=t.closest('[data-flip]');if(fl){const box=fl.closest('.sb');const cs=$$('.fc',box);const on=!cs.every(c=>c.classList.contains('on'));cs.forEach(c=>c.classList.toggle('on',on));return}
@@ -615,9 +629,9 @@ function clearMarks(){$$('mark').forEach(m=>m.replaceWith(document.createTextNod
 function markIn(f){clearMarks();const w=document.createTreeWalker(app,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,svg,option')?2:1});const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(n=>{const hs=finds(n.data,f);if(!hs.length)return;let last=0;
   const frag=document.createDocumentFragment();hs.forEach(([a,b])=>{frag.append(n.data.slice(last,a));const m=document.createElement('mark');m.textContent=n.data.slice(a,b);frag.append(m);MK.push(m);last=b});frag.append(n.data.slice(last));n.replaceWith(frag)});
- MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden)p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
+ MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden&&!p.classList.contains('word'))p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
  MI=0;if(MK.length){$('#snav').hidden=false;goMark()}}
-function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
+function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');const wp=m.closest('.word');if(wp&&wp.hidden)setWord(wp.previousElementSibling,true);m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
 $('#sup').onclick=()=>{MI=(MI-1+MK.length)%MK.length;goMark()};$('#sdn').onclick=()=>{MI=(MI+1)%MK.length;goMark()};$('#sx').onclick=clearMarks;
 $('#sbtn').onclick=()=>{$('#sp').hidden=false;$('#sq').focus()};$('#sclose').onclick=()=>{$('#sp').hidden=true};
 let st;$('#sq').oninput=e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value),200)};
