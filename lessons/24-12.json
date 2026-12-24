@@ -1,0 +1,1355 @@
+{
+"id": "24-12",
+"date": "24/12/2026",
+"full": "年终复盘：跨年、年度总结和新年flag",
+"title": "年终复盘",
+"py": "niánzhōng fùpán: kuànián, niándù zǒngjié hé xīnnián flag",
+"vi": "Cuối năm nhìn lại: đón giao thừa dương lịch, tổng kết năm và “cắm cờ” mục tiêu năm mới của người trẻ Trung Quốc",
+"teacher": "<div class=\"teacher\"><div class=\"tt\">老师的话 <span>lǎoshī de huà · Lời cô giáo</span></div><div class=\"zh\">林，年底了！中国年轻人这几天最爱做两件事：给这一年做个复盘，再给明年立几个flag。今天你要学会用中文回顾过去，说清楚收获和遗憾，再定好新年目标。要求：“倒计时”的“倒”读dào，不是dǎo；“实现”和“完成”别再混用；“过得很充实”的“得”，千万别写成“地”！</div><div class=\"py\">lín, niándǐ le! zhōngguó niánqīngrén zhè jǐ tiān zuì ài zuò liǎng jiàn shì: gěi zhè yì nián zuò ge fùpán, zài gěi míngnián lì jǐ ge flag. jīntiān nǐ yào xuéhuì yòng zhōngwén huígù guòqù, shuō qīngchu shōuhuò hé yíhàn, zài dìng hǎo xīnnián mùbiāo. yāoqiú: “dàojìshí” de “dào” dú dào, bú shì dǎo; “shíxiàn” hé “wánchéng” bié zài hùnyòng; “guò de hěn chōngshí” de “de”, qiānwàn bié xiě chéng “dì”!</div><div class=\"vi\">→ Linh, cuối năm rồi! Mấy ngày này người trẻ Trung Quốc thích làm nhất hai việc: “bày lại bàn cờ” cả năm, rồi “cắm” vài lá cờ mục tiêu cho năm sau. Hôm nay em phải biết dùng tiếng Trung để nhìn lại năm qua, nói rõ thành quả và tiếc nuối, rồi đặt mục tiêu năm mới. Yêu cầu: chữ “倒” trong 倒计时 đọc dào, không phải dǎo; đừng dùng lẫn 实现 và 完成 nữa; chữ “得” trong 过得很充实 tuyệt đối đừng viết thành “地”!</div></div>",
+"culture": "<div class=\"culture\"><div class=\"ctt\">🇨🇳 Cô kể em nghe · Người trẻ Trung Quốc “qua năm” thế nào?</div>Tết thật sự của người Trung Quốc là 春节, nhưng đêm 31/12 — <b>跨年夜</b> — lại là “sân khấu” của người trẻ. Ai thích náo nhiệt thì ra trung tâm thành phố đếm ngược: Thượng Hải có bến <b>外滩</b>, Trùng Khánh có quảng trường <b>解放碑</b>; ai lười thì ở nhà xem <b>跨年晚会</b> (chương trình ca nhạc đêm giao thừa) của các đài truyền hình tỉnh. 元旦 chỉ được nghỉ 1 ngày theo luật (thường ghép với cuối tuần), nên ai cũng tranh thủ. Cuối tháng 12, mạng xã hội ngập <b>年度报告</b>: app nghe nhạc tổng kết bạn nghe bài nào nhiều nhất, app thanh toán tổng kết bạn tiêu bao nhiêu (nhiều người xem xong… muốn khóc!). Rồi trên 朋友圈, 小红书 là hàng loạt bài <b>年终总结</b> và danh sách <b>新年flag</b> — đến tháng 2 lại thấy người ta đăng “flag倒了” 😄.</div>",
+"goals": "<ul><li>Nói được chuyện cuối năm: tổng kết, nhìn lại thành quả và tiếc nuối, đặt mục tiêu – kế hoạch năm mới, đón giao thừa dương lịch (đếm ngược, pháo hoa, ước nguyện).</li><li>Nắm 6 điểm ngữ pháp HSK4 mới: V+起来 (nghĩa mở rộng), 再……也……, 趁（着）, 总算 (so với 终于), 果然 (so với 竟然), 总的来说 / 总之.</li><li>Hiểu 9 từ lóng cuối năm: 立flag, flag倒了, 复盘, 搞钱, 锦鲤, 水逆, 发疯文学, 功德+1, 人生是旷野.</li><li>Bài nói HSKK trung cấp phần 3 dài 1 phút 30 giây – 2 phút: “回顾这一年，你最大的收获是什么？新的一年你有什么计划？”</li></ul>",
+"vocab": [
+{
+"w": "年底",
+"py": "niándǐ",
+"cl": "danh từ",
+"m": "cuối năm",
+"tip": "年 năm + 底 đáy → “đáy” của năm. 到了年底 = đến cuối năm.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"18\" y=\"20\" width=\"64\" height=\"66\" rx=\"6\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"18\" y=\"20\" width=\"64\" height=\"18\" rx=\"6\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34 12v14M66 12v14\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"50\" y=\"72\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#33414c\" stroke=\"none\" font-family=\"Fira Sans\">31</text></svg>"
+},
+{
+"w": "年度",
+"py": "niándù",
+"cl": "danh từ",
+"m": "(trong) năm, thường niên, của cả năm",
+"tip": "Hay đứng trước danh từ: 年度总结 tổng kết năm, 年度报告 báo cáo năm."
+},
+{
+"w": "总结",
+"py": "zǒngjié",
+"cl": "động từ / danh từ",
+"m": "tổng kết; bản tổng kết",
+"tip": "Hán Việt: tổng kết. 写年终总结 = viết tổng kết cuối năm.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"12\" width=\"56\" height=\"76\" rx=\"5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M32 30h36M32 44h36M32 58h24\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M58 72l6 6l12-14\" stroke=\"#3c8d40\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "回顾",
+"py": "huígù",
+"cl": "động từ",
+"m": "nhìn lại, hồi tưởng lại (quá khứ)",
+"tip": "Hán Việt: hồi cố — 回 quay lại + 顾 nhìn. 回顾这一年."
+},
+{
+"w": "目标",
+"py": "mùbiāo",
+"cl": "danh từ",
+"m": "mục tiêu",
+"tip": "Hán Việt: mục tiêu. Đi với 定 / 制定 (đặt ra) và 实现 / 达到 (đạt được).",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#fff\" stroke=\"#c0392b\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"22\" fill=\"#fdecea\" stroke=\"#c0392b\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#c0392b\"/><path d=\"M50 50l30-30M72 18h10v10\" stroke=\"#33414c\" stroke-width=\"3.5\"/></svg>"
+},
+{
+"w": "计划",
+"py": "jìhuà",
+"cl": "danh từ / động từ",
+"m": "kế hoạch; dự định",
+"tip": "Hán Việt: kế hoạch. 新年计划 = kế hoạch năm mới.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"18\" y=\"14\" width=\"64\" height=\"74\" rx=\"5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M28 32h6M28 50h6M28 68h6\" stroke=\"#c0392b\" stroke-width=\"4\"/><path d=\"M42 32h30M42 50h30M42 68h20\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "实现",
+"py": "shíxiàn",
+"cl": "động từ",
+"m": "biến thành hiện thực, đạt được (ước mơ, mục tiêu)",
+"tip": "实 thật + 现 hiện → “làm cho thành thật”. Đi với 梦想 / 目标 / 愿望.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 86V40\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 16l6 14h15l-12 9l5 15l-14-9l-14 9l5-15l-12-9h15z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 86h40\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "完成",
+"py": "wánchéng",
+"cl": "động từ",
+"m": "hoàn thành, làm xong",
+"tip": "Hán Việt: hoàn thành. Đi với 任务 / 作业 / 计划.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#e8f5e9\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M33 51l12 12l23-26\" stroke=\"#3c8d40\" stroke-width=\"6\"/></svg>"
+},
+{
+"w": "放弃",
+"py": "fàngqì",
+"cl": "động từ",
+"m": "bỏ cuộc, từ bỏ",
+"tip": "Hán Việt: phóng khí — buông + vứt. 别放弃！ = đừng bỏ cuộc!",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 84V18\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M30 20h40l-8 12l8 12H30\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M62 60l20 20M82 60L62 80\" stroke=\"#c0392b\" stroke-width=\"5\"/></svg>"
+},
+{
+"w": "习惯",
+"py": "xíguàn",
+"cl": "danh từ / động từ",
+"m": "thói quen; quen với",
+"tip": "Hán Việt: tập quán. 养成好习惯 = tạo thói quen tốt.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"20\" width=\"72\" height=\"62\" rx=\"6\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 36h72\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20 46l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M34 46l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M48 46l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M62 46l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M76 46l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M20 64l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M34 64l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M48 64l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M62 64l4 4l6-8\" stroke=\"#3c8d40\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "进步",
+"py": "jìnbù",
+"cl": "động từ / danh từ",
+"m": "tiến bộ",
+"tip": "Hán Việt: tiến bộ. 进步很大 = tiến bộ nhiều.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 84h20V64h20V44h20V24h12\" fill=\"none\" stroke=\"#33414c\" stroke-width=\"4\"/><path d=\"M20 58l50-36M60 20h12v12\" stroke=\"#c0392b\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "成长",
+"py": "chéngzhǎng",
+"cl": "động từ",
+"m": "trưởng thành, lớn lên",
+"tip": "长 ở đây đọc zhǎng (lớn lên), không phải cháng (dài).",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 88V40\" stroke=\"#3c8d40\" stroke-width=\"4\"/><path d=\"M50 56q-26 0-28-22q24 0 28 22zM50 44q24-2 28-26q-26 0-28 26z\" fill=\"#a5d6a7\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M28 88h44\" stroke=\"#8b5a3c\" stroke-width=\"5\"/></svg>"
+},
+{
+"w": "收获",
+"py": "shōuhuò",
+"cl": "danh từ / động từ",
+"m": "điều thu được, thành quả; thu hoạch",
+"tip": "Gốc nghĩa: gặt hái mùa màng → nghĩa bóng: những gì mình “gặt” được.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 52h60l-8 34H28z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"44\" r=\"10\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"58\" cy=\"40\" r=\"11\" fill=\"#7cb342\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 64h40\" stroke=\"#33414c\" stroke-width=\"2.5\"/></svg>"
+},
+{
+"w": "遗憾",
+"py": "yíhàn",
+"cl": "danh từ / tính từ",
+"m": "điều tiếc nuối; đáng tiếc",
+"tip": "Hán Việt: di hám. 真遗憾！ = tiếc thật!"
+},
+{
+"w": "后悔",
+"py": "hòuhuǐ",
+"cl": "động từ",
+"m": "hối hận, hối tiếc",
+"tip": "后 sau + 悔 (忄 tim) → sau này trong lòng ân hận.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"32\" fill=\"#fff6d9\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M38 46h6M56 46h6\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M38 70q12-10 24 0\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M76 14q-8 10 0 16q8-6 0-16z\" fill=\"#5dade2\" stroke=\"#33414c\" stroke-width=\"2\"/></svg>"
+},
+{
+"w": "期待",
+"py": "qīdài",
+"cl": "động từ",
+"m": "mong chờ, kỳ vọng",
+"tip": "Hán Việt: kỳ đãi. 我很期待明年 = mình rất mong chờ năm sau.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"54\" r=\"32\" fill=\"#fff6d9\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M36 46l4-5l4 5M56 46l4-5l4 5\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M38 64q12 12 24 0\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M80 10l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3z\" fill=\"#f2b632\"/></svg>"
+},
+{
+"w": "愿望",
+"py": "yuànwàng",
+"cl": "danh từ",
+"m": "điều ước, nguyện vọng",
+"tip": "Hán Việt: nguyện vọng. 新年愿望 = điều ước năm mới.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 14l9 19l21 3l-15 15l4 21l-19-10l-19 10l4-21l-15-15l21-3z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20 84h60\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"4 6\"/></svg>"
+},
+{
+"w": "许愿",
+"py": "xǔyuàn",
+"cl": "động từ (li hợp)",
+"m": "ước, cầu nguyện (một điều ước)",
+"tip": "Li hợp: 许个愿 / 许了三个愿. Thổi nến sinh nhật trước tiên phải 许愿.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"28\" y=\"56\" width=\"44\" height=\"30\" rx=\"4\" fill=\"#f8bbd0\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 56V38\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 18q-8 10 0 16q8-6 0-16z\" fill=\"#f2b632\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M28 68q11 6 22 0t22 0\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "倒计时",
+"py": "dàojìshí",
+"cl": "động từ / danh từ",
+"m": "đếm ngược",
+"tip": "倒 ở đây đọc dào (ngược), không phải dǎo (đổ). 计时 = tính giờ.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"54\" r=\"32\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M42 12h16M50 12v10\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"50\" y=\"66\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\" font-family=\"Fira Sans\">10</text></svg>"
+},
+{
+"w": "跨年",
+"py": "kuànián",
+"cl": "động từ",
+"m": "đón giao thừa dương lịch, bước sang năm mới",
+"tip": "跨 bước qua + 年 năm. 跨年夜 = đêm 31/12.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"22\" y=\"40\" font-size=\"18\" font-weight=\"700\" fill=\"#33414c\" font-family=\"Fira Sans\">2026</text><text x=\"38\" y=\"86\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" font-family=\"Fira Sans\">2027</text><path d=\"M18 74q30 4 40-32\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M52 40l6 2l1-6\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "烟花",
+"py": "yānhuā",
+"cl": "danh từ",
+"m": "pháo hoa",
+"tip": "烟 khói + 花 hoa → “hoa khói” trên trời. 放烟花 = bắn pháo hoa.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"#c0392b\" stroke-width=\"3.5\"><path d=\"M38 38l-18-18M38 38l0-24M38 38l18-18M38 38h-22M38 38h22M38 38l-16 16M38 38l16 16\"/></g><g stroke=\"#f2b632\" stroke-width=\"3\"><path d=\"M72 66l-10-10M72 66v-14M72 66l10-10M72 66h-12M72 66h12M72 66l10 10M72 66l-10 10\"/></g><path d=\"M20 90h60\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "元旦",
+"py": "yuándàn",
+"cl": "danh từ",
+"m": "Tết Dương lịch (1/1)",
+"tip": "元 đầu tiên + 旦 (mặt trời 日 nhô trên đường chân trời 一) → buổi sáng đầu tiên của năm.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 70h80\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M26 70a24 24 0 0 1 48 0\" fill=\"#f2b632\" stroke=\"#e67e22\" stroke-width=\"3\"/><path d=\"M50 30V18M24 40l-8-8M76 40l8-8\" stroke=\"#e67e22\" stroke-width=\"3\"/><text x=\"50\" y=\"92\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\" font-family=\"Fira Sans\">1/1</text></svg>"
+},
+{
+"w": "日历",
+"py": "rìlì",
+"cl": "danh từ",
+"m": "lịch (tờ lịch, lịch trong điện thoại)",
+"tip": "日 ngày + 历 lịch. 翻日历 = lật lịch.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"18\" y=\"20\" width=\"64\" height=\"66\" rx=\"6\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"18\" y=\"20\" width=\"64\" height=\"18\" rx=\"6\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34 12v14M66 12v14\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"50\" y=\"72\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#33414c\" stroke=\"none\" font-family=\"Fira Sans\">1</text></svg>"
+},
+{
+"w": "日记",
+"py": "rìjì",
+"cl": "danh từ",
+"m": "nhật ký",
+"tip": "Hán Việt: nhật ký. 写日记 = viết nhật ký.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 24q-16-8-34-4v60q18-4 34 4q16-8 34-4V20q-18-4-34 4z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 24v60\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M24 36h18M24 46h18M58 36h18M58 46h12\" stroke=\"#2e6b8a\" stroke-width=\"2.5\"/><path d=\"M72 60l10-30\" stroke=\"#c0392b\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "记录",
+"py": "jìlù",
+"cl": "động từ / danh từ",
+"m": "ghi lại, ghi chép; kỷ lục",
+"tip": "Hán Việt: ký lục. 打破记录 = phá kỷ lục.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"14\" width=\"52\" height=\"72\" rx=\"4\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 30h32M30 42h32M30 54h20\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M84 34L60 74l-6 4l1-7l24-40z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "存款",
+"py": "cúnkuǎn",
+"cl": "danh từ",
+"m": "tiền tiết kiệm (gửi ngân hàng)",
+"tip": "存 gửi, cất + 款 khoản tiền. Động từ “tiết kiệm tiền” là 存钱.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 54q0-26 30-26q24 0 28 20h6v16h-8l-6 12H62v-6H40v6H32l-4-12q-6-4-6-10z\" fill=\"#f8bbd0\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M44 28v-4h12v4\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"14\" r=\"7\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"/><circle cx=\"68\" cy=\"48\" r=\"2.5\" fill=\"#33414c\"/></svg>"
+},
+{
+"w": "证书",
+"py": "zhèngshū",
+"cl": "danh từ",
+"m": "chứng chỉ, giấy chứng nhận",
+"tip": "Hán Việt: chứng thư. HSK证书 = chứng chỉ HSK.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"20\" width=\"76\" height=\"54\" rx=\"4\" fill=\"#fff8e1\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M24 36h40M24 48h30\" stroke=\"#33414c\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"62\" r=\"10\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M64 70l-4 16l10-6l10 6l-4-16\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"2.5\"/></svg>"
+},
+{
+"w": "报名",
+"py": "bàomíng",
+"cl": "động từ (li hợp)",
+"m": "đăng ký (khoá học, cuộc thi)",
+"tip": "报 báo + 名 tên → báo tên. 报了名 / 报名参加考试.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"12\" width=\"60\" height=\"76\" rx=\"5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"40\" y=\"8\" width=\"20\" height=\"10\" rx=\"3\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M30 34h8M30 52h8M30 70h8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M44 34h26M44 52h26M44 70h14\" stroke=\"#2e6b8a\" stroke-width=\"2.5\"/><path d=\"M60 66l5 5l10-12\" stroke=\"#3c8d40\" stroke-width=\"3.5\"/></svg>"
+},
+{
+"w": "拖延",
+"py": "tuōyán",
+"cl": "động từ",
+"m": "trì hoãn, dây dưa",
+"tip": "拖 kéo (扌 tay) + 延 kéo dài. 拖延症 = “bệnh” trì hoãn.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 70q0-30 30-30q26 0 26 30z\" fill=\"#a5d6a7\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 48l6 10l8-14l8 14l8-12\" stroke=\"#3c8d40\" stroke-width=\"2.5\"/><circle cx=\"84\" cy=\"62\" r=\"7\" fill=\"#a5d6a7\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 70h72\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"18\" y=\"26\" font-size=\"14\" fill=\"#c0392b\" font-family=\"Fira Sans\" font-weight=\"700\">zzz</text></svg>"
+},
+{
+"w": "效率",
+"py": "xiàolǜ",
+"cl": "danh từ",
+"m": "hiệu suất, năng suất",
+"tip": "Hán Việt: hiệu suất. 率 đọc lǜ (không phải shuài).",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 72a36 36 0 0 1 72 0\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20 72a30 30 0 0 1 14-25\" stroke=\"#c0392b\" stroke-width=\"6\"/><path d=\"M66 47a30 30 0 0 1 14 25\" stroke=\"#3c8d40\" stroke-width=\"6\"/><path d=\"M50 72l20-24\" stroke=\"#33414c\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"72\" r=\"5\" fill=\"#33414c\"/></svg>"
+},
+{
+"w": "健身卡",
+"py": "jiànshēnkǎ",
+"cl": "danh từ",
+"m": "thẻ tập gym",
+"tip": "健身 tập thể hình + 卡 thẻ. 办健身卡 = làm thẻ gym.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"26\" width=\"80\" height=\"50\" rx=\"7\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M28 51h44\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"22\" y=\"42\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#fff\"/><rect x=\"70\" y=\"42\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#fff\"/><rect x=\"16\" y=\"46\" width=\"6\" height=\"10\" rx=\"2\" fill=\"#fff\"/><rect x=\"78\" y=\"46\" width=\"6\" height=\"10\" rx=\"2\" fill=\"#fff\"/></svg>"
+},
+{
+"w": "意义",
+"py": "yìyì",
+"cl": "danh từ",
+"m": "ý nghĩa",
+"tip": "Hán Việt: ý nghĩa. 很有意义 = rất có ý nghĩa."
+},
+{
+"w": "改变",
+"py": "gǎibiàn",
+"cl": "động từ / danh từ",
+"m": "thay đổi",
+"tip": "Hán Việt: cải biến. 改变自己 = thay đổi bản thân.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 40a30 30 0 0 1 52-6M78 60a30 30 0 0 1-52 6\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M76 20v14H62M24 80V66h14\" stroke=\"#c0392b\" stroke-width=\"3.5\"/></svg>"
+},
+{
+"w": "清单",
+"py": "qīngdān",
+"cl": "danh từ",
+"m": "danh sách (list)",
+"tip": "清 rõ ràng + 单 tờ đơn. 愿望清单 = danh sách điều ước (wishlist).",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"12\" width=\"60\" height=\"76\" rx=\"5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"28\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M42 28h28\" stroke=\"#33414c\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"40\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M42 44h28\" stroke=\"#33414c\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"56\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M42 60h28\" stroke=\"#33414c\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"72\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M42 76h28\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M28 27l4 4l8-10\" stroke=\"#3c8d40\" stroke-width=\"3\"/></svg>"
+}
+],
+"phr": [
+{
+"w": "一转眼就到年底了",
+"py": "yì zhuǎnyǎn jiù dào niándǐ le",
+"lt": "(câu cảm thán)",
+"m": "chớp mắt đã cuối năm rồi",
+"ex": [
+"一转眼就到年底了，这一年过得真快！",
+"yì zhuǎnyǎn jiù dào niándǐ le, zhè yì nián guò de zhēn kuài!",
+"Chớp mắt đã cuối năm, năm nay trôi nhanh thật!"
+]
+},
+{
+"w": "回头看看这一年",
+"py": "huítóu kànkan zhè yì nián",
+"lt": "(mở đầu tổng kết)",
+"m": "nhìn lại một năm qua",
+"ex": [
+"回头看看这一年，我还是有不少收获的。",
+"huítóu kànkan zhè yì nián, wǒ háishi yǒu bù shǎo shōuhuò de.",
+"Nhìn lại năm qua, mình vẫn có khá nhiều thành quả."
+]
+},
+{
+"w": "给自己定个目标",
+"py": "gěi zìjǐ dìng ge mùbiāo",
+"lt": "(cụm động từ)",
+"m": "đặt cho mình một mục tiêu",
+"ex": [
+"新的一年，我给自己定了个小目标：每个月读一本书。",
+"xīn de yì nián, wǒ gěi zìjǐ dìng le ge xiǎo mùbiāo: měi ge yuè dú yì běn shū.",
+"Năm mới, mình đặt cho mình một mục tiêu nhỏ: mỗi tháng đọc một cuốn sách."
+]
+},
+{
+"w": "说到做到",
+"py": "shuō dào zuò dào",
+"lt": "(thành ngữ khẩu ngữ)",
+"m": "nói được làm được",
+"ex": [
+"这次我一定说到做到，不会再拖了。",
+"zhè cì wǒ yídìng shuō dào zuò dào, bú huì zài tuō le.",
+"Lần này mình nhất định nói được làm được, không dây dưa nữa."
+]
+},
+{
+"w": "三天打鱼，两天晒网",
+"py": "sān tiān dǎ yú, liǎng tiān shài wǎng",
+"lt": "(tục ngữ)",
+"m": "làm việc thất thường, lúc làm lúc bỏ",
+"ex": [
+"他学英语总是三天打鱼，两天晒网，所以进步很慢。",
+"tā xué yīngyǔ zǒngshì sān tiān dǎ yú, liǎng tiān shài wǎng, suǒyǐ jìnbù hěn màn.",
+"Anh ấy học tiếng Anh lúc học lúc bỏ, nên tiến bộ rất chậm."
+]
+},
+{
+"w": "一年比一年好",
+"py": "yì nián bǐ yì nián hǎo",
+"lt": "(lời chúc)",
+"m": "năm sau tốt hơn năm trước",
+"ex": [
+"祝你的日子一年比一年好！",
+"zhù nǐ de rìzi yì nián bǐ yì nián hǎo!",
+"Chúc cuộc sống của bạn năm sau tốt hơn năm trước!"
+]
+},
+{
+"w": "把……列成清单",
+"py": "bǎ……liè chéng qīngdān",
+"lt": "(câu chữ 把)",
+"m": "liệt kê … thành danh sách",
+"ex": [
+"我把明年想做的事列成了一张清单，贴在书桌上。",
+"wǒ bǎ míngnián xiǎng zuò de shì liè chéng le yì zhāng qīngdān, tiē zài shūzhuō shang.",
+"Mình liệt kê những việc muốn làm năm sau thành một danh sách, dán lên bàn học."
+]
+},
+{
+"w": "今年最大的收获是……",
+"py": "jīnnián zuì dà de shōuhuò shì……",
+"lt": "(câu khung bài nói)",
+"m": "điều mình thu được lớn nhất năm nay là…",
+"ex": [
+"今年最大的收获是交到了几个真心的朋友。",
+"jīnnián zuì dà de shōuhuò shì jiāo dào le jǐ ge zhēnxīn de péngyou.",
+"Điều mình được nhiều nhất năm nay là có thêm vài người bạn thật lòng."
+]
+},
+{
+"w": "元旦快乐！",
+"py": "yuándàn kuàilè!",
+"lt": "(lời chúc ngày 1/1)",
+"m": "chúc mừng Tết Dương lịch!",
+"ex": [
+"元旦快乐！新的一年，新的开始！",
+"yuándàn kuàilè! xīn de yì nián, xīn de kāishǐ!",
+"Chúc mừng năm mới dương lịch! Năm mới, khởi đầu mới!"
+]
+},
+{
+"w": "跟过去的自己说再见",
+"py": "gēn guòqù de zìjǐ shuō zàijiàn",
+"lt": "(cách nói “văn vẻ” trên mạng)",
+"m": "tạm biệt con người cũ của mình",
+"ex": [
+"跨年夜，我删掉了旧照片，跟过去的自己说再见。",
+"kuàniányè, wǒ shān diào le jiù zhàopiàn, gēn guòqù de zìjǐ shuō zàijiàn.",
+"Đêm giao thừa, mình xoá ảnh cũ, nói lời tạm biệt với con người cũ."
+]
+},
+{
+"w": "一步一个脚印",
+"py": "yí bù yí ge jiǎoyìn",
+"lt": "(thành ngữ)",
+"m": "chắc chắn từng bước một",
+"ex": [
+"学中文没有捷径，只能一步一个脚印。",
+"xué zhōngwén méiyǒu jiéjìng, zhǐ néng yí bù yí ge jiǎoyìn.",
+"Học tiếng Trung không có đường tắt, chỉ có thể vững vàng từng bước."
+]
+},
+{
+"w": "说起来容易，做起来难",
+"py": "shuō qǐlai róngyì, zuò qǐlai nán",
+"lt": "(câu cửa miệng)",
+"m": "nói thì dễ, làm mới khó",
+"ex": [
+"每天六点起床？说起来容易，做起来难啊！",
+"měi tiān liù diǎn qǐchuáng? shuō qǐlai róngyì, zuò qǐlai nán a!",
+"Ngày nào cũng dậy lúc 6 giờ? Nói thì dễ, làm mới khó!"
+]
+}
+],
+"warnA1": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Lỗi người Việt hay mắc</div><div class=\"wi\"><b>实现 ≠ 完成:</b> “thực hiện” trong tiếng Việt dùng rất rộng, nhưng 实现 chỉ đi với <b>梦想 / 目标 / 愿望</b> (biến thành hiện thực). Làm xong bài tập, nhiệm vụ → <b>完成</b>. ✗ 我实现了作业 → ✓ 我<b>完成</b>了作业.</div><div class=\"wi\"><b>“Đặt mục tiêu” không phải 放目标:</b> chữ “đặt” ở đây là <b>定</b> / <b>制定</b>. ✗ 我放了一个目标 → ✓ 我<b>定</b>了一个目标.</div><div class=\"wi\"><b>Đa âm:</b> 倒计时 <b>dào</b>jìshí (không phải dǎo); 成长 chéng<b>zhǎng</b> (không phải cháng); 效率 xiào<b>lǜ</b> (không phải shuài); 记录 jì<b>lù</b>.</div><div class=\"wi\"><b>“Tết Tây” là 元旦:</b> đừng dịch từng chữ thành 西方新年. 春节 là Tết Nguyên đán, 元旦 là 1/1 dương lịch — người Trung Quốc chúc <b>元旦快乐</b> hoặc <b>新年快乐</b>.</div></div>",
+"gram": [
+{
+"t": "1. V + 起来 <span class=\"pyc\">(nghĩa mở rộng: “khi… thì thấy…”)</span>",
+"x": "起来 sau động từ không chỉ là “đứng lên” mà còn mang nghĩa <b>“xét khi làm việc đó”</b>: <b>回想起来</b> (nhớ lại thì thấy), <b>说起来</b> (nói ra thì), <b>算起来</b> (tính ra thì), <b>看起来</b> (trông có vẻ). Thường đứng đầu câu, sau đó là nhận xét.",
+"ex": [
+[
+"回想起来，今年最开心的事是一个人去了一趟云南。",
+"huíxiǎng qǐlai, jīnnián zuì kāixīn de shì shì yí ge rén qù le yí tàng yúnnán.",
+"Nhớ lại thì chuyện vui nhất năm nay là một mình đi một chuyến Vân Nam."
+],
+[
+"算起来，我今年一共读了十二本书。",
+"suàn qǐlai, wǒ jīnnián yígòng dú le shí’èr běn shū.",
+"Tính ra thì năm nay mình đọc tổng cộng 12 cuốn sách."
+]
+],
+"n": "<b>注意:</b> Nếu có tân ngữ, tân ngữ chen giữa 起 và 来: 想<b>起</b>他<b>来</b>了 / 说<b>起</b>这件事<b>来</b>. ✗ 说起来这件事 → ✓ 说起这件事来."
+},
+{
+"t": "2. 再 + Adj/V……，也…… <span class=\"pyc\">zài……, yě……</span>",
+"x": "“Dù … đến mấy thì cũng…” — nhấn mạnh điều kiện có cực đoan đến đâu, kết quả vẫn không đổi. <b>再</b> đứng trước tính từ/động từ ở vế 1; <b>也</b> đứng <b>sau chủ ngữ, trước động từ</b> ở vế 2.",
+"ex": [
+[
+"工作再忙，我也每天学半个小时中文。",
+"gōngzuò zài máng, wǒ yě měi tiān xué bàn ge xiǎoshí zhōngwén.",
+"Công việc dù bận mấy, mỗi ngày mình cũng học nửa tiếng tiếng Trung."
+],
+[
+"目标再小，也比没有目标好。",
+"mùbiāo zài xiǎo, yě bǐ méiyǒu mùbiāo hǎo.",
+"Mục tiêu dù nhỏ đến đâu cũng hơn là không có mục tiêu."
+]
+],
+"n": "<b>注意:</b> 也 không đứng trước chủ ngữ. ✗ 工作再忙，也我每天学中文 → ✓ 工作再忙，<b>我也</b>每天学中文. Đừng nhầm với 再 = “lại, nữa” (再说一遍)."
+},
+{
+"t": "3. 趁（着）…… <span class=\"pyc\">chèn(zhe)……</span>",
+"x": "“Nhân lúc, tranh thủ lúc…” — chớp lấy một thời cơ/điều kiện thuận lợi để làm việc gì. Sau 趁 là thời cơ (danh từ, tính từ, cụm chủ-vị), sau đó là việc làm.",
+"ex": [
+[
+"趁年轻，多出去走走，多看看世界。",
+"chèn niánqīng, duō chūqu zǒuzou, duō kànkan shìjiè.",
+"Tranh thủ lúc còn trẻ, hãy đi nhiều, ngắm thế giới nhiều."
+],
+[
+"趁元旦放假，我把房间彻底打扫了一遍。",
+"chèn yuándàn fàngjià, wǒ bǎ fángjiān chèdǐ dǎsǎo le yí biàn.",
+"Nhân kỳ nghỉ Tết Dương lịch, mình dọn phòng sạch sẽ một lượt."
+]
+],
+"n": "<b>注意:</b> Câu quen thuộc: <b>趁热吃吧！</b> (ăn lúc còn nóng đi!). 趁 đọc <b>chèn</b> (thanh 4) — đừng đọc chén hay chēn."
+},
+{
+"t": "4. 总算 <span class=\"pyc\">zǒngsuàn</span> (so với 终于)",
+"x": "“Rốt cuộc cũng…, cuối cùng thì cũng…” — sau một quá trình dài/khó, kết quả mong muốn đã đến, giọng <b>thở phào nhẹ nhõm</b>. Nghĩa thứ hai: <b>“dù sao cũng tạm được”</b> (chưa hoàn hảo nhưng chấp nhận được).",
+"ex": [
+[
+"考了三次，他总算拿到了驾照。",
+"kǎo le sān cì, tā zǒngsuàn ná dào le jiàzhào.",
+"Thi ba lần, cuối cùng anh ấy cũng lấy được bằng lái."
+],
+[
+"虽然没瘦十斤，总算也瘦了三斤。",
+"suīrán méi shòu shí jīn, zǒngsuàn yě shòu le sān jīn.",
+"Tuy không giảm được 10 cân (5 kg), dù sao cũng giảm được 3 cân."
+]
+],
+"n": "<b>注意:</b> 终于 trung tính, dùng được cả văn viết; 总算 đậm chất khẩu ngữ, có cảm xúc “may quá”. Nghĩa “dù sao cũng tạm được” thì <b>chỉ dùng 总算</b>, không thay bằng 终于."
+},
+{
+"t": "5. 果然 <span class=\"pyc\">guǒrán</span>",
+"x": "“Quả nhiên, y như rằng” — sự việc xảy ra <b>đúng như dự đoán</b> hoặc đúng như lời người khác nói. Đứng trước động từ hoặc đầu câu.",
+"ex": [
+[
+"我就知道他坚持不了，果然，健身卡只用了三次。",
+"wǒ jiù zhīdào tā jiānchí bu liǎo, guǒrán, jiànshēnkǎ zhǐ yòng le sān cì.",
+"Mình biết ngay cậu ấy không kiên trì nổi, y như rằng, thẻ gym chỉ dùng có ba lần."
+],
+[
+"天气预报说今晚有雨，果然下雨了。",
+"tiānqì yùbào shuō jīnwǎn yǒu yǔ, guǒrán xià yǔ le.",
+"Dự báo thời tiết nói tối nay có mưa, quả nhiên trời mưa thật."
+]
+],
+"n": "<b>注意:</b> Đối lập với <b>竟然</b> (đã học 28/11): 竟然 = bất ngờ, không ngờ; 果然 = đúng như đã đoán. ✗ 我早就猜到了，他竟然迟到了 → ✓ ……，他<b>果然</b>迟到了."
+},
+{
+"t": "6. 总的来说 / 总之 <span class=\"pyc\">zǒng de lái shuō / zǒngzhī</span>",
+"x": "“Nói chung / Tóm lại” — dùng ở <b>câu kết</b> để gom các ý phía trước. 总的来说 mềm, hay dùng khi đánh giá chung; 总之 dứt khoát hơn, dùng để chốt.",
+"ex": [
+[
+"总的来说，今年过得还不错。",
+"zǒng de lái shuō, jīnnián guò de hái búcuò.",
+"Nhìn chung, năm nay sống cũng khá ổn."
+],
+[
+"有开心，也有难过，总之，都是成长。",
+"yǒu kāixīn, yě yǒu nánguò, zǒngzhī, dōu shì chéngzhǎng.",
+"Có vui, cũng có buồn, tóm lại, tất cả đều là trưởng thành."
+]
+],
+"n": "<b>注意:</b> Bài nói HSKK nên có câu kết bắt đầu bằng 总之 / 总的来说 — giám khảo nghe là biết em có bố cục. Đừng nói ✗ 总结来说 (không tự nhiên)."
+}
+],
+"warnA2": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Ôn 地 / 得 với “sống một năm”</div><div class=\"wi\"><b>过得:</b> “năm nay sống thế nào” → bổ ngữ trạng thái sau động từ 过: 这一年过<b>得</b>很充实 (năm nay sống rất trọn vẹn). ✗ 过地很充实.</div><div class=\"wi\"><b>地 trước động từ:</b> 她认真<b>地</b>写年终总结 (cô ấy chăm chú viết tổng kết). <b>得 sau động từ:</b> 她总结<b>得</b>很清楚 (cô ấy tổng kết rất rõ ràng).</div></div>",
+"slang": [
+{
+"w": "立flag",
+"py": "lì flag",
+"cl": "cụm động từ",
+"m": "tuyên bố mục tiêu (thường to tát, dễ “toang”)",
+"lit": "Nghĩa đen: “dựng lá cờ”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 88V14\" stroke=\"#33414c\" stroke-width=\"4\"/><path d=\"M30 16h46l-10 14l10 14H30\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M18 88h28\" stroke=\"#33414c\" stroke-width=\"4\"/><text x=\"40\" y=\"35\" font-size=\"11\" fill=\"#fff\" font-weight=\"700\" font-family=\"Fira Sans\">2027</text></svg>",
+"real": "Từ game/anime: nhân vật vừa nói “đánh xong trận này tôi về cưới vợ” là… sắp gặp chuyện. Nay dùng khi ai đó hứa hẹn mục tiêu lớn đầu năm.",
+"ex": [
+"我又立flag了：明年要瘦十斤！",
+"wǒ yòu lì flag le: míngnián yào shòu shí jīn!",
+"Mình lại “cắm cờ” rồi: năm sau phải giảm 5 kg!"
+]
+},
+{
+"w": "flag倒了",
+"py": "flag dǎo le",
+"cl": "cụm động từ",
+"m": "mục tiêu đã hứa bị “toang”, thất bại",
+"lit": "Nghĩa đen: “lá cờ đổ rồi”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 84h72\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M20 80L80 62\" stroke=\"#33414c\" stroke-width=\"4\"/><path d=\"M76 63l4 22l-14-6l-6 14l-2-24z\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 26l6 8M44 20v10M58 24l-4 8\" stroke=\"#c0392b\" stroke-width=\"3\"/></svg>",
+"real": "Đi cặp với 立flag. Cũng nói: flag倒得太快了 (toang nhanh quá).",
+"ex": [
+"才一月五号，我的早起flag就倒了。",
+"cái yī yuè wǔ hào, wǒ de zǎoqǐ flag jiù dǎo le.",
+"Mới mùng 5 tháng 1 mà mục tiêu dậy sớm của mình đã toang."
+]
+},
+{
+"w": "复盘",
+"py": "fùpán",
+"cl": "động từ",
+"m": "nhìn lại để rút kinh nghiệm (sau một việc, một năm)",
+"lit": "Nghĩa đen: “bày lại bàn cờ”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" rx=\"6\" fill=\"#f3d9a4\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 38h72M14 62h72M38 14v72M62 14v72\" stroke=\"#8b5a3c\" stroke-width=\"2\"/><circle cx=\"38\" cy=\"38\" r=\"8\" fill=\"#33414c\"/><circle cx=\"62\" cy=\"62\" r=\"8\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"62\" cy=\"38\" r=\"8\" fill=\"#33414c\"/></svg>",
+"real": "Gốc từ cờ vây: đánh xong bày lại từng nước để xem sai ở đâu. Nay dân văn phòng dùng suốt: 项目复盘, 年终复盘.",
+"ex": [
+"年底了，我给自己的这一年做了个复盘。",
+"niándǐ le, wǒ gěi zìjǐ de zhè yì nián zuò le ge fùpán.",
+"Cuối năm rồi, mình làm một bản nhìn lại cả năm của bản thân."
+]
+},
+{
+"w": "搞钱",
+"py": "gǎo qián",
+"cl": "động từ",
+"m": "kiếm tiền (khẩu hiệu tự động viên)",
+"lit": "Nghĩa đen: “xoay tiền, làm ra tiền”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"42\" cy=\"56\" r=\"28\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"42\" y=\"66\" font-size=\"28\" text-anchor=\"middle\" fill=\"#33414c\" font-weight=\"700\" font-family=\"Fira Sans\">¥</text><path d=\"M74 46V18M64 28l10-10l10 10\" stroke=\"#c0392b\" stroke-width=\"4\"/></svg>",
+"real": "Khẩu hiệu năm mới của dân công sở: 搞钱要紧! Mang sắc thái hài hước, thẳng thắn — chỉ dùng với bạn bè.",
+"ex": [
+"明年的关键词只有两个字：搞钱！",
+"míngnián de guānjiàncí zhǐ yǒu liǎng ge zì: gǎo qián!",
+"Từ khoá năm sau chỉ có hai chữ: kiếm tiền!"
+]
+},
+{
+"w": "锦鲤",
+"py": "jǐnlǐ",
+"cl": "danh từ",
+"m": "người cực kỳ may mắn; “bùa may”",
+"lit": "Nghĩa đen: “cá chép gấm (koi)”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 50q22-28 54-8q8-10 18-14q-4 14 0 30q-10-4-18-14q-32 20-54-8z\" fill=\"#ff8a65\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"26\" cy=\"46\" r=\"3\" fill=\"#33414c\"/><path d=\"M40 40q4 8 0 16M50 38q4 10 0 20\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M50 80l3 6l6 2l-6 2l-3 6l-3-6l-6-2l6-2z\" fill=\"#f2b632\"/></svg>",
+"real": "Mạng xã hội hay đăng ảnh cá koi kèm câu 转发这条锦鲤 (chia sẻ con cá này) để “xin vía” may mắn. 你是锦鲤吧！ = bạn đúng là người may mắn!",
+"ex": [
+"转发这条锦鲤，明年好运连连！",
+"zhuǎnfā zhè tiáo jǐnlǐ, míngnián hǎoyùn liánlián!",
+"Chia sẻ bài “xin vía” này, năm sau may mắn liên tục!"
+]
+},
+{
+"w": "水逆",
+"py": "shuǐnì",
+"cl": "danh từ / tính từ",
+"m": "vận xui liên tiếp, “đen đủ đường”",
+"lit": "Nghĩa đen: “sao Thuỷ nghịch hành”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 52a22 22 0 0 1 40-12a16 16 0 0 1 12 30H26a14 14 0 0 1-2-18z\" fill=\"#cfd8dc\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M52 70l-8 14h10l-6 12\" stroke=\"#f2b632\" stroke-width=\"4\"/><path d=\"M30 76l-3 8M70 76l-3 8\" stroke=\"#2e6b8a\" stroke-width=\"3\"/></svg>",
+"real": "Từ chiêm tinh (水星逆行) được giới trẻ dùng đùa khi gặp toàn chuyện xui. Có cả câu chúc: 水逆退散! (xui xẻo biến đi!).",
+"ex": [
+"这个月丢了手机又感冒，我真是太水逆了。",
+"zhège yuè diū le shǒujī yòu gǎnmào, wǒ zhēn shì tài shuǐnì le.",
+"Tháng này vừa mất điện thoại vừa ốm, mình đúng là đen đủ đường."
+]
+},
+{
+"w": "发疯文学",
+"py": "fāfēng wénxué",
+"cl": "cụm danh từ",
+"m": "kiểu viết “phát điên” hài hước để xả stress",
+"lit": "Nghĩa đen: “văn học phát điên”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"18\" width=\"62\" height=\"44\" rx=\"10\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M26 72l4-10h12\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"43\" y=\"48\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\" font-family=\"Fira Sans\">!!!</text><path d=\"M80 30l8-6M82 44h10M80 58l8 6\" stroke=\"#c0392b\" stroke-width=\"3\"/></svg>",
+"real": "Viết như đang gào thét, lặp từ, nhiều dấu chấm than — nhưng thực ra chỉ để xả bực một cách vui vẻ, không ai giận thật.",
+"ex": [
+"老板又让周末加班，她在朋友圈发了一段发疯文学。",
+"lǎobǎn yòu ràng zhōumò jiābān, tā zài péngyouquān fā le yí duàn fāfēng wénxué.",
+"Sếp lại bắt tăng ca cuối tuần, cô ấy đăng một đoạn “xả điên” lên vòng bạn bè."
+]
+},
+{
+"w": "功德+1",
+"py": "gōngdé jiā yī",
+"cl": "cụm từ",
+"m": "tự an ủi, “tích đức” cho bình tĩnh lại",
+"lit": "Nghĩa đen: “công đức cộng một”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"44\" cy=\"58\" rx=\"32\" ry=\"24\" fill=\"#a1887f\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M22 58h44\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M70 22L58 40\" stroke=\"#8b5a3c\" stroke-width=\"5\"/><text x=\"80\" y=\"20\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\" font-family=\"Fira Sans\">+1</text></svg>",
+"real": "Từ app “电子木鱼” (mõ điện tử): mỗi lần gõ màn hình hiện chữ 功德+1. Dùng khi tự nhủ bình tĩnh trước chuyện bực mình.",
+"ex": [
+"被同事气到了，敲两下电子木鱼：功德+1，功德+1。",
+"bèi tóngshì qì dào le, qiāo liǎng xià diànzǐ mùyú: gōngdé jiā yī, gōngdé jiā yī.",
+"Bị đồng nghiệp làm cho tức, gõ mõ điện tử vài cái: tích đức, tích đức."
+]
+},
+{
+"w": "人生是旷野",
+"py": "rénshēng shì kuàngyě",
+"cl": "câu khẩu hiệu",
+"m": "đời không chỉ có một con đường, còn rất nhiều lựa chọn",
+"lit": "Nghĩa đen: “đời người là cánh đồng rộng mênh mông”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 70q20-14 42-6t42-4v30H8z\" fill=\"#a5d6a7\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"72\" cy=\"28\" r=\"10\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"2.5\"/><path d=\"M50 82q-6-12 0-22M50 82q14-10 30-12M50 82q-16-8-34-6\" stroke=\"#8b5a3c\" stroke-width=\"2.5\" stroke-dasharray=\"3 5\"/></svg>",
+"real": "Câu đầy đủ hot trên mạng từ 2024: 人生是旷野，不是轨道 (đời là cánh đồng, không phải đường ray). Dùng để động viên khi thất bại hay đổi hướng.",
+"ex": [
+"没考上研究生也没关系，人生是旷野，不是轨道。",
+"méi kǎo shàng yánjiūshēng yě méi guānxi, rénshēng shì kuàngyě, bú shì guǐdào.",
+"Không đỗ cao học cũng chẳng sao, đời còn rộng lắm, đâu chỉ có một lối đi."
+]
+}
+],
+"warnA3": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Dùng tiếng lóng cho đúng chỗ</div><div class=\"wi\"><b>flag</b> đọc theo tiếng Anh, nhưng <b>立</b> phải là lì (thanh 4), <b>倒</b> trong flag倒了 là <b>dǎo</b> (đổ) — khác với 倒计时 <b>dào</b>! Bài thi, email công việc: viết <b>目标 / 计划 / 没完成</b>, đừng viết flag.</div><div class=\"wi\"><b>搞钱, 发疯文学, 功德+1</b> chỉ nói với bạn bè. Đừng nói với sếp “我要搞钱” — nghe như em chỉ nghĩ đến tiền. <b>复盘</b> thì dùng được cả ở công ty.</div></div>",
+"titleA3": "Tiếng lóng cuối năm 年终热词",
+"conf": [
+{
+"b": "愿 / 原 / 源",
+"py": "yuàn / yuán / yuán",
+"d": "原 = nguyên (原来 hoá ra, 原因 nguyên nhân). 愿 = 原 + 心 (tim) → mong ước (愿望). 源 = 氵 (nước) + 原 → nguồn (来源, 资源).",
+"tip": "Có tim mới biết ước, có nước mới thành nguồn.",
+"ex": [
+"原来她的新年愿望是保护水源。",
+"yuánlái tā de xīnnián yuànwàng shì bǎohù shuǐyuán.",
+"Hoá ra điều ước năm mới của cô ấy là bảo vệ nguồn nước."
+]
+},
+{
+"b": "遗 / 贵",
+"py": "yí / guì",
+"d": "贵 = đắt, quý. 遗 = 辶 (bộ sước — đường đi) + 贵 → đồ quý bị bỏ lại trên đường → để lại, mất (遗憾, 遗忘).",
+"tip": "Đồ quý rơi trên đường thì… tiếc!",
+"ex": [
+"那么贵的耳机丢在地铁上了，真遗憾。",
+"nàme guì de ěrjī diū zài dìtiě shang le, zhēn yíhàn.",
+"Cái tai nghe đắt thế mà đánh rơi trên tàu điện ngầm, tiếc thật."
+]
+},
+{
+"b": "悔 / 梅 / 海",
+"py": "huǐ / méi / hǎi",
+"d": "Cùng phần 每. 悔 có 忄 (tim) → hối hận. 梅 có 木 (cây) → hoa mai/mơ. 海 có 氵 (nước) → biển.",
+"tip": "Tim thì hối, cây thì mai, nước thì biển.",
+"ex": [
+"我很后悔冬天没去海边，也没去看梅花。",
+"wǒ hěn hòuhuǐ dōngtiān méi qù hǎibiān, yě méi qù kàn méihuā.",
+"Mình rất tiếc mùa đông không ra biển, cũng không đi ngắm hoa mai."
+]
+},
+{
+"b": "跨 / 夸 / 垮",
+"py": "kuà / kuā / kuǎ",
+"d": "Cùng phần 夸. 夸 = khen (夸奖). 跨 có 足 (chân) → bước qua (跨年). 垮 có 土 (đất) → sụp đổ (压垮 đè sập).",
+"tip": "Chân thì bước qua, đất thì sập, không bộ thì khen.",
+"ex": [
+"跨年夜，朋友夸我今年没有被压力压垮。",
+"kuàniányè, péngyou kuā wǒ jīnnián méiyǒu bèi yālì yā kuǎ.",
+"Đêm giao thừa, bạn khen mình năm nay không bị áp lực đè gục."
+]
+}
+],
+"warnA4": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Viết chữ cho đúng</div><div class=\"wi\"><b>旦</b> = 日 + một nét ngang dưới (mặt trời trên đường chân trời) — đừng viết thành 且 hay 但. <b>标</b> = 木 + 示. <b>效</b> = 交 + 攵 (đừng viết thành 力). <b>憾</b> = 忄 + 感 — chữ khá dài, viết đủ nét!</div></div>",
+"reading": {
+"title": "周晴的年终复盘",
+"py": "zhōu qíng de niánzhōng fùpán",
+"vi": "Bản “nhìn lại năm qua” của Chu Tình",
+"paras": [
+[
+"十二月三十一号晚上，周晴一个人坐在重庆的出租屋里，打开了手机里的备忘录。一年前的今天，她在这里立了五个flag：每天早上六点半起床、去健身房减十斤、每个月读两本书、考下日语证书、存五万块钱。她笑了：“回想起来，去年的我真是太自信了。”",
+"shí’èr yuè sānshíyī hào wǎnshang, zhōu qíng yí ge rén zuò zài chóngqìng de chūzūwū li, dǎkāi le shǒujī li de bèiwànglù. yì nián qián de jīntiān, tā zài zhèlǐ lì le wǔ ge flag: měi tiān zǎoshang liù diǎn bàn qǐchuáng, qù jiànshēnfáng jiǎn shí jīn, měi ge yuè dú liǎng běn shū, kǎo xià rìyǔ zhèngshū, cún wǔwàn kuài qián. tā xiào le: “huíxiǎng qǐlai, qùnián de wǒ zhēn shì tài zìxìn le.”",
+"Tối 31 tháng 12, Chu Tình ngồi một mình trong căn phòng thuê ở Trùng Khánh, mở mục ghi chú trong điện thoại. Đúng ngày này năm ngoái, cô đã “cắm” năm lá cờ ở đây: mỗi sáng dậy lúc 6 rưỡi, đi gym giảm 5 kg, mỗi tháng đọc hai cuốn sách, thi lấy chứng chỉ tiếng Nhật, tiết kiệm 50.000 tệ. Cô bật cười: “Nhớ lại thì, mình của năm ngoái đúng là tự tin quá mức.”"
+],
+[
+"先来复盘一下吧。早起的flag，一月五号就倒了。健身卡办了一年，一共只去了九次，算起来，一次要两百多块，比请私人教练还贵。读书计划也是三天打鱼，两天晒网，一年下来只读完了七本。最让她后悔的是拖延：日语考试她报了名，可是总觉得“明天再学也来得及”，结果考试那天，她连题目都看不太懂。",
+"xiān lái fùpán yíxià ba. zǎoqǐ de flag, yī yuè wǔ hào jiù dǎo le. jiànshēnkǎ bàn le yì nián, yígòng zhǐ qù le jiǔ cì, suàn qǐlai, yí cì yào liǎngbǎi duō kuài, bǐ qǐng sīrén jiàoliàn hái guì. dú shū jìhuà yě shì sān tiān dǎ yú, liǎng tiān shài wǎng, yì nián xiàlai zhǐ dú wán le qī běn. zuì ràng tā hòuhuǐ de shì tuōyán: rìyǔ kǎoshì tā bào le míng, kěshì zǒng juéde “míngtiān zài xué yě láidejí”, jiéguǒ kǎoshì nà tiān, tā lián tímù dōu kàn bu tài dǒng.",
+"Trước hết nhìn lại đã. Mục tiêu dậy sớm toang ngay mùng 5 tháng 1. Thẻ gym làm cả năm mà tổng cộng chỉ đi 9 lần, tính ra mỗi lần tốn hơn 200 tệ, còn đắt hơn thuê huấn luyện viên riêng. Kế hoạch đọc sách cũng lúc làm lúc bỏ, cả năm chỉ đọc xong 7 cuốn. Điều khiến cô hối hận nhất là thói trì hoãn: cô đã đăng ký thi tiếng Nhật, nhưng lúc nào cũng nghĩ “mai học cũng kịp”, kết quả hôm thi đến đề bài cô cũng đọc không hiểu mấy."
+],
+[
+"不过，这一年也不全是遗憾。三月，公司突然让她负责一个新项目。压力再大，她也没放弃，每天加班改方案，项目果然成功了，她还升了职。存款虽然没有五万，总算也存了三万二。夏天，她趁着年假一个人去了云南，第一次在洱海边看日出。她发现，今年最大的收获，根本不在去年的清单上。",
+"búguò, zhè yì nián yě bù quán shì yíhàn. sān yuè, gōngsī tūrán ràng tā fùzé yí ge xīn xiàngmù. yālì zài dà, tā yě méi fàngqì, měi tiān jiābān gǎi fāng’àn, xiàngmù guǒrán chénggōng le, tā hái shēng le zhí. cúnkuǎn suīrán méiyǒu wǔwàn, zǒngsuàn yě cún le sānwàn’èr. xiàtiān, tā chènzhe niánjià yí ge rén qù le yúnnán, dì-yī cì zài ěrhǎi biān kàn rìchū. tā fāxiàn, jīnnián zuì dà de shōuhuò, gēnběn bú zài qùnián de qīngdān shang.",
+"Tuy vậy, năm nay cũng không toàn là tiếc nuối. Tháng 3, công ty bất ngờ giao cô phụ trách một dự án mới. Áp lực lớn đến mấy cô cũng không bỏ cuộc, ngày nào cũng tăng ca sửa phương án, quả nhiên dự án thành công, cô còn được thăng chức. Tiền tiết kiệm tuy không đến 50.000, dù sao cũng để dành được 32.000. Mùa hè, cô tranh thủ kỳ nghỉ phép một mình đi Vân Nam, lần đầu tiên ngắm mặt trời mọc bên hồ Nhĩ Hải. Cô nhận ra, điều quý nhất năm nay hoàn toàn không có trong danh sách năm ngoái."
+],
+[
+"晚上十点，好朋友小米打来电话：“还在家写总结呢？快出来，解放碑跨年，就差你了！”两个人挤在人群里，跟着大屏幕一起倒计时：“十、九、八……”零点一到，大家一起喊“新年快乐”。小米双手合十，大声许愿：“新的一年，我要搞钱，我要当锦鲤！”周晴笑得停不下来。",
+"wǎnshang shí diǎn, hǎo péngyou xiǎomǐ dǎ lái diànhuà: “hái zài jiā xiě zǒngjié ne? kuài chūlai, jiěfàngbēi kuànián, jiù chà nǐ le!” liǎng ge rén jǐ zài rénqún li, gēnzhe dà píngmù yìqǐ dàojìshí: “shí, jiǔ, bā……” língdiǎn yí dào, dàjiā yìqǐ hǎn “xīnnián kuàilè”. xiǎomǐ shuāngshǒu héshí, dàshēng xǔyuàn: “xīn de yì nián, wǒ yào gǎo qián, wǒ yào dāng jǐnlǐ!” zhōu qíng xiào de tíng bu xiàlái.",
+"Mười giờ tối, cô bạn thân Tiểu Mễ gọi điện: “Vẫn ở nhà viết tổng kết à? Ra mau, đón giao thừa ở Giải Phóng Bi, chỉ thiếu mỗi cậu thôi!” Hai người chen giữa đám đông, cùng màn hình lớn đếm ngược: “Mười, chín, tám…” Vừa đúng nửa đêm, mọi người cùng hô “Chúc mừng năm mới”. Tiểu Mễ chắp hai tay, ước thật to: “Năm mới, tớ phải kiếm thật nhiều tiền, tớ phải thành người may mắn nhất!” Chu Tình cười không dừng được."
+],
+[
+"回家的路上，周晴重新写了明年的计划。这一次，她不再立大flag，只给自己定了三个小目标：每天读二十页书；每周去两次健身房；每天学十个日语单词。她在日记的最后写道：“人生是旷野，不是轨道。慢一点儿没关系，一步一个脚印就好。”",
+"huí jiā de lùshang, zhōu qíng chóngxīn xiě le míngnián de jìhuà. zhè yí cì, tā bú zài lì dà flag, zhǐ gěi zìjǐ dìng le sān ge xiǎo mùbiāo: měi tiān dú èrshí yè shū; měi zhōu qù liǎng cì jiànshēnfáng; měi tiān xué shí ge rìyǔ dāncí. tā zài rìjì de zuìhòu xiě dào: “rénshēng shì kuàngyě, bú shì guǐdào. màn yìdiǎnr méi guānxi, yí bù yí ge jiǎoyìn jiù hǎo.”",
+"Trên đường về, Chu Tình viết lại kế hoạch cho năm sau. Lần này cô không “cắm cờ” lớn nữa, chỉ đặt cho mình ba mục tiêu nhỏ: mỗi ngày đọc 20 trang sách; mỗi tuần đi gym hai lần; mỗi ngày học 10 từ tiếng Nhật. Cuối trang nhật ký cô viết: “Đời còn rộng lắm, đâu chỉ có một lối đi. Chậm một chút cũng không sao, vững vàng từng bước là được.”"
+]
+],
+"words": "<div class=\"note\"><b>Từ mới trong bài:</b> 重庆 chóngqìng Trùng Khánh · 出租屋 chūzūwū phòng thuê · 备忘录 bèiwànglù ghi chú (memo) · 私人教练 sīrén jiàoliàn huấn luyện viên riêng · 来得及 láidejí còn kịp · 项目 xiàngmù dự án · 方案 fāng’àn phương án · 升职 shēng zhí thăng chức · 年假 niánjià nghỉ phép năm · 洱海 ěrhǎi hồ Nhĩ Hải (Đại Lý, Vân Nam) · 日出 rìchū mặt trời mọc · 解放碑 jiěfàngbēi Giải Phóng Bi (quảng trường trung tâm Trùng Khánh) · 屏幕 píngmù màn hình · 双手合十 shuāngshǒu héshí chắp hai tay · 轨道 guǐdào đường ray · 页 yè trang.</div>",
+"qs": [
+{
+"q": [
+"1. 一年前，周晴给自己立了哪些flag？",
+"yì nián qián, zhōu qíng gěi zìjǐ lì le nǎxiē flag?",
+"Một năm trước, Chu Tình đặt cho mình những mục tiêu nào?"
+],
+"a": [
+"每天六点半起床、去健身房减十斤、每个月读两本书、考下日语证书、存五万块钱。",
+"měi tiān liù diǎn bàn qǐchuáng, qù jiànshēnfáng jiǎn shí jīn, měi ge yuè dú liǎng běn shū, kǎo xià rìyǔ zhèngshū, cún wǔwàn kuài qián.",
+"Mỗi ngày dậy lúc 6 rưỡi, đi gym giảm 5 kg, mỗi tháng đọc hai cuốn sách, thi lấy chứng chỉ tiếng Nhật, tiết kiệm 50.000 tệ."
+]
+},
+{
+"q": [
+"2. 为什么说她的健身卡“比请私人教练还贵”？",
+"wèishénme shuō tā de jiànshēnkǎ “bǐ qǐng sīrén jiàoliàn hái guì”?",
+"Vì sao nói thẻ gym của cô “còn đắt hơn thuê huấn luyện viên riêng”?"
+],
+"a": [
+"因为她办了一年的卡，只去了九次，算起来一次要两百多块。",
+"yīnwèi tā bàn le yì nián de kǎ, zhǐ qù le jiǔ cì, suàn qǐlai yí cì yào liǎngbǎi duō kuài.",
+"Vì cô làm thẻ cả năm mà chỉ đi 9 lần, tính ra mỗi lần tốn hơn 200 tệ."
+]
+},
+{
+"q": [
+"3. 她最后悔的是什么？结果怎么样？",
+"tā zuì hòuhuǐ de shì shénme? jiéguǒ zěnmeyàng?",
+"Điều cô hối hận nhất là gì? Kết quả ra sao?"
+],
+"a": [
+"她最后悔的是拖延。她报了日语考试，可是一直不学习，考试那天连题目都看不太懂。",
+"tā zuì hòuhuǐ de shì tuōyán. tā bào le rìyǔ kǎoshì, kěshì yìzhí bù xuéxí, kǎoshì nà tiān lián tímù dōu kàn bu tài dǒng.",
+"Cô hối hận nhất là trì hoãn. Cô đăng ký thi tiếng Nhật nhưng mãi không học, hôm thi đến đề cũng đọc không hiểu mấy."
+]
+},
+{
+"q": [
+"4. 这一年她有哪些不在清单上的收获？",
+"zhè yì nián tā yǒu nǎxiē bú zài qīngdān shang de shōuhuò?",
+"Năm nay cô có những thành quả nào không có trong danh sách?"
+],
+"a": [
+"她负责的新项目成功了，她升了职；她还一个人去了云南，第一次在洱海边看日出。",
+"tā fùzé de xīn xiàngmù chénggōng le, tā shēng le zhí; tā hái yí ge rén qù le yúnnán, dì-yī cì zài ěrhǎi biān kàn rìchū.",
+"Dự án mới cô phụ trách thành công, cô được thăng chức; cô còn một mình đi Vân Nam, lần đầu ngắm bình minh bên hồ Nhĩ Hải."
+]
+},
+{
+"q": [
+"5. 新的一年，她的计划跟去年有什么不一样？",
+"xīn de yì nián, tā de jìhuà gēn qùnián yǒu shénme bù yíyàng?",
+"Năm mới, kế hoạch của cô khác năm ngoái ở điểm nào?"
+],
+"a": [
+"她不再立大flag了，只定了三个具体的小目标，每天、每周都能做到。",
+"tā bú zài lì dà flag le, zhǐ dìng le sān ge jùtǐ de xiǎo mùbiāo, měi tiān, měi zhōu dōu néng zuò dào.",
+"Cô không đặt mục tiêu lớn nữa, chỉ đặt ba mục tiêu nhỏ cụ thể, ngày nào, tuần nào cũng làm được."
+]
+}
+]
+},
+"reflex": [
+{
+"s": "Bạn Trung Quốc hỏi: “今年你最大的收获是什么？”",
+"a": [
+"我觉得最大的收获是中文进步了，现在敢开口说了！",
+"wǒ juéde zuì dà de shōuhuò shì zhōngwén jìnbù le, xiànzài gǎn kāikǒu shuō le!",
+"Mình thấy được nhiều nhất là tiếng Trung tiến bộ, giờ dám mở miệng nói rồi!"
+]
+},
+{
+"s": "Đồng nghiệp rủ đi đếm ngược ở quảng trường, bạn muốn ở nhà.",
+"a": [
+"谢谢你，不过人太多了，我今年想在家安安静静地跨年。",
+"xièxie nǐ, búguò rén tài duō le, wǒ jīnnián xiǎng zài jiā ān’ānjìngjìng de kuànián.",
+"Cảm ơn nhé, nhưng đông người quá, năm nay mình muốn đón giao thừa yên tĩnh ở nhà."
+]
+},
+{
+"s": "Bạn thân tuyên bố: “明年我要瘦十斤！” Bạn trêu.",
+"a": [
+"又立flag了？去年的flag不是一月就倒了吗？",
+"yòu lì flag le? qùnián de flag bú shì yī yuè jiù dǎo le ma?",
+"Lại cắm cờ à? Cờ năm ngoái chẳng phải tháng 1 đã đổ rồi sao?"
+]
+},
+{
+"s": "Có người hỏi kế hoạch năm mới của bạn.",
+"a": [
+"我给自己定了三个小目标：考HSK四级、存点儿钱、每周运动两次。",
+"wǒ gěi zìjǐ dìng le sān ge xiǎo mùbiāo: kǎo HSK sì jí, cún diǎnr qián, měi zhōu yùndòng liǎng cì.",
+"Mình đặt ba mục tiêu nhỏ: thi HSK4, để dành chút tiền, mỗi tuần vận động hai lần."
+]
+},
+{
+"s": "Bạn bè than năm nay xui đủ đường.",
+"a": [
+"别难过，水逆总会过去的，明年一定会更好！",
+"bié nánguò, shuǐnì zǒng huì guòqu de, míngnián yídìng huì gèng hǎo!",
+"Đừng buồn, vận xui rồi sẽ qua, năm sau nhất định sẽ tốt hơn!"
+]
+},
+{
+"s": "Chúc đồng nghiệp người Trung Quốc nhân dịp 1/1.",
+"a": [
+"元旦快乐！祝你新的一年工作顺利，一年比一年好！",
+"yuándàn kuàilè! zhù nǐ xīn de yì nián gōngzuò shùnlì, yì nián bǐ yì nián hǎo!",
+"Chúc mừng năm mới! Chúc bạn năm mới công việc suôn sẻ, năm sau tốt hơn năm trước!"
+]
+},
+{
+"s": "Ai đó hỏi năm nay bạn có hối hận điều gì không.",
+"a": [
+"有点儿后悔没早点儿开始学中文，不过现在开始也不晚。",
+"yǒudiǎnr hòuhuǐ méi zǎo diǎnr kāishǐ xué zhōngwén, búguò xiànzài kāishǐ yě bù wǎn.",
+"Hơi tiếc là không bắt đầu học tiếng Trung sớm hơn, nhưng bắt đầu bây giờ cũng chưa muộn."
+]
+},
+{
+"s": "Tự nhắc mình đừng trì hoãn nữa.",
+"a": [
+"别拖了，说到做到，今天就开始！",
+"bié tuō le, shuō dào zuò dào, jīntiān jiù kāishǐ!",
+"Đừng dây dưa nữa, nói được làm được, bắt đầu ngay hôm nay!"
+]
+}
+],
+"warnB6": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Biến điệu &amp; khẩu ngữ</div><div class=\"wi\">一年 <b>yì</b> nián, 一定 <b>yí</b>dìng, 一月 <b>yī</b> yuè (số thứ tự/tháng giữ thanh 1); 不过 <b>bú</b>guò, 不晚 <b>bù</b> wǎn, 不是 <b>bú</b> shì. 安安静静 đọc ān’ānjìngjìng — lặp AABB cho tự nhiên, nghe “mềm” hơn 很安静.</div><div class=\"wi\">Chúc Tết Dương lịch, người trẻ hay nói gọn: <b>新年快乐！</b> hoặc <b>元旦快乐！</b> — đừng chúc ✗ 春节快乐 vào ngày 1/1.</div></div>",
+"task": "<div class=\"task\"><div class=\"zh\">题目：回顾这一年，你最大的收获是什么？新的一年你有什么计划？</div><div class=\"py\">tímù: huígù zhè yì nián, nǐ zuì dà de shōuhuò shì shénme? xīn de yì nián nǐ yǒu shénme jìhuà?</div><div class=\"vi\">→ Đề: Nhìn lại năm qua, điều bạn thu được lớn nhất là gì? Năm mới bạn có kế hoạch gì?</div><div class=\"note\"><b>Lưu ý:</b> HSKK trung cấp phần 3 (回答问题): đọc đề, có thời gian chuẩn bị ghi dàn ý, rồi nói khoảng 2 phút. Đề này có <b>hai câu hỏi</b> — phải trả lời <b>đủ cả hai</b> (nhiều bạn nói say sưa về năm cũ rồi hết giờ, quên mất kế hoạch!). Dàn ý: ① mở bài → ② thu hoạch lớn nhất (có ví dụ) → ③ tiếc nuối / bài học → ④ kế hoạch năm mới (cụ thể, có số) → ⑤ kết luận.</div></div>",
+"mindmap": "<div class=\"mm\"><svg aria-label=\"Sơ đồ tư duy bài nói\" font-family=\"Noto Sans SC, Noto Sans CJK SC, Fira Sans\" role=\"img\" viewBox=\"0 0 820 640\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M410 312 Q 280.0 312 150 94\" fill=\"none\" opacity=\".75\" stroke=\"#c0392b\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 94\" fill=\"none\" opacity=\".75\" stroke=\"#d35400\" stroke-width=\"5\"></path><path d=\"M410 312 Q 540.0 312 670 518\" fill=\"none\" opacity=\".75\" stroke=\"#3c8d40\" stroke-width=\"5\"></path><path d=\"M410 312 Q 410.0 312 410 535\" fill=\"none\" opacity=\".75\" stroke=\"#2e6b8a\" stroke-width=\"5\"></path><path d=\"M410 312 Q 280.0 312 150 518\" fill=\"none\" opacity=\".75\" stroke=\"#8e44ad\" stroke-width=\"5\"></path><rect fill=\"#fff8f5\" height=\"124\" rx=\"60\" stroke=\"#8e1e14\" stroke-width=\"3\" width=\"360\" x=\"230\" y=\"250\"></rect><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"285\">回顾这一年，你最大的收获</text><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"308\">是什么？新年有什么计划？</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" x=\"410\" y=\"331\">huígù zhè yì nián · shōuhuò · xīnnián jìhuà</text><text fill=\"#444\" font-family=\"Fira Sans\" font-size=\"11.5\" text-anchor=\"middle\" x=\"410\" y=\"350\">Thu hoạch năm qua & kế hoạch năm mới</text><rect fill=\"#fff\" height=\"128\" rx=\"12\" stroke=\"#c0392b\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"16\"></rect><rect fill=\"#c0392b\" height=\"14\" width=\"250\" x=\"25\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"37\">① 开头</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"54\">kāitóu · mở bài</text><circle cx=\"41\" cy=\"76\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"81\">一转眼就到年底了</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"95\">yì zhuǎnyǎn jiù dào niándǐ le</text><circle cx=\"41\" cy=\"110\" fill=\"#c0392b\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"115\">回想起来，又快又充实</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"129\">huíxiǎng qǐlai, yòu kuài yòu chōngshí</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#d35400\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"16\"></rect><rect fill=\"#d35400\" height=\"14\" width=\"250\" x=\"545\" y=\"46\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"37\">② 最大的收获</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"54\">zuì dà de shōuhuò · thành quả</text><circle cx=\"561\" cy=\"76\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"81\">中文进步了，敢开口了</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"95\">zhōngwén jìnbù le, gǎn kāikǒu le</text><circle cx=\"561\" cy=\"110\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"115\">工作再忙也每天练</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"129\">gōngzuò zài máng yě měi tiān liàn</text><circle cx=\"561\" cy=\"144\" fill=\"#d35400\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"149\">学会了照顾自己</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"163\">xuéhuì le zhàogù zìjǐ</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#3c8d40\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"440\"></rect><rect fill=\"#3c8d40\" height=\"14\" width=\"250\" x=\"545\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"461\">③ 遗憾和教训</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"478\">yíhàn hé jiàoxun · tiếc nuối</text><circle cx=\"561\" cy=\"500\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"505\">立了很多flag</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"519\">lì le hěn duō flag</text><circle cx=\"561\" cy=\"534\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"539\">三天打鱼，两天晒网</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"553\">sān tiān dǎ yú, liǎng tiān shài wǎng</text><circle cx=\"561\" cy=\"568\" fill=\"#3c8d40\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"573\">最大的问题：拖延</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"587\">zuì dà de wèntí: tuōyán</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#2e6b8a\" stroke-width=\"2.5\" width=\"250\" x=\"285\" y=\"470\"></rect><rect fill=\"#2e6b8a\" height=\"44\" rx=\"12\" width=\"250\" x=\"285\" y=\"470\"></rect><rect fill=\"#2e6b8a\" height=\"14\" width=\"250\" x=\"285\" y=\"500\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"297\" y=\"491\">④ 新年计划</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"297\" y=\"508\">xīnnián jìhuà · kế hoạch</text><circle cx=\"301\" cy=\"530\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"535\">参加HSK四级考试</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"549\">cānjiā HSK sì jí kǎoshì</text><circle cx=\"301\" cy=\"564\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"569\">每周运动两次</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"583\">měi zhōu yùndòng liǎng cì</text><circle cx=\"301\" cy=\"598\" fill=\"#2e6b8a\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"603\">趁年轻去中国旅行</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"617\">chèn niánqīng qù zhōngguó lǚxíng</text><rect fill=\"#fff\" height=\"128\" rx=\"12\" stroke=\"#8e44ad\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"440\"></rect><rect fill=\"#8e44ad\" height=\"14\" width=\"250\" x=\"25\" y=\"470\"></rect><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"461\">⑤ 总结</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"478\">zǒngjié · kết luận</text><circle cx=\"41\" cy=\"500\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"505\">目标再小也比没有好</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"519\">mùbiāo zài xiǎo yě bǐ méiyǒu hǎo</text><circle cx=\"41\" cy=\"534\" fill=\"#8e44ad\" r=\"3.5\"></circle><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"539\">总之，一步一个脚印</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"553\">zǒngzhī, yí bù yí ge jiǎoyìn</text></svg></div>",
+"mmtip": "<div class=\"note\"><b>Mẹo:</b> Mỗi nhánh: 1 câu mở + 2 ý + 1 ví dụ có số liệu (mấy lần, mấy cuốn, mấy giờ). Từ nối gợi ý: 一转眼…… → 先说收获 → 第二个收获是 → 当然，也有遗憾 → 新的一年 → 总之.</div>",
+"speech": [
+[
+"一转眼就到年底了。回想起来，这一年过得又快又充实，有收获，也有遗憾。下面我从三个方面来说一说。",
+"yì zhuǎnyǎn jiù dào niándǐ le. huíxiǎng qǐlai, zhè yì nián guò de yòu kuài yòu chōngshí, yǒu shōuhuò, yě yǒu yíhàn. xiàmiàn wǒ cóng sān ge fāngmiàn lái shuō yi shuō.",
+"Chớp mắt đã đến cuối năm. Nhớ lại thì năm nay trôi qua vừa nhanh vừa trọn vẹn, có thành quả, cũng có tiếc nuối. Sau đây mình nói về ba mặt."
+],
+[
+"先说收获。我今年最大的收获是中文进步了。以前我特别怕开口，跟中国朋友说话总是很紧张。今年我每天早上都练习半个小时口语，工作再忙也没停过。现在我已经能用中文聊天、点菜，还看懂了不少中国电影。",
+"xiān shuō shōuhuò. wǒ jīnnián zuì dà de shōuhuò shì zhōngwén jìnbù le. yǐqián wǒ tèbié pà kāikǒu, gēn zhōngguó péngyou shuōhuà zǒngshì hěn jǐnzhāng. jīnnián wǒ měi tiān zǎoshang dōu liànxí bàn ge xiǎoshí kǒuyǔ, gōngzuò zài máng yě méi tíng guo. xiànzài wǒ yǐjīng néng yòng zhōngwén liáotiān, diǎn cài, hái kàn dǒng le bù shǎo zhōngguó diànyǐng.",
+"Trước hết nói về thành quả. Điều mình được nhiều nhất năm nay là tiếng Trung tiến bộ. Trước đây mình rất sợ mở miệng, nói chuyện với bạn Trung Quốc lúc nào cũng căng thẳng. Năm nay sáng nào mình cũng luyện nói nửa tiếng, công việc bận mấy cũng chưa từng nghỉ. Giờ mình đã có thể dùng tiếng Trung để tán gẫu, gọi món, còn xem hiểu khá nhiều phim Trung Quốc."
+],
+[
+"第二个收获是我学会了照顾自己。以前我经常熬夜，现在我尽量十二点以前睡觉，周末去公园跑跑步。身体好了，心情也好了很多。",
+"dì-èr ge shōuhuò shì wǒ xuéhuì le zhàogù zìjǐ. yǐqián wǒ jīngcháng áoyè, xiànzài wǒ jǐnliàng shí’èr diǎn yǐqián shuìjiào, zhōumò qù gōngyuán pǎopao bù. shēntǐ hǎo le, xīnqíng yě hǎo le hěn duō.",
+"Thành quả thứ hai là mình học được cách chăm sóc bản thân. Trước đây mình hay thức khuya, giờ cố gắng ngủ trước 12 giờ, cuối tuần ra công viên chạy bộ. Sức khoẻ tốt lên, tâm trạng cũng tốt hơn nhiều."
+],
+[
+"当然，也有遗憾。年初我立了很多flag，比如每个月读两本书、学会游泳。可是我三天打鱼，两天晒网，很多计划果然都没完成。说起来，最大的问题就是拖延，总觉得明天再做也来得及。",
+"dāngrán, yě yǒu yíhàn. niánchū wǒ lì le hěn duō flag, bǐrú měi ge yuè dú liǎng běn shū, xuéhuì yóuyǒng. kěshì wǒ sān tiān dǎ yú, liǎng tiān shài wǎng, hěn duō jìhuà guǒrán dōu méi wánchéng. shuō qǐlai, zuì dà de wèntí jiù shì tuōyán, zǒng juéde míngtiān zài zuò yě láidejí.",
+"Tất nhiên cũng có tiếc nuối. Đầu năm mình đặt rất nhiều mục tiêu, ví dụ mỗi tháng đọc hai cuốn sách, học bơi. Nhưng mình lúc làm lúc bỏ, quả nhiên nhiều kế hoạch đều không hoàn thành. Nói ra thì vấn đề lớn nhất chính là trì hoãn, lúc nào cũng nghĩ mai làm cũng kịp."
+],
+[
+"新的一年，我不想再立大flag了，只给自己定了三个小目标：第一，参加HSK四级考试；第二，每周运动两次；第三，趁年轻去中国旅行一次，用中文跟当地人聊聊天。",
+"xīn de yì nián, wǒ bù xiǎng zài lì dà flag le, zhǐ gěi zìjǐ dìng le sān ge xiǎo mùbiāo: dì-yī, cānjiā HSK sì jí kǎoshì; dì-èr, měi zhōu yùndòng liǎng cì; dì-sān, chèn niánqīng qù zhōngguó lǚxíng yí cì, yòng zhōngwén gēn dāngdìrén liáoliao tiān.",
+"Năm mới, mình không muốn đặt mục tiêu lớn nữa, chỉ đặt cho mình ba mục tiêu nhỏ: một, thi HSK4; hai, mỗi tuần vận động hai lần; ba, tranh thủ lúc còn trẻ đi du lịch Trung Quốc một lần, dùng tiếng Trung trò chuyện với người địa phương."
+],
+[
+"总之，我觉得目标再小，也比没有目标好。只要每天进步一点点，一步一个脚印，明年的我一定会比今年更好。谢谢！",
+"zǒngzhī, wǒ juéde mùbiāo zài xiǎo, yě bǐ méiyǒu mùbiāo hǎo. zhǐyào měi tiān jìnbù yìdiǎndiǎn, yí bù yí ge jiǎoyìn, míngnián de wǒ yídìng huì bǐ jīnnián gèng hǎo. xièxie!",
+"Tóm lại, mình nghĩ mục tiêu dù nhỏ cũng hơn là không có mục tiêu. Chỉ cần mỗi ngày tiến bộ một chút, vững vàng từng bước, mình của năm sau nhất định sẽ tốt hơn năm nay. Cảm ơn!"
+]
+],
+"warnB7": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · 说的时候注意</div><div class=\"wi\"><b>Biến điệu 一/不:</b> 一转眼 <b>yì</b> zhuǎnyǎn, 一点点 <b>yì</b>diǎndiǎn, 一步一个 <b>yí</b> bù <b>yí</b> ge, 一次 <b>yí</b> cì, 一定 <b>yí</b>dìng; 不想 <b>bù</b> xiǎng, 不少 <b>bù</b> shǎo. 第一 dì-<b>yī</b> giữ thanh 1. 说一说 shuō <b>yi</b> shuō (一 đọc nhẹ).</div><div class=\"wi\"><b>Âm khó:</b> 充实 <b>ch</b>ōng<b>sh</b>í (hai âm uốn lưỡi liền nhau); 熬夜 <b>áo</b>yè; 尽量 <b>jǐn</b>liàng (không phải jìn); 来得及 lái<b>de</b>jí (得 đọc nhẹ).</div><div class=\"wi\"><b>Đừng “đọc sách”:</b> nói 第一、第二、第三 rõ ràng giúp giám khảo theo dõi, nhưng đừng đọc thuộc lòng như máy — dừng ngắn sau mỗi ý, nhìn vào sơ đồ để nhớ ý tiếp theo.</div></div>",
+"quotes": [
+{
+"src": "苏轼《定风波·莫听穿林打叶声》(1082) — từ đời Tống, viết năm thứ ba bị biếm ra Hoàng Châu",
+"zh": "回首向来萧瑟处，归去，也无风雨也无晴。",
+"py": "huíshǒu xiànglái xiāosè chù, guī qù, yě wú fēngyǔ yě wú qíng.",
+"vi": "Ngoảnh lại nơi vừa trải qua gió mưa tiêu điều — thôi, về thôi: chẳng còn mưa gió, cũng chẳng có nắng.",
+"n": "Tô Đông Pha gặp mưa giữa đường, bạn đồng hành ai cũng nhếch nhác, riêng ông thong thả bước. Lúc trời tạnh nhìn lại, ông thấy mưa hay nắng đều đã qua, lòng bình thản. Người trẻ Trung Quốc rất hay trích câu này khi <b>复盘</b> một năm vất vả: nhìn lại thì mọi sóng gió đều nhẹ nhàng. 回首 = ngoảnh đầu; 萧瑟 xiāosè = tiêu điều. Câu nổi tiếng không kém trong cùng bài: <b>一蓑烟雨任平生</b>."
+},
+{
+"src": "电影《肖申克的救赎》(The Shawshank Redemption, 1994) — bản phụ đề tiếng Trung phổ biến nhất, phim được giới trẻ TQ chấm điểm rất cao trên 豆瓣",
+"zh": "希望是美好的，也许是人间至善，而美好的事物永不消逝。",
+"py": "xīwàng shì měihǎo de, yěxǔ shì rénjiān zhì shàn, ér měihǎo de shìwù yǒng bù xiāoshì.",
+"vi": "Hy vọng là điều tốt đẹp, có lẽ là điều tốt đẹp nhất trên đời, và những điều tốt đẹp thì không bao giờ mất đi.",
+"n": "Andy viết câu này trong thư gửi bạn tù Red — người từng nói “希望是危险的东西” (hy vọng là thứ nguy hiểm). Cuối năm nhiều người đăng câu này lên 朋友圈 để tự nhắc: dù flag có đổ, vẫn giữ hy vọng cho năm mới. 至善 = điều thiện cao nhất; 消逝 xiāoshì = tan biến."
+},
+{
+"src": "电影《阿甘正传》(Forrest Gump, 1994) — câu thoại của mẹ Forrest, bản dịch tiếng Trung quen thuộc",
+"zh": "人生就像一盒巧克力，你永远不知道下一块会是什么味道。",
+"py": "rénshēng jiù xiàng yì hé qiǎokèlì, nǐ yǒngyuǎn bù zhīdào xià yí kuài huì shì shénme wèidào.",
+"vi": "Đời người giống như một hộp sô-cô-la, bạn không bao giờ biết viên tiếp theo sẽ có vị gì.",
+"n": "Giống Chu Tình trong bài đọc: thành quả lớn nhất năm lại không nằm trong danh sách! Câu này có vài bản dịch (人生/生活就像……; “你永远不知道会尝到哪种滋味”) — ý giống nhau, bản trên phổ biến nhất. Chú ý: 一盒 <b>yì</b> hé, 下一块 xià <b>yí</b> kuài."
+}
+],
+"ex": [
+{
+"title": "Bài 1. Chọn từ điền vào chỗ trống",
+"box": "遗憾 · 拖延 · 收获 · 倒计时 · 报名 · 存款 · 效率 · 许愿",
+"qs": [
+"这次旅行虽然很累，但是____很大，我认识了很多新朋友。",
+"你别再____了，这个报告明天就要交！",
+"离新年只剩十秒了，大家一起____！",
+"我已经在网上____了，三月参加HSK四级考试。",
+"一边看手机一边工作，____当然很低。",
+"吹蜡烛以前，先闭上眼睛____吧。",
+"没能去看那场演唱会，是我今年最大的____。",
+"他每个月都存一点儿钱，现在已经有三万块____了。"
+],
+"ans": [
+[
+"1. 这次旅行虽然很累，但是<u><b>收获</b></u>很大，我认识了很多新朋友。",
+"zhè cì lǚxíng suīrán hěn lèi, dànshì shōuhuò hěn dà, wǒ rènshi le hěn duō xīn péngyou.",
+"Chuyến đi này tuy mệt nhưng thu được rất nhiều, mình quen được nhiều bạn mới. — “… rất lớn” + ví dụ quen bạn mới → 收获 (thành quả)."
+],
+[
+"2. 你别再<u><b>拖延</b></u>了，这个报告明天就要交！",
+"nǐ bié zài tuōyán le, zhège bàogào míngtiān jiù yào jiāo!",
+"Đừng trì hoãn nữa, bản báo cáo này mai phải nộp rồi! — 别再……了 + hạn nộp gấp → 拖延."
+],
+[
+"3. 离新年只剩十秒了，大家一起<u><b>倒计时</b></u>！",
+"lí xīnnián zhǐ shèng shí miǎo le, dàjiā yìqǐ dàojìshí!",
+"Chỉ còn 10 giây nữa là năm mới, mọi người cùng đếm ngược! — còn 10 giây → đếm ngược."
+],
+[
+"4. 我已经在网上<u><b>报名</b></u>了，三月参加HSK四级考试。",
+"wǒ yǐjīng zài wǎngshang bàomíng le, sān yuè cānjiā HSK sì jí kǎoshì.",
+"Mình đã đăng ký trên mạng rồi, tháng 3 thi HSK4. — trước khi thi phải đăng ký → 报名."
+],
+[
+"5. 一边看手机一边工作，<u><b>效率</b></u>当然很低。",
+"yìbiān kàn shǒujī yìbiān gōngzuò, xiàolǜ dāngrán hěn dī.",
+"Vừa xem điện thoại vừa làm việc thì năng suất đương nhiên thấp. — “… thấp” đi với 效率."
+],
+[
+"6. 吹蜡烛以前，先闭上眼睛<u><b>许愿</b></u>吧。",
+"chuī làzhú yǐqián, xiān bì shang yǎnjing xǔyuàn ba.",
+"Trước khi thổi nến, nhắm mắt ước một điều đi. — nhắm mắt trước khi thổi nến → 许愿."
+],
+[
+"7. 没能去看那场演唱会，是我今年最大的<u><b>遗憾</b></u>。",
+"méi néng qù kàn nà chǎng yǎnchànghuì, shì wǒ jīnnián zuì dà de yíhàn.",
+"Không đi xem được buổi hoà nhạc ấy là điều tiếc nhất của mình năm nay. — việc không làm được → 遗憾 (tiếc nuối)."
+],
+[
+"8. 他每个月都存一点儿钱，现在已经有三万块<u><b>存款</b></u>了。",
+"tā měi ge yuè dōu cún yìdiǎnr qián, xiànzài yǐjīng yǒu sānwàn kuài cúnkuǎn le.",
+"Mỗi tháng anh ấy đều để dành một ít, giờ đã có 30.000 tệ tiền tiết kiệm. — số tiền + danh từ → 存款."
+]
+],
+"type": "pick",
+"opts": [
+"遗憾",
+"拖延",
+"收获",
+"倒计时",
+"报名",
+"存款",
+"效率",
+"许愿"
+],
+"key": [
+2,
+1,
+3,
+4,
+6,
+7,
+0,
+5
+]
+},
+{
+"title": "Bài 2. Chọn cấu trúc thích hợp",
+"box": "起来 · 再 · 趁 · 总算 · 果然 · 总之",
+"qs": [
+"回想____，这一年我真的成长了很多。",
+"工作____忙，你也要按时吃饭。",
+"____元旦放假，我们去海边玩儿吧！",
+"等了一个多小时，出租车____来了。",
+"天气预报说今天有雨，下午____下雨了。",
+"有开心，也有难过，____，这是不平凡的一年。"
+],
+"ans": [
+[
+"1. 回想<u><b>起来</b></u>，这一年我真的成长了很多。",
+"huíxiǎng qǐlai, zhè yì nián wǒ zhēn de chéngzhǎng le hěn duō.",
+"Nhớ lại thì năm nay mình thực sự trưởng thành nhiều. — 回想起来 = nhớ lại thì thấy."
+],
+[
+"2. 工作<u><b>再</b></u>忙，你也要按时吃饭。",
+"gōngzuò zài máng, nǐ yě yào ànshí chī fàn.",
+"Công việc dù bận mấy, em cũng phải ăn đúng giờ. — vế sau có 也 → 再……也……."
+],
+[
+"3. <u><b>趁</b></u>元旦放假，我们去海边玩儿吧！",
+"chèn yuándàn fàngjià, wǒmen qù hǎibiān wánr ba!",
+"Nhân dịp nghỉ Tết Dương lịch, mình ra biển chơi đi! — tranh thủ một dịp thuận lợi → 趁."
+],
+[
+"4. 等了一个多小时，出租车<u><b>总算</b></u>来了。",
+"děng le yí ge duō xiǎoshí, chūzūchē zǒngsuàn lái le.",
+"Đợi hơn một tiếng, cuối cùng taxi cũng tới. — chờ lâu rồi thở phào → 总算."
+],
+[
+"5. 天气预报说今天有雨，下午<u><b>果然</b></u>下雨了。",
+"tiānqì yùbào shuō jīntiān yǒu yǔ, xiàwǔ guǒrán xià yǔ le.",
+"Dự báo nói hôm nay có mưa, buổi chiều quả nhiên mưa thật. — đúng như dự báo → 果然."
+],
+[
+"6. 有开心，也有难过，<u><b>总之</b></u>，这是不平凡的一年。",
+"yǒu kāixīn, yě yǒu nánguò, zǒngzhī, zhè shì bù píngfán de yì nián.",
+"Có vui, cũng có buồn, tóm lại đây là một năm không bình thường. — gom ý, kết luận → 总之."
+]
+],
+"type": "pick",
+"opts": [
+"起来",
+"再",
+"趁",
+"总算",
+"果然",
+"总之"
+],
+"key": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+},
+{
+"title": "Bài 3. Chọn chữ đúng",
+"box": "",
+"qs": [
+"我的新年（愿 / 原 / 源）望是去中国留学。",
+"（愿 / 原 / 源）来你也喜欢这个歌手！",
+"没能去看海，真是太（遗 / 贵 / 遣）憾了。",
+"我很后（悔 / 梅 / 海），没早点儿开始存钱。",
+"今年我们去广场（跨 / 夸 / 垮）年吧！",
+"老师（跨 / 夸 / 垮）我中文进步很大。"
+],
+"ans": [
+[
+"1. 我的新年<u><b>愿</b></u>望是去中国留学。",
+"wǒ de xīnnián yuànwàng shì qù zhōngguó liúxué.",
+"Điều ước năm mới của mình là đi du học Trung Quốc. — mong ước có 心 → 愿."
+],
+[
+"2. <u><b>原</b></u>来你也喜欢这个歌手！",
+"yuánlái nǐ yě xǐhuan zhège gēshǒu!",
+"Hoá ra bạn cũng thích ca sĩ này! — 原来 = hoá ra, không có tim, không có nước."
+],
+[
+"3. 没能去看海，真是太<u><b>遗</b></u>憾了。",
+"méi néng qù kàn hǎi, zhēn shì tài yíhàn le.",
+"Không đi ngắm biển được, thật tiếc quá. — 遗憾 có 辶."
+],
+[
+"4. 我很后<u><b>悔</b></u>，没早点儿开始存钱。",
+"wǒ hěn hòuhuǐ, méi zǎo diǎnr kāishǐ cún qián.",
+"Mình rất hối hận vì không bắt đầu tiết kiệm sớm hơn. — cảm xúc trong lòng → 忄 悔."
+],
+[
+"5. 今年我们去广场<u><b>跨</b></u>年吧！",
+"jīnnián wǒmen qù guǎngchǎng kuànián ba!",
+"Năm nay mình ra quảng trường đón giao thừa nhé! — “bước qua” năm → 足 跨."
+],
+[
+"6. 老师<u><b>夸</b></u>我中文进步很大。",
+"lǎoshī kuā wǒ zhōngwén jìnbù hěn dà.",
+"Cô giáo khen tiếng Trung của mình tiến bộ nhiều. — khen → 夸 (không có bộ)."
+]
+],
+"type": "choice",
+"key": [
+"愿",
+"原",
+"遗",
+"悔",
+"跨",
+"夸"
+],
+"choices": [
+[
+"愿",
+"原",
+"源"
+],
+[
+"愿",
+"原",
+"源"
+],
+[
+"遗",
+"贵",
+"遣"
+],
+[
+"悔",
+"梅",
+"海"
+],
+[
+"跨",
+"夸",
+"垮"
+],
+[
+"跨",
+"夸",
+"垮"
+]
+]
+},
+{
+"title": "Bài 4. Sửa câu sai",
+"box": "",
+"qs": [
+"我终于实现了今天的作业。",
+"工作再忙，也我每天学中文。",
+"这一年我过地很充实。",
+"我早就猜到他会迟到，他竟然迟到了。",
+"新的一年，我要放一个目标：考HSK四级。"
+],
+"ans": [
+[
+"1. ✗ 我终于实现了今天的作业。 → ✓ 我终于<u><b>完成</b></u>了今天的作业。",
+"wǒ zhōngyú wánchéng le jīntiān de zuòyè.",
+"Cuối cùng mình cũng làm xong bài tập hôm nay. — 实现 chỉ đi với 梦想/目标/愿望; bài tập, nhiệm vụ dùng 完成."
+],
+[
+"2. ✗ 工作再忙，也我每天学中文。 → ✓ 工作再忙，<u><b>我也</b></u>每天学中文。",
+"gōngzuò zài máng, wǒ yě měi tiān xué zhōngwén.",
+"Công việc dù bận mấy, mỗi ngày mình cũng học tiếng Trung. — 也 là phó từ, phải đứng sau chủ ngữ 我."
+],
+[
+"3. ✗ 这一年我过地很充实。 → ✓ 这一年我过<u><b>得</b></u>很充实。",
+"zhè yì nián wǒ guò de hěn chōngshí.",
+"Năm nay mình sống rất trọn vẹn. — bổ ngữ trạng thái sau động từ 过 dùng 得."
+],
+[
+"4. ✗ ……，他竟然迟到了。 → ✓ 我早就猜到他会迟到，他<u><b>果然</b></u>迟到了。",
+"wǒ zǎo jiù cāi dào tā huì chídào, tā guǒrán chídào le.",
+"Mình đoán từ trước là cậu ấy sẽ đến muộn, quả nhiên cậu ấy đến muộn thật. — đã đoán trước → 果然; 竟然 chỉ dùng khi bất ngờ."
+],
+[
+"5. ✗ 我要放一个目标 → ✓ 新的一年，我要<u><b>定</b></u>一个目标：考HSK四级。",
+"xīn de yì nián, wǒ yào dìng yí ge mùbiāo: kǎo HSK sì jí.",
+"Năm mới, mình muốn đặt một mục tiêu: thi HSK4. — “đặt mục tiêu” = 定/制定目标, không dịch “đặt” thành 放."
+]
+],
+"type": "reveal"
+},
+{
+"title": "Bài 5. Sắp xếp thành câu hoàn chỉnh",
+"box": "",
+"qs": [
+"也 / 再忙 / 每天运动 / 工作 / 我",
+"多出去走走 / 年轻 / 趁",
+"总算 / 考了三次 / 驾照 / 他 / 拿到了",
+"又 / 我的flag / 倒了 / 果然"
+],
+"ans": [
+[
+"1. 工作再忙，我也每天运动。",
+"gōngzuò zài máng, wǒ yě měi tiān yùndòng.",
+"Công việc dù bận mấy, mỗi ngày mình cũng vận động."
+],
+[
+"2. 趁年轻多出去走走。",
+"chèn niánqīng duō chūqu zǒuzou.",
+"Tranh thủ lúc còn trẻ hãy đi đây đi đó nhiều."
+],
+[
+"3. 考了三次，他总算拿到了驾照。",
+"kǎo le sān cì, tā zǒngsuàn ná dào le jiàzhào.",
+"Thi ba lần, cuối cùng anh ấy cũng lấy được bằng lái."
+],
+[
+"4. 我的flag果然又倒了。",
+"wǒ de flag guǒrán yòu dǎo le.",
+"Mục tiêu của mình quả nhiên lại toang rồi."
+]
+],
+"type": "order",
+"tokens": [
+[
+"也",
+"再忙",
+"每天运动",
+"工作",
+"我"
+],
+[
+"多出去走走",
+"年轻",
+"趁"
+],
+[
+"总算",
+"考了三次",
+"驾照",
+"他",
+"拿到了"
+],
+[
+"又",
+"我的flag",
+"倒了",
+"果然"
+]
+]
+},
+{
+"title": "Bài 6. Nối từ lóng với nghĩa",
+"box": "",
+"qs": [],
+"ans": [
+[
+"1–c：每年一月，大家都爱立flag。",
+"měi nián yī yuè, dàjiā dōu ài lì flag.",
+"1–c: Tháng 1 năm nào mọi người cũng thích cắm cờ mục tiêu."
+],
+[
+"2–d：项目结束以后，我们开会复盘。",
+"xiàngmù jiéshù yǐhòu, wǒmen kāihuì fùpán.",
+"2–d: Dự án kết thúc, chúng tôi họp rút kinh nghiệm."
+],
+[
+"3–e：休息够了，明天继续搞钱！",
+"xiūxi gòu le, míngtiān jìxù gǎo qián!",
+"3–e: Nghỉ đủ rồi, mai tiếp tục kiếm tiền!"
+],
+[
+"4–f：他又中奖了，真是个锦鲤！",
+"tā yòu zhòngjiǎng le, zhēn shì ge jǐnlǐ!",
+"4–f: Cậu ấy lại trúng thưởng, đúng là người may mắn!"
+],
+[
+"5–a：最近太水逆了，做什么都不顺。",
+"zuìjìn tài shuǐnì le, zuò shénme dōu bú shùn.",
+"5–a: Dạo này đen quá, làm gì cũng không suôn sẻ."
+],
+[
+"6–b：换工作也没关系，人生是旷野。",
+"huàn gōngzuò yě méi guānxi, rénshēng shì kuàngyě.",
+"6–b: Đổi việc cũng chẳng sao, đời còn rộng lắm."
+]
+],
+"type": "match",
+"key": [
+"c",
+"d",
+"e",
+"f",
+"a",
+"b"
+],
+"pairs": [
+[
+"立flag",
+"a",
+"vận xui liên tiếp"
+],
+[
+"复盘",
+"b",
+"đời còn nhiều lối đi"
+],
+[
+"搞钱",
+"c",
+"tuyên bố mục tiêu (dễ toang)"
+],
+[
+"锦鲤",
+"d",
+"nhìn lại để rút kinh nghiệm"
+],
+[
+"水逆",
+"e",
+"kiếm tiền"
+],
+[
+"人生是旷野",
+"f",
+"người cực kỳ may mắn"
+]
+]
+},
+{
+"title": "Bài 7. Dịch sang tiếng Trung",
+"box": "",
+"qs": [
+"Chớp mắt đã cuối năm rồi, nhớ lại thì năm nay mình thu được không ít.",
+"Dù bận đến mấy, mỗi ngày mình cũng học 10 từ mới.",
+"Nhân dịp nghỉ Tết Dương lịch, mình muốn viết một bản tổng kết năm.",
+"Quả nhiên mục tiêu của cậu ấy lại “toang” rồi."
+],
+"ans": [
+[
+"1. 一转眼就到年底了，回想起来，今年我的收获不少。",
+"yì zhuǎnyǎn jiù dào niándǐ le, huíxiǎng qǐlai, jīnnián wǒ de shōuhuò bù shǎo.",
+""
+],
+[
+"2. 再忙，我每天也学十个生词。",
+"zài máng, wǒ měi tiān yě xué shí ge shēngcí.",
+""
+],
+[
+"3. 趁元旦放假，我想写一个年度总结。",
+"chèn yuándàn fàngjià, wǒ xiǎng xiě yí ge niándù zǒngjié.",
+""
+],
+[
+"4. 他的flag果然又倒了。",
+"tā de flag guǒrán yòu dǎo le.",
+""
+]
+],
+"type": "reveal"
+}
+],
+"jiyu": "<div class=\"jiyu\"><div class=\"tt\">老师寄语 · 作业 <span>lǎoshī jìyǔ · zuòyè</span></div><div class=\"zh\">林，一年就像一盒巧克力，有甜也有苦。flag倒了没关系，重要的是你又站起来了。这个元旦，给自己写一个真正的年终复盘，用中文写！写完拍照发给我，我一个字一个字帮你改。</div><div class=\"py\">lín, yì nián jiù xiàng yì hé qiǎokèlì, yǒu tián yě yǒu kǔ. flag dǎo le méi guānxi, zhòngyào de shì nǐ yòu zhàn qǐlai le. zhège yuándàn, gěi zìjǐ xiě yí ge zhēnzhèng de niánzhōng fùpán, yòng zhōngwén xiě! xiě wán pāi zhào fā gěi wǒ, wǒ yí ge zì yí ge zì bāng nǐ gǎi.</div><div class=\"vi\">→ Linh, một năm giống như hộp sô-cô-la, có ngọt có đắng. Mục tiêu đổ cũng chẳng sao, quan trọng là em lại đứng dậy. Tết Dương lịch này, hãy viết cho mình một bản nhìn lại năm qua thật sự — bằng tiếng Trung! Viết xong chụp ảnh gửi cô, cô sẽ sửa cho em từng chữ một.</div><ol class=\"hw\"><li>Viết 年终复盘 khoảng 150–200 chữ: 2 thành quả (mỗi cái 1 ví dụ có số liệu), 1 tiếc nuối, 3 mục tiêu nhỏ cho 2027. Bắt buộc dùng <b>回想起来, 再……也……, 总算, 果然, 总之</b>.</li><li>Ghi âm bài nói B7 của chính em (không đọc bài mẫu!), canh đồng hồ 1 phút 30 giây – 2 phút. Nghe lại, đánh dấu chỗ sai thanh điệu của 一/不.</li><li>Làm một 愿望清单 bằng tiếng Trung, dán lên bàn học — mỗi tuần đánh dấu ✓ việc đã làm được.</li></ol><div class=\"note\">Hôm nay cô dạy em <b>V+起来</b> và <b>总之</b> — hai “khung” giúp bài nói HSKK có đầu có đuôi: mở bằng 回想起来, kết bằng 总之. Còn <b>再……也……</b> và <b>趁</b> thì chính là tinh thần năm mới: bận mấy cũng học, tranh thủ lúc còn trẻ. 新年快乐，加油！</div></div>"
+}

@@ -1,5 +1,16 @@
 [
 {
+"id": "24-12",
+"date": "24/12/2026",
+"title": "年终复盘",
+"full": "年终复盘：跨年、年度总结和新年flag",
+"py": "niánzhōng fùpán: kuànián, niándù zǒngjié hé xīnnián flag",
+"vi": "Tổng kết năm, đón giao thừa & đặt mục tiêu năm mới",
+"n": 9,
+"ic": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 88V14\" stroke=\"#33414c\" stroke-width=\"4\"/><path d=\"M30 16h46l-10 14l10 14H30\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M18 88h28\" stroke=\"#33414c\" stroke-width=\"4\"/><text x=\"40\" y=\"35\" font-size=\"11\" fill=\"#fff\" font-weight=\"700\" font-family=\"Fira Sans\">2027</text></svg>",
+"icw": "立flag"
+},
+{
 "id": "17-12",
 "date": "17/12/2026",
 "title": "今天吃什么？",
