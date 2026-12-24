@@ -22,6 +22,15 @@
      "topic": "Nhờ giúp đỡ và giúp người khác, đi lại hằng ngày (xe đạp, xe điện), tiện ích trong ga tàu điện ngầm",
      "n": 9,
      "ic": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"26\" cy=\"68\" r=\"14\" stroke=\"#33414c\" stroke-width=\"3.5\"/><circle cx=\"74\" cy=\"68\" r=\"14\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M26 68l16-30h22l10 30M42 38l-4-8h-8M58 38l6-12h10\" stroke=\"#3c8d40\" stroke-width=\"3.5\"/><path d=\"M46 68l12-30\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M36 14c4-6 12-6 16 0 4-6 12-6 16 0 0 8-16 16-16 16S36 22 36 14z\" fill=\"#fbe0db\" stroke=\"#c0392b\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+     "id": 5,
+     "zh": "“不怕辣”和“怕不辣”",
+     "py": "“bú pà là” hé “pà bú là”",
+     "vi": "“Không sợ cay” và “sợ không cay”",
+     "topic": "Thói quen ăn uống, khẩu vị chua cay mặn ngọt, tụ tập ăn uống và chia tiền, phép xếp chỗ ngồi trên bàn tiệc",
+     "n": 9,
+     "ic": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 52h76c0 20-14 34-30 34H42C26 86 12 72 12 52z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3.5\"/><path d=\"M20 52c4-9 16-14 30-14s26 5 30 14z\" fill=\"#fbe0db\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M34 45c2-14 12-22 26-23-2 13-10 22-20 25-3 1-6 0-6-2z\" fill=\"#c0392b\" stroke=\"#c0392b\" stroke-width=\"2\"/><path d=\"M60 22c1-5 4-8 9-9\" stroke=\"#3c8d40\" stroke-width=\"4\"/><path d=\"M60 47c4-3 8-3 12 0\" stroke=\"#3c8d40\" stroke-width=\"3\"/><path d=\"M26 34c-4-5 4-8 0-14M80 38c-4-5 4-8 0-14\" stroke=\"#3a9ad9\" stroke-width=\"3\"/><path d=\"M36 92h28\" stroke=\"#33414c\" stroke-width=\"3.5\"/></svg>"
     }
    ]
   },
