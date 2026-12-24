@@ -342,6 +342,23 @@ a.go2{text-decoration:none;color:#fff}
 .txsel select{min-height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px;font-size:16px;font-family:inherit;max-width:78vw}
 .gtc .ff .txt{width:auto;min-width:104px;height:104px;padding:0 10px;font-size:40px}
 .gtc .ff .txt.long{font-size:32px}
+/* máy tính: thẻ từ, chữ Hán ở đề mục và ví dụ to hơn */
+@media(min-width:1000px){
+ .cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+ .fc{container-type:inline-size;height:auto;display:grid}
+ .fi{display:grid;height:auto;min-height:300px}
+ .ff,.fb{position:relative;inset:auto;grid-area:1/1;padding:12px;overflow-wrap:anywhere}
+ .ff .txt,.gtc .ff .txt,.gtc .ff .txt.long{width:auto;min-width:140px;height:auto;min-height:140px;padding:8px;font-size:max(34px,min(80px,calc(78cqw/var(--n,2))));line-height:1.2}
+ .ff .cw{font-size:max(32px,min(54px,calc(82cqw/var(--n,2))))}
+ .fb .cw{font-size:42px}.fb .cp{font-size:23px}.fb .cl{font-size:15px}
+ .fb .cm{font-size:19px}.fb .ct{font-size:16.5px}
+ .dk .fc{height:auto}.dk .fi{min-height:380px}
+ .dk .ff .txt{font-size:min(100px,calc(80cqw/var(--n,2)));min-height:170px;min-width:170px}.dk .ff .cw{font-size:min(68px,calc(80cqw/var(--n,2)))}
+ .dk .fb .cw{font-size:54px}.dk .fb .cp{font-size:27px}.dk .fb .cm{font-size:22px}.dk .fb .ct{font-size:18px}
+ h2 .hh{font-size:36px}h3 .hh{font-size:29px}h3 .zh{font-size:32px;line-height:1.4}
+ .gt{font-size:32px;line-height:1.4}.ph .hz{font-size:38px}
+ .ex .zh{font-size:29px;line-height:1.55}
+}
 /* điện thoại: thẻ từ, chữ Hán ở đề mục và ví dụ to hơn */
 @media(max-width:999px){
  .fc{container-type:inline-size;height:auto;display:grid}
