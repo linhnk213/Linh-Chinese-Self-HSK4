@@ -434,6 +434,17 @@ a.go2{text-decoration:none;color:#fff}
  .ghero .tgrid{gap:4px;margin:0;flex-wrap:nowrap}.ghero .tgrid span{width:38px;font-size:25px}.ghero .tgrid span.p{width:auto;aspect-ratio:auto}
  .ghero h1{font-size:clamp(17px,4.6vw,21px);line-height:1.25}
  .ghero p{display:none}
+ .ltop{padding:2px 0 12px}.ltop .kx{display:none}
+ .ltop .lhead{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center}.ltop .lhl{display:contents}
+ .ltop .lhl>*{grid-column:1/-1}
+ .ltop .tbtn{grid-column:1;justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
+ .ltop .bkick{grid-column:2;grid-row:1;margin:0;font-size:14px}
+ .ltop h1{grid-column:1;grid-row:2;margin:8px 0 0;font-size:23px;line-height:1.25}
+ .ltop .py{grid-column:1;grid-row:3;font-size:15px;line-height:1.35}.ltop .sub{grid-row:4;font-size:14.5px;line-height:1.4;margin-top:2px}
+ .ltop .lic{grid-column:2;grid-row:2/4;justify-self:end;align-self:start;width:54px;height:54px;margin:8px 0 0;border-radius:12px}.ltop .lic svg{width:46px;height:46px}
+ .ltop .lic.cov{height:auto}.ltop .lic.cov img{width:44px}
+ section h2{font-size:clamp(20px,5.4vw,23px);margin:14px 0 8px}section h2 .n{font-size:15px;height:30px;min-width:38px;margin-right:6px}section h2 .hh{font-size:clamp(22px,6vw,26px)}
+ section .sb h3{font-size:20px}section .sb h3 .zh,section .sb h3 .hh{font-size:24px}
  .nhero{padding:2px 0 14px}
  .nhero .wrap{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}
  .nhero .tbtn{justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
@@ -483,7 +494,7 @@ function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L
 /* ---------- lesson shell (dùng chung cho mọi loại bài) ---------- */
 function shell(o){
  const done=store.get('done',{})[o.id]||[];
- app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div style="margin-top:12px;opacity:.9">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
+ app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div class="bkick">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
  <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${o.secs.map(s=>`<a href="#" data-go="${s.c}">${s.c} · ${s.s.replace(/([一-鿿][一-鿿&＆ ]*[一-鿿]|[一-鿿])/g,'<span class="tz">$1</span>')}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
  <div class="content"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label>${o.goals?`<div class="box2"><b>Mục tiêu bài học</b>${o.goals}</div>`:''}${o.pre||''}
  ${o.secs.map(s=>`<section id="${s.c}"><div class="sh"><h2><span class="n">${s.c}</span>${s.t}</h2><button type="button" class="cls" data-cls="${s.c}">Đóng ✕</button></div><div class="sb">${s.h}<button type="button" class="done-btn${done.includes(s.c)?' on':''}" data-sec="${s.c}">${done.includes(s.c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button><button type="button" class="cls2" data-cls="${s.c}">Đóng mục này ↑</button></div></section>`).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div></div>`;
@@ -524,7 +535,7 @@ function jsonLesson(L){const R=L.reading;
  const titles={A1:'Thẻ từ vựng chủ đề 词汇图卡',A2:'Ngữ pháp HSK4 语法',A3:L.titleA3||'Tiếng lóng của dân mạng 网络热词',A4:'Chữ dễ nhầm 易混字',A5:'Đoạn đọc 阅读：'+R.title,B6:'Phản xạ nhanh 快速反应',B7:'Bài nói mini — HSKK trung cấp, phần 3',B8:'Câu trích dẫn nổi tiếng 名句',B9:'Bài tập tổng hợp 练习'};
  return SECS.map(s=>({c:s[0],s:s[1],t:titles[s[0]],h:body[s[0]]}))}
 function ncLesson(L){
- const ie=INDEX.find(e=>e.id===L.id)||{};shell({id:L.id,ic:ie.ic,back:'nc',backLabel:'Bài nâng cao',kicker:`${L.date} · Tự học nâng cao HSK4 (HSK 3.0)`,full:L.full,py:L.py,vi:L.vi,goals:L.goals,
+ const ie=INDEX.find(e=>e.id===L.id)||{};shell({id:L.id,ic:ie.ic,back:'nc',backLabel:'Bài nâng cao',kicker:`${L.date}<span class="kx"> · Tự học nâng cao HSK4 (HSK 3.0)</span>`,full:L.full,py:L.py,vi:L.vi,goals:L.goals,
   pre:L.fmt==='html'?L.pre:(L.teacher||'')+(L.culture||''),secs:L.fmt==='html'?L.secs:jsonLesson(L)})}
 
 /* ---------- bài giáo trình (新HSK教程) ---------- */
@@ -547,7 +558,7 @@ function gtLesson(L,book){
   if(p.type==='book')b=`<button class="show" type="button">Xem đáp án</button><div class="ans" hidden><table class="tbl"><tbody>${p.items.map(r=>`<tr><td>${r[0]}</td><td><div class="zh">${r[1]}</div>${r[2]?`<div class="py">${r[2]}</div>`:''}<div class="vi">${r[3]}</div></td></tr>`).join('')}</tbody></table></div>`;
   const m=p.title.match(/^Phần\s*(\d+)\s*·\s*([^—]+?)\s*(?:—\s*(.*))?$/)||[];
   return {c:'P'+(pi+1),s:m[2]?m[2].trim():(/SGK/.test(p.title)?'Đáp án SGK':p.title.split(' · ')[0]),t:p.title,h:`<p class="intro">${p.ins||''}</p>${b}`}});
- const le=book.lessons.find(x=>x.id===L.id)||{};shell({id:'gt-'+book.key+'-'+L.id,ic:le.ic||`<img src="assets/book-${book.key}.jpg" alt="">`,cover:le.ic?0:1,back:'gt-'+book.key,backLabel:book.name,kicker:`Giáo trình ${book.full} · Lesson ${L.id}`,full:L.zh,py:L.py,vi:L.vi+' — '+L.topic,goals:'',pre:'',
+ const le=book.lessons.find(x=>x.id===L.id)||{};shell({id:'gt-'+book.key+'-'+L.id,ic:le.ic||`<img src="assets/book-${book.key}.jpg" alt="">`,cover:le.ic?0:1,back:'gt-'+book.key,backLabel:book.name,kicker:`<span class="kx">Giáo trình ${book.full} · </span>Lesson ${L.id}`,full:L.zh,py:L.py,vi:`${L.vi}<span class="kx"> — ${L.topic}</span>`,goals:'',pre:'',
   secs:[{c:'T1',s:'Thẻ từ',t:'Thẻ từ vựng 生词卡',h:T1},{c:'T2',s:'Từ vựng & ví dụ',t:'Từ vựng & ví dụ 生词例句',h:T2},{c:'T3',s:'Ngữ pháp',t:'Ngữ pháp 语法',h:T3},...P]})}
 
 /* ---------- điều hướng trong bài ---------- */
