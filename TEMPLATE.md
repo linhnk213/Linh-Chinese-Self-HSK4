@@ -51,6 +51,9 @@ reading  : {title, py, vi, paras:[[zh,py,vi]], words (HTML từ mới), qs:[{q:[
            words: mỗi từ một dòng, đúng mẫu <div class="note nw"><b>Từ mới trong bài</b><ul><li><span class="zh">重庆</span><span class="nt"><span class="py">chóngqìng</span> Trùng Khánh</span></li>…</ul></div>
 reflex   : [{s (tình huống), a:[zh,py,vi]}]                                     → B6 (nút 5 giây)
 task, mindmap (svg trong .mm), mmtip, speech:[[zh,py,vi]], warnB7              → B7 bài nói HSKK
+           mindmap được mmTree() trong index.html đổi thành sơ đồ bấm mở (đề bài → ý chính → cách triển khai).
+           Giữ đúng kiểu chữ svg như các bài cũ: đề bài text-anchor="middle" đậm; tên ý chính fill="#fff" đậm;
+           ý triển khai chữ thường; pinyin font-style="italic" đứng ngay sau dòng chữ Hán của nó.
 quotes   : [{src, zh, py, vi, n}]                                               → B8
 ex       : bài tập B9, mỗi bài {type, title, box, qs, ans:[[zh,py,vi]], …}
            type "pick"   : opts[], key[] (chỉ số đáp án)        — chọn trong ô

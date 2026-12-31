@@ -186,7 +186,29 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .task{background:var(--jadebg);border:1.5px solid var(--jade);border-radius:14px;padding:12px 14px}
 .task .zh{font-weight:700}
 .mm{border:1px solid var(--line);border-radius:14px;padding:4px;background:#fff;overflow-x:auto}
-.mm svg{min-width:560px;display:block}
+.mm:not(.tree) svg{min-width:560px;display:block}
+/* sơ đồ bấm mở: đề bài → ý chính → cách triển khai (dựng từ svg trong .mm, xem mmTree) */
+.mm.tree{--c:light-dark(#8e44ad,#b27fc9);--cbg:light-dark(#f4ecf7,#2c2233);background:var(--paper);padding:12px;overflow:visible}
+.mth{display:block;width:100%;text-align:left;position:relative;z-index:1;padding:8px 34px 8px 14px;transition:transform .15s}
+.mth:active{transform:scale(.98)}
+.sb .mt .zh{font-size:22px;font-weight:700;line-height:1.35}
+.sb .mt .py{font-size:15px;line-height:1.4}
+.mtr{border:2.5px solid var(--redd);border-radius:24px;background:var(--redbg);color:var(--ink)}
+.sb .mt .mtr .zh{color:var(--redd);font-size:26px;letter-spacing:0;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}.mt .mtr{padding:12px}.mt .mtr::after{top:auto;bottom:16px}.mtr>div:last-child{padding-right:28px}.sb .mt .vi{font-size:15px;line-height:1.4}
+.mtb{border:2px solid var(--c);border-radius:14px;background:var(--cbg);color:var(--ink)}
+
+.mth::after{content:'';position:absolute;right:15px;top:50%;width:9px;height:9px;margin-top:-7px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .3s}
+.mth:has(+ul:not([hidden]))::after{transform:translateY(5px) rotate(225deg)}
+.mt ul{list-style:none;margin:0;padding:0}
+.mt li{position:relative;padding:10px 0 0 40px}
+.mt li li{padding-left:36px}
+.mt li::before{content:'';position:absolute;left:20px;top:0;bottom:0;border-left:3px solid var(--c)}
+.mt li:last-child::before{display:none}
+.mt li::after{content:'';position:absolute;left:20px;top:0;width:22px;height:36px;border:solid var(--c);border-width:0 0 3px 3px;border-radius:0 0 0 14px}
+.mti{position:relative;z-index:1;border:1.5px solid color-mix(in srgb,var(--c) 40%,var(--card));border-radius:12px;background:var(--card);padding:6px 48px 6px 12px}
+.mti .spk{position:absolute;right:9px;top:50%;margin:-16px 0 0}
+.sb .mt .mti .zh{font-weight:400}
+.mta{display:block;margin:10px 0 0 auto;border:1.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--mute);font-size:13px;font-weight:600;min-height:32px;padding:0 12px}
 .sw{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0}
 .sw .clock{font:700 34px 'Be Vietnam Pro';font-variant-numeric:tabular-nums;min-width:4ch}
 .meter{flex:1 1 200px;height:12px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
@@ -583,6 +605,7 @@ function shell(o){
  const io=new IntersectionObserver(es=>{if(Date.now()<NAVLOCK)return;es.forEach(e=>{if(e.isIntersecting)setCur(e.target.id)})},{rootMargin:'-40% 0px -55% 0px'});
  $$('section').forEach(s=>io.observe(s));
  app.addEventListener('click',onClick);
+ $$('.mm',app).forEach(mmTree);
  $$('[data-txsel]').forEach(sel=>sel.onchange=()=>{const sb=sel.closest('.sb');$$('.txg',sb).forEach(g=>g.hidden=!!sel.value&&g.dataset.x!==sel.value)});
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
  $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
@@ -631,7 +654,7 @@ function jsonLesson(L){const R=L.reading;
  const A4=`<div class="grid2">${L.conf.map(c=>`<div class="cf"><div class="ph"><span class="big">${c.b}</span><span class="py">${c.py}</span></div><div>${c.d}</div><div class="note"><b>Mẹo:</b> ${c.tip}</div>${ex(c.ex)}</div>`).join('')}</div>${L.warnA4}`;
  const A5=`<p class="py" style="margin-top:-6px">${R.py} — ${R.vi}</p><div class="tog"><button class="pill" type="button" data-tg="pyb">Ẩn pinyin</button><button class="pill" type="button" data-tg="trb">Ẩn bản dịch</button></div><div class="reading">${R.paras.map(p=>`<p>${p[0]}</p>`).join('')}</div><div id="pyb"><h3>Pinyin cả đoạn</h3><div class="pyblock">${R.paras.map(p=>`<p>${p[1]}</p>`).join('')}</div></div><div id="trb"><h3>Bản dịch</h3><div class="trans">${R.paras.map(p=>`<p>${p[2]}</p>`).join('')}</div></div>${R.words}<h3>Câu hỏi đọc hiểu</h3>${R.qs.map(q=>`<div class="q"><div class="zh">${q.q[0]}</div><div class="py">${q.q[1]}</div><div class="vi">→ ${q.q[2]}</div>${ansBox([q.a])}</div>`).join('')}`;
  const B6=`<p class="intro">Đọc tình huống, bấm “5 giây” rồi nói to ngay. Hết giờ, gợi ý tự hiện ra để em so.</p>${L.reflex.map((r,i)=>`<div class="rf"><div><b>${i+1}.</b> ${r.s}</div><button class="pill" type="button" data-five>5 giây</button><span class="timer"></span>${ansBox([r.a])}</div>`).join('')}${L.warnB6||''}`;
- const B7=`${L.task}<h3>Sơ đồ tư duy triển khai bài nói 思维导图</h3><p class="intro">Nhìn sơ đồ, nói to theo thứ tự ① → ⑤, mỗi nhánh 20–25 giây; sau đó mới so với bài mẫu. Trên điện thoại có thể vuốt ngang để xem hết sơ đồ.</p>${L.mindmap}${L.mmtip}<div class="sw"><button class="pill solid" type="button" id="swb">Bắt đầu nói</button><span class="clock" id="swc">0:00</span><div class="meter" aria-hidden="true"><i id="swm"></i></div><span class="hint">Vùng xanh: 1:30 – 2:00</span></div><h3>Bài nói mẫu (khoảng 1 phút 45 giây – 2 phút)</h3>${L.speech.map((p,i)=>`<div class="tp"><div class="tpn">Đoạn ${i+1}</div><div class="zh">${p[0]}</div><div class="pyblock"><p>${p[1]}</p></div><div class="vi">→ ${p[2]}</div></div>`).join('')}${L.warnB7}<h3>Cả bài — chỉ chữ Hán (luyện nhớ mặt chữ)</h3><div class="hanzi-only">${L.speech.map(p=>p[0]).join('')}</div>`;
+ const B7=`${L.task}<h3>Sơ đồ tư duy triển khai bài nói 思维导图</h3><p class="intro">Chạm vào đề bài để tách ra các ý chính, chạm từng ý để xem cách triển khai. Nói to theo thứ tự ① → ⑤, mỗi nhánh 20–25 giây; sau đó mới so với bài mẫu.</p>${L.mindmap}${L.mmtip}<div class="sw"><button class="pill solid" type="button" id="swb">Bắt đầu nói</button><span class="clock" id="swc">0:00</span><div class="meter" aria-hidden="true"><i id="swm"></i></div><span class="hint">Vùng xanh: 1:30 – 2:00</span></div><h3>Bài nói mẫu (khoảng 1 phút 45 giây – 2 phút)</h3>${L.speech.map((p,i)=>`<div class="tp"><div class="tpn">Đoạn ${i+1}</div><div class="zh">${p[0]}</div><div class="pyblock"><p>${p[1]}</p></div><div class="vi">→ ${p[2]}</div></div>`).join('')}${L.warnB7}<h3>Cả bài — chỉ chữ Hán (luyện nhớ mặt chữ)</h3><div class="hanzi-only">${L.speech.map(p=>p[0]).join('')}</div>`;
  const B8=L.quotes.map(q=>`<div class="quote"><div class="src">${q.src}</div><div class="zh">${q.zh}</div><div class="py">${q.py}</div><div class="vi">→ ${q.vi}</div><div class="note"><b>Cô giải thích:</b> ${q.n}</div></div>`).join('');
  const B9=L.ex.map(exHTML).join('')+L.jiyu;
  const body={A1,A2,A3,A4,A5,B6,B7,B8,B9};
@@ -663,6 +686,45 @@ function gtLesson(L,book){
   return {c:'P'+(pi+1),s:m[2]?m[2].trim():(/SGK/.test(p.title)?'Đáp án SGK':p.title.split(' · ')[0]),t:p.title,h:`<p class="intro">${p.ins||''}</p>${b}`}});
  const le=book.lessons.find(x=>x.id===L.id)||{};shell({id:'gt-'+book.key+'-'+L.id,ic:le.ic||`<img src="assets/book-${book.key}.jpg" alt="">`,cover:le.ic?0:1,back:'gt-'+book.key,backLabel:book.name,kicker:`<span class="kx">Giáo trình ${book.full} · </span>Lesson ${L.id}`,full:L.zh,py:L.py,vi:`${L.vi}<span class="kx"> — ${L.topic}</span>`,goals:'',pre:'',
   secs:[{c:'T1',s:'Thẻ từ',t:'Thẻ từ vựng 生词卡',h:T1},{c:'T2',s:'Từ vựng & ví dụ',t:'Từ vựng & ví dụ 生词例句',h:T2},{c:'T3',s:'Ngữ pháp',t:'Ngữ pháp 语法',h:T3},...P]})}
+
+/* ---------- sơ đồ tư duy bấm mở ----------
+   Đọc chữ trong svg: chữ căn giữa = đề bài; chữ trắng = tên ý chính; chữ màu = ý triển khai; chữ nghiêng = pinyin của dòng ngay trước.
+   Svg khác mẫu này thì để nguyên hình cũ. */
+function mmRead(svg){const root={zh:[],py:[],vi:[]},br=[];
+ for(const t of $$('text',svg)){const a=k=>t.getAttribute(k)||'',s=t.textContent.trim(),it=a('font-style')==='italic',b=br[br.length-1];
+  if(!s)continue;
+  if(a('text-anchor')==='middle'){if(it)root.py.push(s);else if(+a('font-weight')>=700){/* svg tự ngắt dòng giữa câu: nối lại để chữ chạy hết bề ngang */const z=root.zh,k=z.length-1;if(k>=0&&!/[？！。?!]$/.test(z[k]))z[k]+=s;else z.push(s)}else if(!s.startsWith('≈'))root.vi.push(s)}
+  else if(!it&&a('fill')==='#fff')br.push({zh:s,sub:'',items:[]});
+  else if(!b)return null;
+  else if(it&&a('fill')==='#fff')b.sub=s;
+  else if(it){if(!b.items.length)return null;b.items[b.items.length-1][1]=s}
+  else b.items.push([s,''])}
+ return root.zh.length&&br.length&&br.every(b=>b.items.length)?{root,br}:null}
+function mmTree(box){const svg=$('svg',box),M=svg&&mmRead(svg);if(!M)return;
+ const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,ease='cubic-bezier(.2,.8,.3,1)';
+ const zh=s=>`<div class="zh zi">${esc(s)}</div>`,py=s=>s?`<div class="py">${esc(s)}</div>`:'';
+ /* đề bài chữ to: chỉ xuống dòng giữa hai từ, không cắt đôi một từ */
+ const words=s=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter('zh',{granularity:'word'}).segment(s)].map((g,i)=>(i&&g.isWordLike?'<wbr>':'')+esc(g.segment)).join(''):esc(s);
+ box.classList.add('tree');
+ box.innerHTML=`<div class="mt"><button type="button" class="mth mtr" aria-expanded="false">${M.root.zh.map(s=>`<div class="zh zi">${words(s)}</div>`).join('')}${py(M.root.py.join(' '))}${M.root.vi.map(v=>`<div class="vi">${esc(v)}</div>`).join('')}</button><ul hidden>${M.br.map(b=>`<li><button type="button" class="mth mtb" aria-expanded="false">${zh(b.zh)}${py(b.sub)}</button><ul hidden>${b.items.map(i=>`<li><div class="mti"><div class="zh">${esc(i[0])}</div>${py(i[1])}</div></li>`).join('')}</ul></li>`).join('')}</ul></div><button type="button" class="mta">Mở hết</button>`;
+ const all=$('.mta',box),btns=$$('.mth',box),isOpen=b=>!b.nextElementSibling.hidden&&!b._cl;
+ const label=()=>{all.textContent=btns.every(isOpen)?'Thu gọn':'Mở hết'};
+ /* mở: khung cao dần, từng nhánh bung ra lần lượt; đóng: thu ngược lại rồi mới ẩn */
+ const set=(b,open,anim)=>{const u=b.nextElementSibling;if(isOpen(b)===open)return;
+  const h0=u.hidden?0:u.offsetHeight;if(b._an)b._an.cancel();b._an=null;b._cl=!open;b.setAttribute('aria-expanded',open);
+  if(rm||!anim){u.hidden=!open;u.style.overflow='';b._cl=false;return}
+  u.hidden=false;const h1=open?u.offsetHeight:0,n=u.children.length;u.style.overflow='hidden';
+  const an=b._an=u.animate([{height:h0+'px'},{height:h1+'px'}],{duration:open?260+n*50:220,easing:ease});
+  an.onfinish=()=>{u.hidden=!open;u.style.overflow='';b._cl=false;b._an=null};
+  if(!open)return;
+  [...u.children].forEach((li,i)=>li.animate([{opacity:0,transform:'translate(-14px,-22px) scale(.85)'},{opacity:1,transform:'none'}],{duration:340,delay:i*70,easing:ease,fill:'backwards'}));
+  /* phần vừa mở nằm dưới mép màn hình thì cuộn vừa đủ để thấy */
+  const t=b.getBoundingClientRect(),over=t.bottom+h1+16-innerHeight,room=t.top-offTop()-8;if(over>0&&room>0)window.scrollBy({top:Math.min(over,room),behavior:'smooth'})};
+ btns.forEach(b=>b.onclick=()=>{set(b,!isOpen(b),true);label()});
+ all.onclick=()=>{const open=!btns.every(isOpen);
+  if(open)btns.slice().reverse().forEach(b=>set(b,true,b===btns[0]));
+  else{set(btns[0],false,true);btns.slice(1).forEach(b=>set(b,false,false))}
+  label()}}
 
 /* ---------- điều hướng trong bài ---------- */
 let NAVLOCK=0;
