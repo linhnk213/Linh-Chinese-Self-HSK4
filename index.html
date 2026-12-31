@@ -465,25 +465,30 @@ a.go2{text-decoration:none;color:#fff}
 /* tra từ khi bôi đen */
 #app button,#app .fc,#app .built,#deck .fc{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 ::highlight(lk){background:#f2b632;color:#3b2a00}
-.lk{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);color:var(--ink);border-top:2px solid var(--red);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.22);max-height:min(46vh,400px);overflow:auto;overscroll-behavior:contain;padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+.lk{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.28);max-height:62vh;overflow:hidden}
 .lk[hidden]{display:none}
-.lk.up{bottom:auto;top:0;border-top:0;border-bottom:2px solid var(--red);border-radius:0 0 16px 16px;box-shadow:0 6px 24px rgba(0,0,0,.22);padding:calc(12px + env(safe-area-inset-top)) 16px 14px}
-.lkh{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;padding-right:48px}
-.lkw{font:700 30px/1.2 var(--zhf);color:var(--redd)}
-.lkp{color:var(--py);font-size:18px;font-style:italic}
-.lk .spk{width:44px;height:44px;margin:0}.lk .spk svg{width:22px;height:22px}
-.lkx{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--mute);font-size:20px}.lk.up .lkx{top:calc(10px + env(safe-area-inset-top))}
-.lkc{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px;padding-right:48px;scrollbar-width:none}
-.lkc button{flex:none;min-height:40px;min-width:40px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:18px var(--zhf)}
+.lk.up{bottom:auto;top:0;border-radius:0 0 22px 22px;box-shadow:0 8px 30px rgba(0,0,0,.28);padding-top:env(safe-area-inset-top)}
+.lkb{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 16px calc(18px + env(safe-area-inset-bottom))}
+.lkr{display:flex;align-items:center;gap:8px;overflow-x:auto;margin:10px -16px 0;padding:0 16px;scrollbar-width:none}
+.lkw{flex:none;font:700 42px/1.15 var(--zhf);color:var(--red);padding:16px 68px 4px 16px;overflow-wrap:anywhere}.lkw.long{font-size:28px;line-height:1.3;max-height:93px;overflow:auto}
+.lkty{color:var(--mute);font-size:16px;margin-top:2px}
+.lkp{display:inline-flex;align-items:center;flex:none;gap:10px;min-height:48px;padding:4px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--py);font-size:21px}
+.lkp svg{width:22px;height:22px;color:var(--red);flex:none}.lkp.on{background:var(--redbg);border-color:var(--red)}
+.lkx{position:absolute;top:14px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--redbg);color:var(--redd);font-size:18px}.lk.up .lkx{top:calc(14px + env(safe-area-inset-top))}
+.lkc{display:flex;gap:7px;flex:none}
+.lkc button{flex:none;min-height:44px;min-width:44px;padding:0 13px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:21px var(--zhf)}
 .lkc button.cur{border-color:var(--red);background:var(--redbg);color:var(--redd);font-weight:700}
-.lkm{margin:6px 0 0}.lkm i{color:var(--py)}.lkm .hint{margin-left:4px}
-.lke{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
-.lke .zh{font-size:19px;line-height:1.45}.lke .zh b{color:var(--red)}.lke .py{color:var(--py);font-size:14.5px;font-style:italic}.lke .vi{font-size:15px}
-.lkt{font-size:13px;font-weight:700;color:var(--jade)}
-.lkl{padding:5px 0}.lkl .zh{font-size:18px;font-weight:700;margin-right:6px}.lkl .py{color:var(--py);font-style:italic;font-size:14.5px}
-button.lkl{display:block;width:100%;min-height:44px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:inherit;padding:7px 0}
-.lks{font-size:12px;color:var(--mute);margin-top:10px}.lks a{color:inherit}
-@media(min-width:701px){.lk,.lk.up{left:auto;right:auto;top:auto;bottom:auto;width:420px;border:1.5px solid var(--red);border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:14px 16px}.lk.up .lkx{top:10px}}
+.lkd{margin-top:14px;border:1.5px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.lkd>*{padding:13px 15px}.lkd>*+*{border-top:1px solid var(--line)}
+.lkg{font-size:22px;line-height:1.35;font-weight:700;color:var(--red)}.lkg.long{font-size:18px}
+.lkm{font-size:16.5px;margin-top:5px}.lkm i{color:var(--py);font-size:18px}
+.lke{position:relative;padding-right:62px}.lke .spk{position:absolute;top:10px;right:10px;width:44px;height:44px;margin:0}.lke .spk svg{width:20px;height:20px}
+.lke .zh{font-size:26px;line-height:1.45}.lke .zh b{color:var(--red)}.lke .py{color:var(--py);font-size:17px;line-height:1.45;font-style:italic;margin-top:2px}.lke .vi{font-size:17px;line-height:1.45;margin-top:3px}
+.lkt{font-size:16px;font-weight:700;color:var(--jade)}
+.lkl{display:block}.lkl .zh{font-size:25px;line-height:1.35;font-weight:700;margin-right:9px}.lkl .py{color:var(--py);font-style:italic;font-size:17px}.lkl .vi{font-size:17px}
+button.lkl{width:100%;text-align:left;background:none;border-width:1px 0 0;color:inherit}
+.lks{font-size:12px;color:var(--mute);margin-top:12px}.lks a{color:inherit}
+@media(min-width:701px){.lk,.lk.up{left:auto;right:auto;top:auto;bottom:auto;width:460px;border:1.5px solid var(--line);border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.28);padding:0}.lk.up .lkx{top:14px}}
 </style>
 </head>
 <body>
@@ -763,18 +768,25 @@ function collo(w,pys,D){const r=((D.C[w]||{}).c||[]).slice(),has=z=>z===w||r.som
 async function cut(run,D){const n=run.length,sh=await Promise.all([...run].map(dictOf)),b=Array(n+1).fill(null);b[n]=[0,0];
  for(let i=n-1;i>=0;i--)for(let l=1;l<=Math.min(8,n-i);l++){const w=run.substr(i,l),in1=D&&D.W.has(w);if(l>1&&!in1&&!sh[i][w])continue;const c=b[i+l][0]+1-(in1&&l>1?.1:0);if(!b[i]||c<b[i][0])b[i]=[c,l]}
  const r=[];for(let i=0;i<n;i+=b[i][1])r.push(run.substr(i,b[i][1]));return r}
-function lkPlace(){if(lk.hidden||!LKR)return;const r=LKR.getBoundingClientRect(),h=lk.offsetHeight;
- if(innerWidth<=700){lk.style.cssText='';lk.classList.toggle('up',r.bottom>innerHeight-h-8&&r.top>h);return}
- lk.classList.remove('up');lk.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-432))+'px';
+function lkPlace(){if(lk.hidden||!LKR)return;lk.style.maxHeight='';const r=LKR.getBoundingClientRect(),H=innerHeight;
+ /* khung nằm phía còn rộng chỗ (ưu tiên bên dưới) và không che chữ đang tra */
+ if(innerWidth<=700){lk.style.cssText='';const dn=H-r.bottom-12,up=r.top-12,u=dn<H*.4&&up>dn;lk.classList.toggle('up',u);lk.style.maxHeight=Math.max(H*.4,Math.min(H*.62,u?up:dn))+'px';return}
+ const h=lk.offsetHeight;
+ lk.classList.remove('up');lk.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-472))+'px';
  lk.style.top=Math.max(12,r.bottom+10+h<innerHeight?r.bottom+10:r.top-10-h>0?r.top-10-h:innerHeight-h-12)+'px'}
 const lkMark=r=>{try{if(r)CSS.highlights.set('lk',new Highlight(r));else CSS.highlights.delete('lk')}catch(e){}};
 function lkHide(){LKN++;lkMark(null);lk.hidden=true;lk.innerHTML='';LKR=null}
 let ctxAll='';
 const lkChips=(chips,w)=>chips.length>1?`<div class="lkc">${chips.map(c=>`<button type="button" data-lk="${c}"${c===w?' class="cur"':''}>${c===ctxAll?'Cả cụm':c}</button>`).join('')}</div>`:'';
-const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)</div><button type="button" class="lkx" aria-label="Đóng">✕</button>`;
-const lkEx=(e,w)=>`<div class="lke"><div class="zh">${esc(e[0]).split(w).join(`<b>${w}</b>`)}</div><div class="py">${esc(e[1])}</div><div class="vi">→ ${esc(e[2])}</div></div>`;
-function lkBind(w,chips,ctx){lk.hidden=false;lk.scrollTop=0;const c=$('.lkc .cur',lk);if(c)c.parentElement.scrollLeft=c.offsetLeft-60;
- $('[data-say]',lk).onclick=e=>speak(w,e.currentTarget);$('.lkx',lk).onclick=()=>{getSelection().removeAllRanges();lkHide()};
+const lkSet=(w,h)=>{lk.innerHTML=`${LKW(w)}<div class="lkb">${h}</div><button type="button" class="lkx" aria-label="Đóng">✕</button>`;lk.hidden=false;$('.lkx',lk).onclick=()=>{getSelection().removeAllRanges();lkHide()}};
+const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)</div>`;
+const LKW=w=>`<div class="lkw${w.length>6?' long':''}">${w}</div>`,LKP=t=>`<button type="button" class="lkp" data-say aria-label="Nghe đọc">${t?`<span>${esc(t)}</span>`:'<span>Nghe đọc</span>'}${SPK}</button>`;
+const LKTY={v:'động từ',n:'danh từ',adj:'tính từ',adv:'phó từ',conj:'liên từ',prep:'giới từ',pron:'đại từ',int:'thán từ',m:'lượng từ',part:'trợ từ'};
+const lkType=t=>t.replace(/ · bổ sung/,'').replace(/\b(adj|adv|conj|prep|pron|int|part|v|n|m)\./g,(a,k)=>LKTY[k]).replace(/\bidiom\b/,'thành ngữ').replace(/\s*\/\s*/g,' / ');
+const lkEx=(e,w)=>`<div class="lke"><div class="zh">${esc(e[0]).split(w).join(`<b>${w}</b>`)}</div><div class="py">${esc(e[1])}</div><div class="vi">${esc(e[2])}</div><button type="button" class="spk" data-ex="${esc(e[0])}" aria-label="Nghe câu ví dụ">${SPK}</button></div>`;
+const lkHead=t=>`<div class="lkg${t.length>34?' long':''}">${esc(t)}</div>`;
+function lkBind(w,chips,ctx,top=0){$('.lkb',lk).scrollTop=top;const c=$('.lkc .cur',lk),rw=$('.lkr',lk);if(c&&c.offsetLeft+c.offsetWidth>rw.clientWidth-16)rw.scrollLeft=c.offsetLeft-60;
+ $('[data-say]',lk).onclick=e=>speak(w,e.currentTarget);$$('[data-ex]',lk).forEach(b=>b.onclick=()=>speak(b.dataset.ex,b));
  $$('[data-lk]',lk).forEach(b=>b.onclick=()=>{const n=b.dataset.lk;(n===ctxAll?lkAll:lkShow)(n,chips,ctx,++LKN)});lkPlace()}
 /* bôi đen cả cụm nhiều từ: liệt kê từng từ, kèm câu trong bài có đúng cụm đó */
 async function lkAll(w,chips,ctx,my){const ws=chips.filter(c=>c!==w);let D;try{D=await site()}catch(e){D={W:new Map(),S:[],C:{}}}
@@ -782,22 +794,25 @@ async function lkAll(w,chips,ctx,my){const ws=chips.filter(c=>c!==w);let D;try{D
   const n=p=>(ctx.py&&pyHas(ctx.py,p)?1e4:0)+D.S.reduce((a,e)=>a+(e[0].includes(c)&&pyHas(e[1],p)?1:0),0);if(d.length>1)d=d.map(e=>[e,n(e[0])]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
   return[c,o&&o.py||(d[0]||[''])[0],o?o.m:d[0]?d[0][1].filter((x,i,a)=>a.length<2||!/^(lượng từ|biến thể|cũng đọc|họ \()/.test(x)).slice(0,3).join('; '):'']}));
  if(my!==LKN)return;const ex=D.S.filter(e=>e[0].includes(w)).sort((a,b)=>a[0].length-b[0].length).slice(0,2);
- lk.innerHTML=lkChips(chips,w)+`<div class="lkh"><span class="lkw"${w.length>6?' style="font-size:21px"':''}>${w}</span><button type="button" class="spk" data-say aria-label="Nghe đọc">${SPK}</button></div>`+ex.map(e=>lkEx(e,w)).join('')+`<div class="lke"><div class="lkt">Từng từ trong cụm (chạm để xem kỹ)</div>`+rows.map(r=>`<button type="button" class="lkl" data-lk="${r[0]}"><span class="zh">${r[0]}</span><span class="py">${esc(r[1])}</span><div class="vi">${esc(r[2])||'Từ điển chưa có từ này.'}</div></button>`).join('')+'</div>'+LKF;lkBind(w,chips,ctx)}
-async function lkShow(w,chips,ctx,my){let D=null,E=null,err=false;
+ lkSet(w,`<div class="lkr">${LKP('')}${lkChips(chips,w)}</div>`+(ex.length?`<div class="lkd">${ex.map(e=>lkEx(e,w)).join('')}</div>`:'')+`<div class="lkd"><div class="lkt">Từng từ trong cụm · chạm để xem kỹ</div>`+rows.map(r=>`<button type="button" class="lkl" data-lk="${r[0]}"><span class="zh">${r[0]}</span><span class="py">${esc(r[1])}</span><div class="vi">${esc(r[2])||'Từ điển chưa có từ này.'}</div></button>`).join('')+'</div>'+LKF);lkBind(w,chips,ctx)}
+async function lkShow(w,chips,ctx,my){let D=null,E=null,err=false,drawn=false;
  const draw=wait=>{if(my!==LKN)return;const S=(D&&D.W.get(w))||[],d=(E||[]).slice();
   const score=p=>(ctx.py&&pyHas(ctx.py,p)?1e4:0)+(D?D.S.reduce((a,e)=>a+(e[0].includes(w)&&pyHas(e[1],p)?1:0),0):0);
   const sc=new Map(d.map(e=>[e,score(e[0])]));d.sort((a,b)=>sc.get(b)-sc.get(a));
   const pys=[...new Set([...S.map(o=>o.py),...d.map(e=>e[0])].filter(Boolean))].sort((a,b)=>(ctx.py&&pyHas(ctx.py,b)?1:0)-(ctx.py&&pyHas(ctx.py,a)?1:0));
-  const ms=[...new Set(S.map(o=>(o.cl?`<span class="hint">(${esc(o.cl)})</span> `:'')+esc(o.m)))].slice(0,2),many=d.length>1;
-  let h=lkChips(chips,w);
-  h+=`<div class="lkh"><span class="lkw">${w}</span><button type="button" class="spk" data-say aria-label="Nghe đọc">${SPK}</button><span class="lkp">${esc(pys[0]||'')}</span></div>`;
-  h+=ms.map(m=>`<div class="lkm"><b>${m}</b></div>`).join('');
-  h+=d.slice(0,3).map(e=>`<div class="lkm">${many?`<i>${esc(e[0])}</i> · `:''}${ms.length&&!many?'<span class="hint">Từ điển:</span> ':''}${esc(e[1].filter(x=>!/^(lượng từ|biến thể|cũng đọc|họ \()/.test(x)||e[1].length===1).flatMap(x=>x.split(/;\s*/)).filter((x,i,a)=>a.indexOf(x)===i).slice(0,6).join('; '))}</div>`).join('');
-  if(!ms.length&&!d.length)h+=`<div class="lkm">${wait?'Đang tra…':err?'Không tải được từ điển. Bạn kiểm tra mạng rồi bôi đen lại nhé.':'Từ điển chưa có từ này.'}</div>`;
-  if(D){const ex=examples(w,pys,D,ctx.zh);h+=ex.map(e=>lkEx(e,w)).join('')||(w.length>1||chips.length<2)&&`<div class="lke hint">Chưa có câu ví dụ cho từ này trong các bài trên web.</div>`||'';
-   const cs=collo(w,pys,D);if(cs.length)h+=`<div class="lke"><div class="lkt">Cụm hay đi kèm</div>${cs.map(e=>`<div class="lkl"><span class="zh">${esc(e[0])}</span><span class="py">${esc(e[1])}</span><div class="vi">${esc(e[2])}</div></div>`).join('')}</div>`}
-  else if(!wait||E)h+=`<div class="lke hint">Đang tìm câu ví dụ…</div>`;
-  lk.innerHTML=h+LKF;lkBind(w,chips,ctx)};
+  const ms=[...new Set(S.map(o=>o.m))].slice(0,2),ty=[...new Set(S.map(o=>lkType(o.cl||'')).filter(Boolean))][0]||'',many=d.length>1;
+  const sen=d.slice(0,3).map(e=>[e[0],e[1].filter(x=>!/^(lượng từ|biến thể|cũng đọc|họ \()/.test(x)||e[1].length===1).flatMap(x=>x.split(/;\s*/)).filter((x,i,a)=>x&&a.indexOf(x)===i).slice(0,6)]);
+  let g='';
+  if(ms.length)g=ms.map(lkHead).join('')+sen.map(e=>`<div class="lkm">${many?`<i>${esc(e[0])}</i> · `:'Từ điển: '}${esc(e[1].join('; '))}</div>`).join('');
+  else if(many)g=sen.map((e,k)=>`<div class="lkm"${k?'':' style="margin-top:0"'}><i>${esc(e[0])}</i> · ${k?esc(e[1].join('; ')):`<b>${esc(e[1].join('; '))}</b>`}</div>`).join('');
+  else if(sen.length)g=lkHead(sen[0][1].slice(0,2).join('; '))+(sen[0][1].length>2?`<div class="lkm">${esc(sen[0][1].slice(2).join('; '))}</div>`:'');
+  else g=`<div class="lkm" style="margin-top:0">${wait?'Đang tra…':err?'Không tải được từ điển. Bạn kiểm tra mạng rồi bôi đen lại nhé.':'Từ điển chưa có từ này.'}</div>`;
+  let exs='',cl='';
+  if(D){exs=examples(w,pys,D,ctx.zh).map(e=>lkEx(e,w)).join('')||((w.length>1||chips.length<2)?`<div class="hint">Chưa có câu ví dụ cho từ này trong các bài trên web.</div>`:'');
+   const cs=collo(w,pys,D);if(cs.length)cl=`<div class="lkd"><div class="lkt">Cụm hay đi kèm</div>${cs.map(e=>`<div class="lkl"><span class="zh">${esc(e[0])}</span><span class="py">${esc(e[1])}</span><div class="vi">${esc(e[2])}</div></div>`).join('')}</div>`}
+  else if(!wait||E)exs=`<div class="hint">Đang tìm câu ví dụ…</div>`;
+  const cp=lkChips(chips,w),old=drawn&&$('.lkb',lk),top=old?old.scrollTop:0;drawn=true;
+  lkSet(w,(ty?`<div class="lkty">${esc(ty)}</div>`:'')+`<div class="lkr">${LKP(pys[0])}${cp}</div>`+`<div class="lkd"><div>${g}</div>${exs}</div>`+cl+LKF);lkBind(w,chips,ctx,top)};
  const t=setTimeout(()=>draw(true),150);
  const a=dictOf(w[0]).then(x=>{E=x[w]||[]},()=>{err=true;E=[]}),b=site().then(x=>{D=x},()=>{D={W:new Map(),S:[],C:{}}});
  await a;clearTimeout(t);if(!D)await Promise.race([b,new Promise(r=>setTimeout(r,120))]);draw(!D);if(!D){await b;draw(false)}}
@@ -806,7 +821,7 @@ async function lookup(){const s=getSelection();if(!s.rangeCount||s.isCollapsed)r
  const my=++LKN;lkMark(null);LKR=r.cloneRange();let left=40;const rs=[];for(const x of runs){if(left<=0)break;rs.push(x.slice(0,left));left-=x.length}
  let n=r.startContainer;n=n.nodeType===1?n:n.parentElement;const z=n.closest('.zh,.zhc,.zhp,p'),p=z&&z.nextElementSibling;
  const ctx={zh:z?z.textContent.replace(/[\s。！？]/g,''):'',py:p&&p.matches('.py')?p.textContent:''};
- let chips,all='';const wt=setTimeout(()=>{if(my!==LKN)return;lk.innerHTML=`<div class="lkh"><span class="lkw">${rs[0]}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace()},200);
+ let chips,all='';const wt=setTimeout(()=>{if(my!==LKN)return;lkSet(rs[0],'<div class="lkm">Đang tra…</div>');lkPlace()},200);
  try{const D=await Promise.race([site(),new Promise(q=>setTimeout(q,250))]).catch(()=>null);const one=rs.length===1?rs[0]:'';
   if(one&&((D&&D.W.has(one))||(await dictOf(one[0]))[one]))chips=one.length>1?[one,...one]:[one,...await around(r,one,D)];
   else{chips=[...new Set((await Promise.all(rs.map(x=>cut(x,D)))).flat())];if(chips.length>1){all=rs.join('，');chips.unshift(all)}}}catch(e){chips=[rs[0]]}
@@ -822,7 +837,7 @@ function charAt(box,x,y){const w=document.createTreeWalker(box,NodeFilter.SHOW_T
   const d=Math.hypot(Math.max(b.left-x,0,x-b.right),Math.max(b.top-y,0,y-b.bottom));if(d<bd){bd=d;best=[n,i]}}}return best}
 async function holdLook(box,x,y){const h=charAt(box,x,y);if(!h)return false;const [n,i]=h,t=n.data;let a=i,b=i+1;while(a>0&&/[一-鿿]/.test(t[a-1]))a--;while(/[一-鿿]/.test(t[b]||''))b++;
  HELD=true;getSelection().removeAllRanges();const my=++LKN,run=t.slice(a,b),rg=document.createRange();rg.setStart(n,i);rg.setEnd(n,i+1);LKR=rg;lkMark(rg);
- lk.innerHTML=`<div class="lkh"><span class="lkw">${run}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace();
+ lkSet(run,'<div class="lkm">Đang tra…</div>');lkPlace();
  let ws=[run],w=run,D=null;try{D=await Promise.race([site(),new Promise(q=>setTimeout(q,250))]).catch(()=>null);if(!(D&&D.W.has(run)))ws=await cut(run,D)}catch(e){}
  if(my!==LKN)return;let k=a;for(const q of ws){if(i<k+q.length){w=q;break}k+=q.length}
  rg.setStart(n,k);rg.setEnd(n,k+w.length);lkMark(rg);ctxAll=ws.length>1?run:'';lkShow(w,[...new Set(ws.length>1?[run,...ws]:w.length>1?[w,...w]:[w])],{zh:'',py:''},my)}
