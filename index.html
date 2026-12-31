@@ -431,14 +431,14 @@ a.go2{text-decoration:none;color:#fff}
  .ghero .wrap{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center}
  .ghero .tbtn{justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
  .ghero .bkick{margin:0;font-size:clamp(12.3px,3.28vw,14px);text-align:right}
- .ghero .tgrid{gap:4px;margin:0;flex-wrap:nowrap}.ghero .tgrid span{width:38px;font-size:25px}.ghero .tgrid span.p{width:auto;aspect-ratio:auto}
- .ghero h1{font-size:clamp(17px,4.6vw,21px);line-height:1.25}
+ .ghero .tgrid{grid-column:1/-1;gap:4px;margin:0;flex-wrap:nowrap}.ghero .tgrid span{width:38px;font-size:25px}.ghero .tgrid span.p{width:auto;aspect-ratio:auto}
+ .ghero h1{grid-column:1/-1;font-size:21px;line-height:1.25}
  .ghero p{display:none}
  .ltop{padding:2px 0 12px}.ltop .kx{display:none}
- .ltop .lhead{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center}.ltop .lhl{display:contents}
+ .ltop .lhead{display:grid;grid-template-columns:1fr auto;gap:0 10px;align-items:center}.ltop .lhl{display:contents}
  .ltop .lhl>*{grid-column:1/-1}
- .ltop .tbtn{grid-column:1;justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
- .ltop .bkick{grid-column:2;grid-row:1;margin:0;font-size:14px}
+ .ltop .bnav{grid-column:1}.ltop .tbtn{min-height:40px;padding:0 clamp(8px,2.6vw,12px);font-size:clamp(13.5px,3.6vw,15px);white-space:nowrap}
+ .ltop .bkick{grid-column:2;grid-row:1;margin:0;font-size:clamp(12.5px,3.3vw,14px);white-space:nowrap}
  .ltop h1{grid-column:1;grid-row:2;margin:8px 0 0;font-size:23px;line-height:1.25}
  .ltop .py{grid-column:1;grid-row:3;font-size:15px;line-height:1.35}.ltop .sub{grid-row:4;font-size:14.5px;line-height:1.4;margin-top:2px}
  .ltop .lic{grid-column:2;grid-row:2/4;justify-self:end;align-self:start;width:54px;height:54px;margin:8px 0 0;border-radius:12px}.ltop .lic svg{width:46px;height:46px}
@@ -494,7 +494,7 @@ function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L
 /* ---------- lesson shell (dùng chung cho mọi loại bài) ---------- */
 function shell(o){
  const done=store.get('done',{})[o.id]||[];
- app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><div class="bkick">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
+ app.innerHTML=`<div class="ltop"><div class="wrap lhead"><div class="lhl"><div class="bnav"><button class="tbtn" type="button" id="back">← ${o.backLabel}</button><button class="tbtn" type="button" onclick="location.hash='home'"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></svg> Trang chủ</button></div><div class="bkick">${o.kicker}</div><h1 class="zh">${o.full}</h1><div class="py">${o.py}</div><div class="sub">${o.vi}</div></div>${o.ic?`<div class="lic${o.cover?' cov':''}" aria-hidden="true">${o.ic}</div>`:''}</div></div>
  <div class="wrap lay"><nav class="tabs" aria-label="Mục lục"><div class="tl">${o.secs.map(s=>`<a href="#" data-go="${s.c}">${s.c} · ${s.s.replace(/([一-鿿][一-鿿&＆ ]*[一-鿿]|[一-鿿])/g,'<span class="tz">$1</span>')}</a>`).join('')}</div><div class="tall"><button type="button" data-all="open">Mở tất cả</button><button type="button" data-all="close">Đóng tất cả</button></div></nav>
  <div class="content"><label class="ansall"><input type="checkbox" id="openall"> Hiện tất cả đáp án</label>${o.goals?`<div class="box2"><b>Mục tiêu bài học</b>${o.goals}</div>`:''}${o.pre||''}
  ${o.secs.map(s=>`<section id="${s.c}"><div class="sh"><h2><span class="n">${s.c}</span>${s.t}</h2><button type="button" class="cls" data-cls="${s.c}">Đóng ✕</button></div><div class="sb">${s.h}<button type="button" class="done-btn${done.includes(s.c)?' on':''}" data-sec="${s.c}">${done.includes(s.c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này'}</button><button type="button" class="cls2" data-cls="${s.c}">Đóng mục này ↑</button></div></section>`).join('')}<div class="end">加油！我们下次见！<div class="py" style="font-size:15px">jiāyóu! wǒmen xià cì jiàn!</div></div></div></div>`;
