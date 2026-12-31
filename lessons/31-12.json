@@ -1,0 +1,1363 @@
+{
+"id": "31-12",
+"date": "31/12/2026",
+"title": "去哈尔滨看雪",
+"full": "去哈尔滨看雪：特种兵旅行、冰雪大世界和“南方小土豆”",
+"py": "qù hā’ěrbīn kàn xuě: tèzhǒngbīng lǚxíng, bīngxuě dàshìjiè hé “nánfāng xiǎo tǔdòu”",
+"vi": "Du lịch mùa đông của người trẻ Trung Quốc: lên lịch trình, đi Cáp Nhĩ Tân ngắm băng tuyết, đi tour hay tự túc",
+"titleA3": "Tiếng lóng đi du lịch 旅行热词",
+"goals": "<ul><li>Nói được chuyện đi du lịch: làm lịch trình, đặt vé – chỗ ở, chuyến bay trễ, lạc đường, thời tiết lạnh âm độ, chơi băng tuyết.</li><li>Nắm 6 điểm ngữ pháp HSK4 mới: 跟……比起来, 多亏, 顺便, 从来没……过, V/Adj + 得 + cụm kết quả (冻得直发抖), 说不定.</li><li>Hiểu 9 từ lóng du lịch: 特种兵旅行, 南方小土豆, 尔滨, 出片, 氛围感, 人从众, 嘎嘎, 反向旅游, 宠粉.</li><li>Bài nói HSKK trung cấp phần 3 dài 1 phút 30 giây – 2 phút: “你喜欢跟团游还是自由行？为什么？”</li></ul>",
+"teacher": "<div class=\"teacher\"><div class=\"tt\">老师的话 <span>lǎoshī de huà · Lời cô giáo</span></div><div class=\"zh\">林，今天零下二十五度，你怕不怕？别怕，老师带你去哈尔滨看雪！这节课你要学会用中文做攻略、说天气、聊旅行经历。要求：第一，“去中国旅游”不能说成“旅游中国”；第二，帽子、手套、围巾都用“戴”，不用“穿”；第三，“冻得直发抖”的“得”，不许写错！</div><div class=\"py\">lín, jīntiān língxià èrshíwǔ dù, nǐ pà bu pà? bié pà, lǎoshī dài nǐ qù hā’ěrbīn kàn xuě! zhè jié kè nǐ yào xuéhuì yòng zhōngwén zuò gōnglüè, shuō tiānqì, liáo lǚxíng jīnglì. yāoqiú: dì-yī, “qù zhōngguó lǚyóu” bù néng shuō chéng “lǚyóu zhōngguó”; dì-èr, màozi, shǒutào, wéijīn dōu yòng “dài”, bú yòng “chuān”; dì-sān, “dòng de zhí fādǒu” de “de”, bù xǔ xiě cuò!</div><div class=\"vi\">→ Linh, hôm nay âm 25 độ, em có sợ không? Đừng sợ, cô dẫn em đi Cáp Nhĩ Tân ngắm tuyết! Bài này em phải biết dùng tiếng Trung để lên lịch trình, nói về thời tiết, kể chuyện đi chơi. Yêu cầu: một, “đi du lịch Trung Quốc” là 去中国旅游, không được nói 旅游中国; hai, mũ, găng tay, khăn quàng đều dùng 戴, không dùng 穿; ba, chữ 得 trong 冻得直发抖 không được viết sai!</div></div>",
+"culture": "<div class=\"culture\"><div class=\"ctt\">🇨🇳 Cô kể em nghe · Vì sao người miền Nam mê “lạnh cóng” ở Cáp Nhĩ Tân?</div>Nhiều người miền Nam Trung Quốc lớn lên mà chưa từng thấy tuyết rơi dày. Mùa đông 2023–2024, <b>哈尔滨</b> bỗng nổi như cồn trên mạng: dân địa phương trải thảm chống trượt, cắt sẵn <b>冻梨</b> (lê đông lạnh) bày đĩa đẹp như nhà hàng, tài xế còn chở khách miễn phí. Khách miền Nam mặc áo phao sáng màu, đội mũ bông được gọi yêu là <b>南方小土豆</b>. Năm nay, <b>冰雪大世界</b> lần thứ 28 mở cửa ngày 16/12/2026, rộng khoảng 1,25 triệu m²; vé người lớn từ 24/12 là 328 tệ (nên xem lại giá trước khi đi). Người Cáp Nhĩ Tân còn có một thú vui lạ: đứng giữa phố <b>中央大街</b> tuyết phủ mà… ăn kem 😄. Mẹo sống còn: ngoài trời âm 20 độ nhưng trong nhà có <b>暖气</b> (sưởi trung tâm) rất nóng, nên mặc nhiều lớp dễ cởi.</div>",
+"vocab": [
+{
+"w": "旅游",
+"py": "lǚyóu",
+"cl": "động từ / danh từ",
+"m": "du lịch",
+"tip": "Hán Việt: lữ du. Không mang tân ngữ: 去中国旅游, không nói 旅游中国.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 84L38 30l18 30l10-14l26 38z\" fill=\"#9cc7dc\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M38 30l-11 20l7-3l5 5l5-5l5 2z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"22\" r=\"9\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "景点",
+"py": "jǐngdiǎn",
+"cl": "danh từ",
+"m": "điểm tham quan",
+"tip": "景 cảnh + 点 điểm → “điểm có cảnh”.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 90S22 60 22 38a28 28 0 0 1 56 0c0 22-28 52-28 52z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M36 48h28M39 48V36M50 48V36M61 48V36M34 36l16-10l16 10z\" stroke=\"#fff\" stroke-width=\"3\" fill=\"#fff\"/></svg>"
+},
+{
+"w": "攻略",
+"py": "gōnglüè",
+"cl": "danh từ",
+"m": "cẩm nang, bí kíp (du lịch, game)",
+"tip": "Hán Việt: công lược. Đi với 做: 做攻略 = tìm hiểu, lên kế hoạch.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 26Q34 14 12 20v60q22-6 38 6q16-12 38-6V20Q66 14 50 26z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 26v60\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20 34q12-2 22 4M20 48q12-2 22 4\" stroke=\"#2e6b8a\" stroke-width=\"3\"/><path d=\"M62 62q4-16 16-26\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"4 6\"/><circle cx=\"79\" cy=\"35\" r=\"4\" fill=\"#c0392b\"/></svg>"
+},
+{
+"w": "行程",
+"py": "xíngchéng",
+"cl": "danh từ",
+"m": "lịch trình chuyến đi",
+"tip": "行 đi + 程 chặng đường. 行 ở đây đọc xíng, không phải háng.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 80q-8-24 20-26t28-32\" stroke=\"#2e6b8a\" stroke-width=\"4\" stroke-dasharray=\"6 7\"/><circle cx=\"24\" cy=\"80\" r=\"8\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"54\" r=\"7\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"73\" cy=\"22\" r=\"9\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "自由行",
+"py": "zìyóuxíng",
+"cl": "danh từ",
+"m": "du lịch tự túc",
+"tip": "自由 tự do + 行 đi. Trái với 跟团游.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"24\" r=\"10.4\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34.4 70.80000000000001v-18.2q0-15.600000000000001 15.600000000000001-15.600000000000001t15.600000000000001 15.600000000000001v18.2z\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"66\" y=\"40\" width=\"16\" height=\"28\" rx=\"6\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20 84h60\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "跟团游",
+"py": "gēntuányóu",
+"cl": "danh từ",
+"m": "du lịch theo đoàn (tour)",
+"tip": "跟 theo + 团 đoàn + 游 du lịch. Động từ: 跟团 / 报团.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"28\" cy=\"42\" r=\"8\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M16 78v-14q0-12 12-12t12 12v14z\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"52\" cy=\"42\" r=\"8\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M40 78v-14q0-12 12-12t12 12v14z\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"42\" r=\"8\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M64 78v-14q0-12 12-12t12 12v14z\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 80V14\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 14h26l-6 8l6 8H14z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "导游",
+"py": "dǎoyóu",
+"cl": "danh từ",
+"m": "hướng dẫn viên du lịch",
+"tip": "Hán Việt: đạo du — 导 dẫn đường + 游 du lịch.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"34\" r=\"10.4\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M24.4 80.80000000000001v-18.2q0-15.600000000000001 15.600000000000001-15.600000000000001t15.600000000000001 15.600000000000001v18.2z\" fill=\"#d35400\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M66 80V16\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M66 16h24l-6 9l6 9H66z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "机票",
+"py": "jīpiào",
+"cl": "danh từ",
+"m": "vé máy bay",
+"tip": "飞机 máy bay + 票 vé. Lượng từ: 一张机票.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 30h80v14a6 6 0 0 0 0 12v14H10V56a6 6 0 0 0 0-12z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M66 32v36\" stroke=\"#33414c\" stroke-width=\"3\" stroke-dasharray=\"4 5\"/><path d=\"M20 54l6 2l10-5l-8-12h5l13 9l9-4q5-1 5 1L31 61z\" fill=\"#2e8bc0\"/></svg>"
+},
+{
+"w": "航班",
+"py": "hángbān",
+"cl": "danh từ",
+"m": "chuyến bay",
+"tip": "航 (bộ thuyền 舟) đi thuyền/bay + 班 chuyến.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 56l12 4l22-10l-18-26h9l28 20l17-8q9-3 10 2q0 4-8 8L34 72q-8 3-12-2z\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "晚点",
+"py": "wǎndiǎn",
+"cl": "động từ",
+"m": "trễ giờ (máy bay, tàu xe)",
+"tip": "晚 muộn + 点 giờ. Người đến muộn thì dùng 迟到, không dùng 晚点.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"34\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 30v22l16 10\" stroke=\"#c0392b\" stroke-width=\"5\"/><circle cx=\"80\" cy=\"22\" r=\"13\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"80\" y=\"28\" font-size=\"17\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Fira Sans, Noto Sans SC\">!</text></svg>"
+},
+{
+"w": "护照",
+"py": "hùzhào",
+"cl": "danh từ",
+"m": "hộ chiếu",
+"tip": "Hán Việt: hộ chiếu. Lượng từ: 一本护照.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"10\" width=\"52\" height=\"80\" rx=\"6\" fill=\"#8e1e14\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"44\" r=\"14\" stroke=\"#f2b632\" stroke-width=\"3\"/><path d=\"M36 44h28M50 30q-9 14 0 28q9-14 0-28\" stroke=\"#f2b632\" stroke-width=\"2.5\"/><path d=\"M36 74h28\" stroke=\"#f2b632\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "签证",
+"py": "qiānzhèng",
+"cl": "danh từ",
+"m": "visa, thị thực",
+"tip": "签 ký + 证 giấy chứng nhận. Đi với 办: 办签证 = làm visa.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"18\" width=\"72\" height=\"64\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"44\" y=\"44\" font-size=\"17\" fill=\"#2e6b8a\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Fira Sans, Noto Sans SC\">VISA</text><path d=\"M24 58h26M24 70h20\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"62\" r=\"13\" stroke=\"#c0392b\" stroke-width=\"4\"/><path d=\"M62 62l5 5l8-10\" stroke=\"#c0392b\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "行李箱",
+"py": "xínglixiāng",
+"cl": "danh từ",
+"m": "vali",
+"tip": "行李 hành lý + 箱 hòm (bộ trúc ⺮). 李 đọc nhẹ.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 28V12h24v16\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"24\" y=\"28\" width=\"52\" height=\"54\" rx=\"8\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M40 38v34M60 38v34\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"88\" r=\"5\" fill=\"#33414c\"/><circle cx=\"66\" cy=\"88\" r=\"5\" fill=\"#33414c\"/></svg>"
+},
+{
+"w": "酒店",
+"py": "jiǔdiàn",
+"cl": "danh từ",
+"m": "khách sạn",
+"tip": "Không phải “quán rượu”! 酒店 / 宾馆 = khách sạn; quán bar là 酒吧.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"12\" width=\"56\" height=\"76\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34 26h8M58 26h8M34 42h8M58 42h8M34 58h8M58 58h8\" stroke=\"#f2b632\" stroke-width=\"7\"/><path d=\"M42 88V72h16v16\" fill=\"#8b5a3c\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "民宿",
+"py": "mínsù",
+"cl": "danh từ",
+"m": "homestay",
+"tip": "民 dân + 宿 trọ → trọ nhà dân.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 50L50 18l36 32v38H14z\" fill=\"#fdf0e2\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M42 88V62h16v26\" fill=\"#8b5a3c\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 52c-9-7-11-10-8-14q4-4 8 1q4-5 8-1c3 4 1 7-8 14z\" fill=\"#e0533f\"/></svg>"
+},
+{
+"w": "门票",
+"py": "ménpiào",
+"cl": "danh từ",
+"m": "vé vào cửa",
+"tip": "门 cửa + 票 vé. 买门票 / 预约门票.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 30h76v13a7 7 0 0 0 0 14v13H12V57a7 7 0 0 0 0-14z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"50\" y=\"58\" font-size=\"22\" fill=\"#33414c\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Fira Sans, Noto Sans SC\">门票</text></svg>"
+},
+{
+"w": "迷路",
+"py": "mílù",
+"cl": "động từ (li hợp)",
+"m": "lạc đường",
+"tip": "Hán Việt: mê lộ. Li hợp: 迷了路 / 迷过路.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 90V44M50 30H22l-10 9l10 9h28M50 14h28l10 8l-10 8H50\" stroke=\"#33414c\" stroke-width=\"3\" fill=\"#fdf0e2\"/><path d=\"M50 90V10\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"76\" y=\"74\" font-size=\"34\" fill=\"#c0392b\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Fira Sans, Noto Sans SC\">?</text></svg>"
+},
+{
+"w": "特色",
+"py": "tèsè",
+"cl": "danh từ",
+"m": "nét đặc sắc, đặc trưng",
+"tip": "Hán Việt: đặc sắc. 特色小吃 = món ăn vặt đặc trưng."
+},
+{
+"w": "当地",
+"py": "dāngdì",
+"cl": "danh từ",
+"m": "bản địa, địa phương (nơi đang nói tới)",
+"tip": "当地人 = dân địa phương. 当 đọc dāng (thanh 1)."
+},
+{
+"w": "气温",
+"py": "qìwēn",
+"cl": "danh từ",
+"m": "nhiệt độ không khí",
+"tip": "Hán Việt: khí ôn. 气温下降 = nhiệt độ giảm.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M42 58V20a8 8 0 0 1 16 0v38a17 17 0 1 1-16 0z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"73\" r=\"9\" fill=\"#2e8bc0\"/><path d=\"M50 66V48\" stroke=\"#2e8bc0\" stroke-width=\"6\"/><path d=\"M68 24h10M68 36h7M68 48h10\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "零下",
+"py": "língxià",
+"cl": "danh từ",
+"m": "dưới 0 độ, âm … độ",
+"tip": "零 số 0 + 下 dưới. Đứng TRƯỚC con số: 零下二十度 = âm 20 độ.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"26\" width=\"76\" height=\"48\" rx=\"10\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/><text x=\"50\" y=\"61\" font-size=\"28\" fill=\"#2e6b8a\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Fira Sans, Noto Sans SC\">-25°</text></svg>"
+},
+{
+"w": "雪花",
+"py": "xuěhuā",
+"cl": "danh từ",
+"m": "bông tuyết",
+"tip": "雪 tuyết + 花 hoa. 飘雪花 = tuyết bay bay.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 16v68M20.6 33.0l58.9 34.0M20.6 67.0l58.9 -34.0\" stroke=\"#2e8bc0\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "结冰",
+"py": "jiébīng",
+"cl": "động từ (li hợp)",
+"m": "đóng băng",
+"tip": "结 kết lại + 冰 băng. 路上结冰了 = đường đóng băng rồi.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 40h84v46H8z\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M22 40l6 20l10-20M46 40l8 28l8-28M70 40l6 16l8-16\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M18 24q8-8 16 0t16 0t16 0t16 0\" stroke=\"#2e8bc0\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "冰雕",
+"py": "bīngdiāo",
+"cl": "danh từ",
+"m": "tượng băng, điêu khắc băng",
+"tip": "冰 băng + 雕 chạm khắc. 雪雕 = tượng tuyết.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 86V44l-4-6V26h10v7h8v-7h10v12H54V26h10v7h8v-7h10v12l-4 6v42z\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M42 86V68q8-12 16 0v18\" fill=\"#8fd0ee\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 52l8 8M66 50l-6 7\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "滑雪",
+"py": "huáxuě",
+"cl": "động từ (li hợp)",
+"m": "trượt tuyết",
+"tip": "滑 trượt + 雪 tuyết. 滑雪滑得很好, 滑过两次雪.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"54\" cy=\"22\" r=\"9\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M52 32l-10 22l14 8l-4 16\" stroke=\"#e0533f\" stroke-width=\"9\"/><path d=\"M48 40l22 8\" stroke=\"#33414c\" stroke-width=\"5\"/><path d=\"M70 40l-8 40\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M14 66l68 26q8 2 9-4\" stroke=\"#2e6b8a\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "滑冰",
+"py": "huábīng",
+"cl": "động từ (li hợp)",
+"m": "trượt băng",
+"tip": "滑 trượt + 冰 băng. Cũng nói 溜冰 liūbīng.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 14h22v30l22 10v14H30z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M38 26h12M38 36h12\" stroke=\"#e0533f\" stroke-width=\"3\"/><path d=\"M38 68v10M70 68v10\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M22 80h58q8 0 10-6\" stroke=\"#2e6b8a\" stroke-width=\"5\"/></svg>"
+},
+{
+"w": "堆雪人",
+"py": "duī xuěrén",
+"cl": "cụm động từ",
+"m": "đắp người tuyết",
+"tip": "堆 chất đống (土) + 雪人 người tuyết.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"68\" r=\"22\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"34\" r=\"15\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"31\" r=\"2.5\" fill=\"#33414c\"/><circle cx=\"56\" cy=\"31\" r=\"2.5\" fill=\"#33414c\"/><path d=\"M50 36l12 3l-12 3z\" fill=\"#e67e22\"/><path d=\"M36 48q14 8 28 0\" stroke=\"#c0392b\" stroke-width=\"6\"/><path d=\"M28 62L12 50M72 62l16-12\" stroke=\"#8b5a3c\" stroke-width=\"4\"/></svg>"
+},
+{
+"w": "帽子",
+"py": "màozi",
+"cl": "danh từ",
+"m": "mũ",
+"tip": "Đi với 戴: 戴帽子. Lượng từ: 一顶帽子.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 62q0-36 28-36t28 36z\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"16\" y=\"60\" width=\"68\" height=\"16\" rx=\"8\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"20\" r=\"9\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "手套",
+"py": "shǒutào",
+"cl": "danh từ",
+"m": "găng tay",
+"tip": "手 tay + 套 bao, bọc. 戴手套; 一副手套 = một đôi găng.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 72V34q0-16 16-16t16 16v14q4-10 12-8q6 3 2 12L66 72z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><rect x=\"30\" y=\"70\" width=\"40\" height=\"14\" rx=\"5\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "围巾",
+"py": "wéijīn",
+"cl": "danh từ",
+"m": "khăn quàng cổ",
+"tip": "围 vây quanh + 巾 khăn. 戴 / 围围巾; 一条围巾.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 26q28 18 56 0v16q-28 18-56 0z\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M54 48l8 38h18l-10-44\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M58 64h15M60 74h17\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "羽绒服",
+"py": "yǔróngfú",
+"cl": "danh từ",
+"m": "áo phao lông vũ",
+"tip": "羽绒 lông vũ + 服 áo. Áo thì dùng 穿: 穿羽绒服.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 18h32l22 16l-6 34H72v20H28V68H18l-6-34z\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 18v70M28 42h44M28 56h44M28 70h44\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "保暖",
+"py": "bǎonuǎn",
+"cl": "động từ / tính từ",
+"m": "giữ ấm; ấm",
+"tip": "Hán Việt: bảo noãn. 这件衣服很保暖 = áo này giữ ấm tốt."
+},
+{
+"w": "暖宝宝",
+"py": "nuǎnbǎobao",
+"cl": "danh từ",
+"m": "miếng dán giữ nhiệt",
+"tip": "暖 ấm + 宝宝 em bé. 贴暖宝宝 = dán miếng giữ nhiệt.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"28\" width=\"60\" height=\"54\" rx=\"8\" fill=\"#fdecea\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 72c-16-12-20-18-15-26q7-7 15 2q8-9 15-2c5 8 1 14-15 26z\" fill=\"#e0533f\"/><path d=\"M34 20q-5-5 0-10M50 20q-5-5 0-10M66 20q-5-5 0-10\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "冻梨",
+"py": "dònglí",
+"cl": "danh từ",
+"m": "lê đông lạnh (đặc sản Đông Bắc)",
+"tip": "冻 đông lạnh + 梨 lê. Để tan bớt, cắn một lỗ rồi hút nước.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 26c12 0 12 12 18 24c12 22 0 38-18 38s-30-16-18-38c6-12 6-24 18-24z\" fill=\"#5a4636\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 26q0-10 8-14\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M40 56q-4 12 4 20\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M80 16v20M71.3 21.0l17.3 10.0M71.3 31.0l17.3 -10.0\" stroke=\"#2e8bc0\" stroke-width=\"3\"/></svg>"
+},
+{
+"w": "冰糖葫芦",
+"py": "bīngtánghúlu",
+"cl": "danh từ",
+"m": "kẹo hồ lô (quả sơn tra bọc đường)",
+"tip": "冰糖 đường phèn + 葫芦 quả bầu. 一串冰糖葫芦 = một xiên.",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 6v90\" stroke=\"#8b5a3c\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"22\" r=\"11\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"44\" r=\"11\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"66\" r=\"11\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M45 18l3-3M45 40l3-3M45 62l3-3\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+}
+],
+"phr": [
+{
+"w": "做攻略",
+"py": "zuò gōnglüè",
+"lt": "(cụm động từ)",
+"m": "tìm hiểu, lên kế hoạch trước chuyến đi",
+"ex": [
+"去旅游以前，我一般先上网做攻略。",
+"qù lǚyóu yǐqián, wǒ yìbān xiān shàngwǎng zuò gōnglüè.",
+"Trước khi đi du lịch, mình thường lên mạng tìm hiểu trước."
+]
+},
+{
+"w": "说走就走的旅行",
+"py": "shuō zǒu jiù zǒu de lǚxíng",
+"lt": "(cụm danh từ, rất hay gặp trên mạng)",
+"m": "chuyến đi ngẫu hứng, thích là đi",
+"ex": [
+"我一直想来一场说走就走的旅行。",
+"wǒ yìzhí xiǎng lái yì chǎng shuō zǒu jiù zǒu de lǚxíng.",
+"Mình luôn muốn có một chuyến đi ngẫu hứng, thích là lên đường."
+]
+},
+{
+"w": "把行程排得满满的",
+"py": "bǎ xíngchéng pái de mǎnmǎn de",
+"lt": "(câu chữ 把)",
+"m": "xếp lịch trình kín mít",
+"ex": [
+"别把行程排得满满的，留点儿时间休息。",
+"bié bǎ xíngchéng pái de mǎnmǎn de, liú diǎnr shíjiān xiūxi.",
+"Đừng xếp lịch kín mít, chừa chút thời gian nghỉ ngơi."
+]
+},
+{
+"w": "值得一去",
+"py": "zhíde yí qù",
+"lt": "(cụm tính từ)",
+"m": "đáng để đi một lần",
+"ex": [
+"冰雪大世界虽然冷，但是真的值得一去。",
+"bīngxuě dàshìjiè suīrán lěng, dànshì zhēn de zhíde yí qù.",
+"Thế giới Băng Tuyết tuy lạnh nhưng thật sự đáng đi một lần."
+]
+},
+{
+"w": "人山人海",
+"py": "rén shān rén hǎi",
+"lt": "(thành ngữ)",
+"m": "đông nghịt người",
+"ex": [
+"国庆节的时候，长城上人山人海。",
+"guóqìngjié de shíhou, chángchéng shang rén shān rén hǎi.",
+"Dịp Quốc khánh, trên Trường Thành đông nghịt người."
+]
+},
+{
+"w": "能帮我们拍张照吗？",
+"py": "néng bāng wǒmen pāi zhāng zhào ma?",
+"lt": "(câu nhờ vả)",
+"m": "chụp giúp bọn mình một tấm ảnh được không?",
+"ex": [
+"你好，能帮我们拍张照吗？谢谢！",
+"nǐ hǎo, néng bāng wǒmen pāi zhāng zhào ma? xièxie!",
+"Chào bạn, chụp giúp bọn mình một tấm ảnh được không? Cảm ơn!"
+]
+},
+{
+"w": "冻坏了",
+"py": "dòng huài le",
+"lt": "(động từ + bổ ngữ)",
+"m": "lạnh cóng, rét run cả người",
+"ex": [
+"外面太冷了，快进来，别冻坏了！",
+"wàimiàn tài lěng le, kuài jìnlai, bié dòng huài le!",
+"Bên ngoài lạnh lắm, vào nhanh đi, đừng để cóng!"
+]
+},
+{
+"w": "穿得像个粽子",
+"py": "chuān de xiàng ge zòngzi",
+"lt": "(cách nói vui)",
+"m": "mặc kín mít, tròn như cái bánh chưng",
+"ex": [
+"她穿得像个粽子，只露出两只眼睛。",
+"tā chuān de xiàng ge zòngzi, zhǐ lùchū liǎng zhī yǎnjing.",
+"Cô ấy mặc nhiều lớp tròn xoe, chỉ hở mỗi hai con mắt."
+]
+},
+{
+"w": "入乡随俗",
+"py": "rù xiāng suí sú",
+"lt": "(thành ngữ)",
+"m": "nhập gia tuỳ tục",
+"ex": [
+"来了东北就入乡随俗，尝尝冻梨吧！",
+"lái le dōngběi jiù rù xiāng suí sú, chángchang dònglí ba!",
+"Đến Đông Bắc rồi thì nhập gia tuỳ tục, nếm thử lê đông lạnh đi!"
+]
+},
+{
+"w": "不虚此行",
+"py": "bù xū cǐ xíng",
+"lt": "(thành ngữ)",
+"m": "chuyến đi không uổng phí",
+"ex": [
+"看到日出的那一刻，我觉得不虚此行。",
+"kàn dào rìchū de nà yí kè, wǒ juéde bù xū cǐ xíng.",
+"Khoảnh khắc thấy mặt trời mọc, mình thấy chuyến đi này không uổng."
+]
+},
+{
+"w": "玩儿得很尽兴",
+"py": "wánr de hěn jìnxìng",
+"lt": "(động từ + 得 + bổ ngữ)",
+"m": "chơi rất đã, hết mình",
+"ex": [
+"这次在哈尔滨，我们玩儿得很尽兴。",
+"zhè cì zài hā’ěrbīn, wǒmen wánr de hěn jìnxìng.",
+"Lần này ở Cáp Nhĩ Tân, bọn mình chơi rất đã."
+]
+},
+{
+"w": "赶得上 / 赶不上飞机",
+"py": "gǎn de shàng / gǎn bu shàng fēijī",
+"lt": "(động từ + bổ ngữ khả năng)",
+"m": "kịp / không kịp chuyến bay",
+"ex": [
+"快点儿，再不走就赶不上飞机了！",
+"kuài diǎnr, zài bù zǒu jiù gǎn bu shàng fēijī le!",
+"Nhanh lên, không đi ngay là lỡ chuyến bay đấy!"
+]
+}
+],
+"warnA1": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Lỗi người Việt hay mắc</div><div class=\"wi\"><b>旅游 không có tân ngữ:</b> tiếng Việt nói “du lịch Trung Quốc”, tiếng Trung phải có 去: ✗ 我想旅游中国 → ✓ 我想<b>去中国旅游</b>.</div><div class=\"wi\"><b>穿 ≠ 戴:</b> thứ xỏ người, chân vào (áo, quần, giày) dùng <b>穿</b>; phụ kiện (mũ, găng, khăn, kính) dùng <b>戴</b>. ✗ 穿手套 → ✓ <b>戴</b>手套.</div><div class=\"wi\"><b>Nhiệt độ âm:</b> 零下 đứng trước con số: ✗ 二十五度零下 → ✓ <b>零下</b>二十五度.</div><div class=\"wi\"><b>Trễ:</b> tàu xe, máy bay → <b>晚点</b>; người → <b>迟到</b>. ✗ 我今天上班晚点了 → ✓ 我今天上班<b>迟到</b>了.</div><div class=\"wi\"><b>Đa âm:</b> 行程 <b>xíng</b>chéng, 自由行 zìyóu<b>xíng</b>, nhưng 银行 yín<b>háng</b>. 攻略 đọc gōng<b>lüè</b> (ü, tròn môi), đừng đọc thành “lue” kiểu tiếng Việt.</div></div>",
+"gram": [
+{
+"t": "1. 跟 / 和……比起来 <span class=\"pyc\">gēn / hé……bǐ qǐlai</span>",
+"x": "“So với … thì …” — đưa đối tượng so sánh lên <b>đầu câu</b>, rồi mới nêu nhận xét. Mềm và rõ hơn câu 比, rất hợp để mở ý trong bài nói HSKK.",
+"ex": [
+[
+"跟广州比起来，哈尔滨的冬天冷多了。",
+"gēn guǎngzhōu bǐ qǐlai, hā’ěrbīn de dōngtiān lěng duō le.",
+"So với Quảng Châu, mùa đông Cáp Nhĩ Tân lạnh hơn nhiều."
+],
+[
+"和酒店比起来，民宿更有当地特色。",
+"hé jiǔdiàn bǐ qǐlai, mínsù gèng yǒu dāngdì tèsè.",
+"So với khách sạn, homestay đậm nét địa phương hơn."
+]
+],
+"n": "<b>注意:</b> Vế sau dùng 更 / 多了 / 一点儿, <b>không dùng 很</b>. ✗ 跟广州比起来，哈尔滨很冷多了 → ✓ ……，哈尔滨<b>冷多了</b>."
+},
+{
+"t": "2. 多亏……，（才 / 不然）…… <span class=\"pyc\">duōkuī……, (cái / bùrán)……</span>",
+"x": "“May nhờ có … (nên mới … / không thì …)” — nhờ sự giúp đỡ hay điều kiện tốt mà tránh được chuyện xấu hoặc đạt kết quả tốt. Có ý <b>biết ơn</b>.",
+"ex": [
+[
+"多亏你提醒我，我才没忘带护照。",
+"duōkuī nǐ tíxǐng wǒ, wǒ cái méi wàng dài hùzhào.",
+"May nhờ cậu nhắc, mình mới không quên mang hộ chiếu."
+],
+[
+"多亏穿了羽绒服，不然我早就冻感冒了。",
+"duōkuī chuān le yǔróngfú, bùrán wǒ zǎo jiù dòng gǎnmào le.",
+"May mà mặc áo phao, không thì mình đã cảm lạnh từ lâu."
+]
+],
+"n": "<b>注意:</b> 才 đứng <b>sau chủ ngữ</b>: ✗ 多亏你，才我没迷路 → ✓ 多亏你，<b>我才</b>没迷路. Cảm ơn trực tiếp cũng nói được: <b>多亏了你！</b> (May mà có cậu!)"
+},
+{
+"t": "3. 顺便 <span class=\"pyc\">shùnbiàn</span>",
+"x": "“Tiện thể, nhân tiện” — khi làm việc chính thì làm luôn việc phụ. 顺便 đứng <b>trước động từ</b> của việc <b>phụ</b>.",
+"ex": [
+[
+"我去北京出差，顺便看看老同学。",
+"wǒ qù běijīng chūchāi, shùnbiàn kànkan lǎo tóngxué.",
+"Mình đi công tác Bắc Kinh, tiện thể thăm bạn học cũ."
+],
+[
+"你下楼的时候，能顺便帮我拿一下快递吗？",
+"nǐ xià lóu de shíhou, néng shùnbiàn bāng wǒ ná yíxià kuàidì ma?",
+"Lúc xuống nhà, cậu tiện thể lấy giúp mình gói hàng được không?"
+]
+],
+"n": "<b>注意:</b> Việc quan trọng không được nói là 顺便: ✗ 我顺便来参加你的婚礼 (mình “tiện thể” đến dự đám cưới cậu) — cô dâu nghe là giận ngay!"
+},
+{
+"t": "4. 从来没（有）+ V + 过 <span class=\"pyc\">cónglái méi (yǒu)……guo</span>",
+"x": "“Từ trước đến nay chưa từng …”. Kinh nghiệm chưa có → <b>从来没……过</b>. Thói quen không bao giờ làm → <b>从来不……</b> (không có 过).",
+"ex": [
+[
+"我从来没见过这么大的雪。",
+"wǒ cónglái méi jiàn guo zhème dà de xuě.",
+"Mình chưa từng thấy tuyết lớn thế này."
+],
+[
+"他从来不跟团，每次都自己做攻略。",
+"tā cónglái bù gēn tuán, měi cì dōu zìjǐ zuò gōnglüè.",
+"Anh ấy không bao giờ đi tour, lần nào cũng tự lên kế hoạch."
+]
+],
+"n": "<b>注意:</b> Hai lỗi kinh điển: quên 过 (✗ 我从来没去哈尔滨) và dùng 不 với 过 (✗ 我从来不去过). ✓ 我从来<b>没</b>去<b>过</b>哈尔滨."
+},
+{
+"t": "5. V / Adj + 得 + cụm động từ <span class=\"pyc\">dòng de zhí fādǒu</span>",
+"x": "“… đến mức …” — sau 得 không chỉ là tính từ (跑得很快) mà có thể là <b>cả một hành động / trạng thái</b> do việc trước gây ra. Hay gặp với cảm giác mạnh: 冻, 累, 高兴, 紧张, 笑. <b>直 + V</b> = cứ … liên tục.",
+"ex": [
+[
+"外面零下二十度，我冻得直发抖。",
+"wàimiàn língxià èrshí dù, wǒ dòng de zhí fādǒu.",
+"Ngoài trời âm 20 độ, mình lạnh đến run cầm cập."
+],
+[
+"第一次看见雪，她高兴得跳了起来。",
+"dì-yī cì kànjiàn xuě, tā gāoxìng de tiào le qǐlai.",
+"Lần đầu thấy tuyết, cô ấy vui đến mức nhảy cẫng lên."
+]
+],
+"n": "<b>注意:</b> Đã tả bằng cụm động từ thì bỏ 很: ✗ 我很冻得发抖 → ✓ 我<b>冻得</b>发抖. Và nhớ: đây là <b>得</b>, không phải 地!"
+},
+{
+"t": "6. 说不定 <span class=\"pyc\">shuōbudìng</span>",
+"x": "“Biết đâu, không chừng” — phỏng đoán điều <b>có thể xảy ra</b>, giọng thân mật. Đứng trước động từ hoặc đầu câu. Chuyện tốt hay xấu đều dùng được (khác 恐怕, thường là chuyện không mong muốn).",
+"ex": [
+[
+"早点儿去吧，说不定不用排队。",
+"zǎo diǎnr qù ba, shuōbudìng búyòng páiduì.",
+"Đi sớm chút đi, biết đâu không phải xếp hàng."
+],
+[
+"带把伞吧，下午说不定会下雪。",
+"dài bǎ sǎn ba, xiàwǔ shuōbudìng huì xià xuě.",
+"Mang ô đi, chiều không chừng có tuyết đấy."
+]
+],
+"n": "<b>注意:</b> 说不定 (biết đâu) ≠ 不一定 (chưa chắc). 他<b>说不定</b>会来 = biết đâu anh ấy đến; 他<b>不一定</b>会来 = chưa chắc anh ấy đến."
+}
+],
+"warnA2": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Ôn 地 / 得 giữa trời tuyết</div><div class=\"wi\"><b>得 sau động từ:</b> 她滑雪滑<b>得</b>很好 (cô ấy trượt tuyết rất giỏi) — 滑雪 là động từ li hợp, phải <b>lặp lại 滑</b>. ✗ 她滑雪得很好.</div><div class=\"wi\"><b>地 trước động từ:</b> 路上结冰了，要慢慢<b>地</b>走 (đường đóng băng, phải đi từ từ). So sánh: 他走<b>得</b>很慢 (anh ấy đi rất chậm).</div></div>",
+"slang": [
+{
+"w": "特种兵旅行",
+"py": "tèzhǒngbīng lǚxíng",
+"cl": "cụm danh từ",
+"m": "du lịch “chạy sô”: ít ngày, nhiều điểm, ngủ ít",
+"lit": "Nghĩa đen: “du lịch kiểu lính đặc nhiệm”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"36\" cy=\"26\" r=\"10.4\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M20.4 72.80000000000001v-18.2q0-15.600000000000001 15.600000000000001-15.600000000000001t15.600000000000001 15.600000000000001v18.2z\" fill=\"#5b7a3a\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M24 20q12-14 24 0z\" fill=\"#5b7a3a\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M62 30h28M66 46h24M62 62h28\" stroke=\"#c0392b\" stroke-width=\"4\"/></svg>",
+"real": "Nổi từ mùa xuân 2023: sinh viên đi tàu đêm, một ngày cày cả chục điểm, tiêu thật ít tiền.",
+"ex": [
+"周末两天玩儿六个景点，这也太特种兵了吧！",
+"zhōumò liǎng tiān wánr liù ge jǐngdiǎn, zhè yě tài tèzhǒngbīng le ba!",
+"Hai ngày cuối tuần đi sáu điểm, chạy sô quá đấy!"
+]
+},
+{
+"w": "南方小土豆",
+"py": "nánfāng xiǎo tǔdòu",
+"cl": "cụm danh từ",
+"m": "khách miền Nam lên miền Bắc chơi tuyết (gọi yêu)",
+"lit": "Nghĩa đen: “củ khoai tây nhỏ phương Nam”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 14C78 14 88 40 84 62C80 86 62 90 50 90S20 86 16 62C12 40 22 14 50 14z\" fill=\"#d9a868\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"50\" r=\"4\" fill=\"#33414c\"/><circle cx=\"62\" cy=\"50\" r=\"4\" fill=\"#33414c\"/><path d=\"M40 64q10 9 20 0\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M82 7v22M72.5 12.5l19.1 11.0M72.5 23.5l19.1 -11.0\" stroke=\"#2e8bc0\" stroke-width=\"3\"/></svg>",
+"real": "Nổi mùa đông 2023–2024, ý trêu khách miền Nam nhỏ nhắn, mặc áo phao tròn xoe. Tự gọi mình thì vui; gọi người lạ thì cẩn thận, có người thấy không được tôn trọng.",
+"ex": [
+"我们几个南方小土豆，第一次来东北看雪！",
+"wǒmen jǐ ge nánfāng xiǎo tǔdòu, dì-yī cì lái dōngběi kàn xuě!",
+"Mấy đứa miền Nam bọn mình lần đầu lên Đông Bắc ngắm tuyết!"
+]
+},
+{
+"w": "尔滨",
+"py": "ěr bīn",
+"cl": "danh từ riêng",
+"m": "tên gọi thân mật của Cáp Nhĩ Tân",
+"lit": "Nghĩa đen: “(Cáp) Nhĩ Tân — bỏ bớt chữ đầu 哈”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 88V50h40v38z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M30 50q-4-24 20-36q24 12 20 36z\" fill=\"#3c8d6a\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M50 14V4M46 7h8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M43 88V66q7-9 14 0v22\" fill=\"#8b5a3c\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>",
+"real": "Gọi bớt họ như gọi bạn thân. Câu đùa nổi tiếng của dân địa phương khi thấy thành phố chiều khách quá mức: 尔滨，你让我感到陌生！",
+"ex": [
+"尔滨，你让我感到陌生！",
+"ěr bīn, nǐ ràng wǒ gǎndào mòshēng!",
+"Cáp Nhĩ Tân ơi, trông bạn lạ quá, tôi nhận không ra nữa rồi!"
+]
+},
+{
+"w": "出片",
+"py": "chūpiàn",
+"cl": "động từ / tính từ",
+"m": "chụp lên ảnh rất đẹp, nhiều ảnh “đỉnh”",
+"lit": "Nghĩa đen: “ra ảnh, ra phim”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 34h18l6-10h28l6 10h18v46H12z\" fill=\"#5d6d7a\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"56\" r=\"16\" fill=\"#cfe8f5\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"56\" r=\"7\" fill=\"#33414c\"/><path d=\"M80 10l3 8l8 3l-8 3l-3 8l-3-8l-8-3l8-3z\" fill=\"#f2b632\"/></svg>",
+"real": "Tiêu chí chọn chỗ chơi của giới trẻ: 很出片, 随手一拍都出片.",
+"ex": [
+"这件红色的羽绒服在雪地里特别出片。",
+"zhè jiàn hóngsè de yǔróngfú zài xuědì li tèbié chūpiàn.",
+"Cái áo phao đỏ này chụp trên nền tuyết lên ảnh cực đẹp."
+]
+},
+{
+"w": "氛围感",
+"py": "fēnwéigǎn",
+"cl": "danh từ",
+"m": "cảm giác có “không khí”, đẹp có mood",
+"lit": "Nghĩa đen: “cảm giác bầu không khí”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 22q40 18 80 0\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"24\" cy=\"36\" r=\"7\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"40\" r=\"7\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"36\" r=\"7\" fill=\"#f2b632\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34 62h32v14q0 12-16 12t-16-12z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>",
+"real": "氛围 bầu không khí + 感 cảm giác. Đi với 有 / 很有 / 满满: 氛围感满满.",
+"ex": [
+"这家小店的灯光很有氛围感。",
+"zhè jiā xiǎo diàn de dēngguāng hěn yǒu fēnwéigǎn.",
+"Ánh đèn của quán nhỏ này rất có không khí."
+]
+},
+{
+"w": "人从众",
+"py": "rén cóng zhòng",
+"cl": "cụm từ hài hước",
+"m": "đông nghẹt, toàn người là người",
+"lit": "Nghĩa đen: “chữ 人 (1 người) → 从 (2 người) → 众 (3 người)”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"14\" r=\"7.2\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M39.2 46.4v-12.6q0-10.8 10.8-10.8t10.8 10.8v12.6z\" fill=\"#c0392b\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"28\" cy=\"52\" r=\"7.2\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M17.2 84.4v-12.6q0-10.8 10.8-10.8t10.8 10.8v12.6z\" fill=\"#2e6b8a\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"72\" cy=\"52\" r=\"7.2\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M61.2 84.4v-12.6q0-10.8 10.8-10.8t10.8 10.8v12.6z\" fill=\"#3c8d40\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>",
+"real": "Chơi chữ bằng hình chữ Hán: càng viết càng thêm người. Hay dùng cho điểm du lịch ngày lễ.",
+"ex": [
+"一到假期，这个景点就是“人从众”。",
+"yí dào jiàqī, zhège jǐngdiǎn jiù shì “rén cóng zhòng”.",
+"Hễ đến kỳ nghỉ là điểm này đông nghẹt người."
+]
+},
+{
+"w": "嘎嘎",
+"py": "gāgā",
+"cl": "phó từ (tiếng địa phương Đông Bắc)",
+"m": "cực kỳ, siêu",
+"lit": "Nghĩa đen: “tiếng kêu “cạc cạc” của vịt, ngỗng”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 62q0 22 28 22t34-26q-14 6-22-2V30q0-14-14-14T34 30v14q-14 4-14 18z\" fill=\"#fff\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M34 28l-18 5l18 5z\" fill=\"#e67e22\" stroke=\"#33414c\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"27\" r=\"3\" fill=\"#33414c\"/></svg>",
+"real": "Mượn âm chữ, đứng trước tính từ: 嘎嘎香, 嘎嘎冷, 嘎嘎好吃. Cả nước dùng để nhại giọng Đông Bắc cho vui.",
+"ex": [
+"这家的铁锅炖嘎嘎香！",
+"zhè jiā de tiěguō dùn gāgā xiāng!",
+"Món hầm nồi gang quán này thơm ngon cực kỳ!"
+]
+},
+{
+"w": "反向旅游",
+"py": "fǎnxiàng lǚyóu",
+"cl": "cụm danh từ",
+"m": "tránh điểm đông, đến nơi ít người biết",
+"lit": "Nghĩa đen: “du lịch ngược hướng”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 28h50M46 16l14 12l-14 12\" stroke=\"#9aa5ad\" stroke-width=\"6\"/><path d=\"M10 50h50M46 38l14 12l-14 12\" stroke=\"#9aa5ad\" stroke-width=\"6\"/><path d=\"M90 76H36M50 62L36 76l14 14\" stroke=\"#c0392b\" stroke-width=\"7\"/></svg>",
+"real": "Ngày lễ ai cũng đổ về thành phố lớn, người trẻ rủ nhau về thị trấn nhỏ, vừa rẻ vừa yên.",
+"ex": [
+"今年国庆我们打算反向旅游，去一个小县城。",
+"jīnnián guóqìng wǒmen dǎsuàn fǎnxiàng lǚyóu, qù yí ge xiǎo xiànchéng.",
+"Quốc khánh năm nay bọn mình định tránh chỗ đông, về một huyện nhỏ chơi."
+]
+},
+{
+"w": "宠粉",
+"py": "chǒngfěn",
+"cl": "động từ / tính từ",
+"m": "chiều fan, chiều khách hết mức",
+"lit": "Nghĩa đen: “cưng chiều người hâm mộ”",
+"ic": "<svg viewBox=\"0 0 100 100\" width=\"74\" height=\"74\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 60C26 42 20 32 28 20q11-10 22 4q11-14 22-4c8 12 2 22-22 40z\" fill=\"#e0533f\" stroke=\"#33414c\" stroke-width=\"3\"/><path d=\"M12 74h16l12 6h16q6 0 4 6H40M60 84l20-10q8-2 8 4L62 94H12\" fill=\"#ffd9b8\" stroke=\"#33414c\" stroke-width=\"3\"/></svg>",
+"real": "粉 = 粉丝. Ban đầu nói về thần tượng, nay khen cả cửa hàng, thành phố biết chiều khách.",
+"ex": [
+"排队的时候还送热姜茶，这个景区太宠粉了！",
+"páiduì de shíhou hái sòng rè jiāngchá, zhège jǐngqū tài chǒngfěn le!",
+"Lúc xếp hàng còn được tặng trà gừng nóng, khu này chiều khách quá!"
+]
+}
+],
+"warnA3": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Dùng tiếng lóng cho đúng chỗ</div><div class=\"wi\"><b>南方小土豆</b>: tự nhận thì dễ thương, nhưng đừng gọi người mới gặp là 小土豆 — có người miền Nam thấy bị chê thấp bé. Lịch sự: <b>南方游客</b>.</div><div class=\"wi\"><b>嘎嘎</b> là khẩu ngữ Đông Bắc, bài thi HSK phải viết <b>非常 / 特别</b>. <b>人从众</b> trong văn viết dùng <b>人山人海</b>.</div></div>",
+"conf": [
+{
+"b": "滑 / 骨 / 猾",
+"py": "huá / gǔ / huá",
+"d": "骨 = xương (骨头). 滑 = 氵 (nước) + 骨 → trơn, trượt (滑雪, 滑倒). 猾 = 犭 (con thú) + 骨 → xảo quyệt (狡猾 jiǎohuá).",
+"tip": "Có nước thì trơn, có thú thì gian.",
+"ex": [
+"路太滑，他摔了一下，还好没伤到骨头。",
+"lù tài huá, tā shuāi le yíxià, hái hǎo méi shāng dào gǔtou.",
+"Đường trơn quá, cậu ấy ngã một cái, may mà không gãy xương."
+]
+},
+{
+"b": "冻 / 栋 / 陈",
+"py": "dòng / dòng / chén",
+"d": "Cùng phần 东. 冻 có 冫 (băng, <b>hai</b> chấm) → đông lạnh. 栋 có 木 (gỗ) → toà (lượng từ nhà). 陈 có 阝 → họ Trần; cũ.",
+"tip": "Hai chấm là băng, cây là toà nhà.",
+"ex": [
+"陈老师住的那栋楼没有暖气，她快冻坏了。",
+"chén lǎoshī zhù de nà dòng lóu méiyǒu nuǎnqì, tā kuài dòng huài le.",
+"Toà nhà cô Trần ở không có sưởi, cô ấy sắp cóng rồi."
+]
+},
+{
+"b": "飘 / 漂 / 票",
+"py": "piāo / piào (piāo) / piào",
+"d": "票 = vé. 飘 = 票 + 风 (gió) → bay trong gió (飘雪). 漂 = 氵 + 票 → trôi trên nước đọc piāo; trong 漂亮 đọc piào.",
+"tip": "Có gió thì bay, có nước thì trôi.",
+"ex": [
+"窗外飘着雪花，冰灯真漂亮，这张门票买得值！",
+"chuāng wài piāo zhe xuěhuā, bīngdēng zhēn piàoliang, zhè zhāng ménpiào mǎi de zhí!",
+"Ngoài cửa sổ tuyết bay, đèn băng đẹp thật, tấm vé này mua đáng tiền!"
+]
+},
+{
+"b": "暖 / 缓 / 援",
+"py": "nuǎn / huǎn / yuán",
+"d": "Cùng phần 爰. 暖 có 日 (mặt trời) → ấm. 缓 có 纟 (sợi tơ) → chậm, từ từ (缓慢). 援 có 扌 (tay) → đưa tay cứu giúp (救援 jiùyuán).",
+"tip": "Nắng thì ấm, tơ thì từ từ, tay thì cứu.",
+"ex": [
+"雪地里，救援车开得很缓慢，可是大家心里很温暖。",
+"xuědì li, jiùyuánchē kāi de hěn huǎnmàn, kěshì dàjiā xīnli hěn wēnnuǎn.",
+"Giữa trời tuyết, xe cứu hộ chạy rất chậm, nhưng lòng ai cũng ấm áp."
+]
+}
+],
+"warnA4": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Viết chữ cho đúng</div><div class=\"wi\"><b>冰, 冻, 冷</b> đều có <b>冫</b> — chỉ <b>hai</b> chấm. Viết ba chấm thành 氵 là sai ngay! Còn <b>滑, 漂</b> thì ba chấm.</div><div class=\"wi\"><b>游</b> = 氵 + 方 + phần bên phải có 子 (đừng viết 子 thành 于). <b>戴</b> (đội, đeo) có phần 異 bên trong, khác với <b>带</b> (mang theo).</div></div>",
+"reading": {
+"title": "何苗的“小土豆”之旅",
+"py": "hé miáo de “xiǎo tǔdòu” zhī lǚ",
+"vi": "Chuyến đi ngắm tuyết của cô giáo miền Nam Hà Miêu",
+"paras": [
+[
+"何苗今年二十五岁，在广州的一家幼儿园当老师。她长这么大，从来没见过雪。十二月的一天，同事小满把手机递给她看：“冰雪大世界开园了！你看这照片，太出片了！”两个人越看越激动，当天晚上就买好了去哈尔滨的机票。假期只有三天，她们决定来一次“特种兵旅行”。",
+"hé miáo jīnnián èrshíwǔ suì, zài guǎngzhōu de yì jiā yòu’éryuán dāng lǎoshī. tā zhǎng zhème dà, cónglái méi jiàn guo xuě. shí’èr yuè de yì tiān, tóngshì xiǎomǎn bǎ shǒujī dì gěi tā kàn: “bīngxuě dàshìjiè kāi yuán le! nǐ kàn zhè zhàopiàn, tài chūpiàn le!” liǎng ge rén yuè kàn yuè jīdòng, dàngtiān wǎnshang jiù mǎi hǎo le qù hā’ěrbīn de jīpiào. jiàqī zhǐ yǒu sān tiān, tāmen juédìng lái yí cì “tèzhǒngbīng lǚxíng”.",
+"Hà Miêu năm nay 25 tuổi, là giáo viên một trường mẫu giáo ở Quảng Châu. Lớn từng này rồi mà cô chưa từng thấy tuyết. Một ngày tháng 12, đồng nghiệp Tiểu Mãn đưa điện thoại cho cô xem: “Thế giới Băng Tuyết mở cửa rồi! Cậu nhìn ảnh này đi, đẹp quá!” Hai người càng xem càng phấn khích, ngay tối hôm đó đã mua vé máy bay đi Cáp Nhĩ Tân. Kỳ nghỉ chỉ có ba ngày, họ quyết định đi một chuyến “chạy sô”."
+],
+[
+"为了不浪费时间，何苗做了一份特别详细的攻略，把行程排得满满的：三天要去八个景点，还要吃十二种小吃。小满看完吓了一跳：“我们这是去旅游，还是去上班啊？”",
+"wèile bú làngfèi shíjiān, hé miáo zuò le yí fèn tèbié xiángxì de gōnglüè, bǎ xíngchéng pái de mǎnmǎn de: sān tiān yào qù bā ge jǐngdiǎn, hái yào chī shí’èr zhǒng xiǎochī. xiǎomǎn kàn wán xià le yí tiào: “wǒmen zhè shì qù lǚyóu, háishi qù shàngbān a?”",
+"Để không lãng phí thời gian, Hà Miêu làm một bản kế hoạch cực kỳ chi tiết, xếp lịch kín mít: ba ngày đi tám điểm, còn phải ăn mười hai món vặt. Tiểu Mãn xem xong giật mình: “Bọn mình đi du lịch hay đi làm thế?”"
+],
+[
+"飞机晚点了两个小时，她们到哈尔滨的时候已经是晚上了。一出机场，零下二十五度的冷风就吹了过来，何苗冻得说不出话来。跟广州比起来，这里就像另一个世界。她刚拿出手机想拍雪花，手机就冻得自动关机了。没有地图，两个人在中央大街附近迷了路。多亏一位出租车司机停下车来，笑着问：“南方来的小土豆吧？快上车，别冻坏了！”他把她们送到了民宿，还顺便告诉她们哪家的铁锅炖最好吃，最后说什么也不肯收钱。",
+"fēijī wǎndiǎn le liǎng ge xiǎoshí, tāmen dào hā’ěrbīn de shíhou yǐjīng shì wǎnshang le. yì chū jīchǎng, língxià èrshíwǔ dù de lěngfēng jiù chuī le guòlai, hé miáo dòng de shuō bu chū huà lái. gēn guǎngzhōu bǐ qǐlai, zhèlǐ jiù xiàng lìng yí ge shìjiè. tā gāng ná chū shǒujī xiǎng pāi xuěhuā, shǒujī jiù dòng de zìdòng guānjī le. méiyǒu dìtú, liǎng ge rén zài zhōngyāng dàjiē fùjìn mí le lù. duōkuī yí wèi chūzūchē sījī tíng xià chē lái, xiàozhe wèn: “nánfāng lái de xiǎo tǔdòu ba? kuài shàng chē, bié dòng huài le!” tā bǎ tāmen sòng dào le mínsù, hái shùnbiàn gàosu tāmen nǎ jiā de tiěguō dùn zuì hǎochī, zuìhòu shuō shénme yě bù kěn shōu qián.",
+"Máy bay trễ hai tiếng, lúc họ đến Cáp Nhĩ Tân thì đã tối. Vừa ra khỏi sân bay, gió lạnh âm 25 độ đã thổi tới, Hà Miêu lạnh đến mức không nói nên lời. So với Quảng Châu, nơi đây như một thế giới khác. Cô vừa lấy điện thoại ra định chụp bông tuyết thì điện thoại lạnh quá tự tắt nguồn. Không có bản đồ, hai người lạc đường gần phố Trung Ương. May có một bác tài taxi dừng xe, cười hỏi: “Khách miền Nam lên chơi hả? Lên xe mau, kẻo cóng!” Bác chở họ về tận homestay, còn tiện thể chỉ quán nào có món hầm nồi gang ngon nhất, cuối cùng nói thế nào cũng không chịu lấy tiền."
+],
+[
+"第二天，她们去了冰雪大世界。天一黑，灯都亮了，冰做的城堡五颜六色，氛围感满满。不过，大滑梯前面也是“人从众”，她们排了一个多小时的队，滑下来却只用了几十秒。何苗摔坐在雪地里，笑得像个孩子：“太好玩儿了，再来一次！”",
+"dì-èr tiān, tāmen qù le bīngxuě dàshìjiè. tiān yì hēi, dēng dōu liàng le, bīng zuò de chéngbǎo wǔ yán liù sè, fēnwéigǎn mǎnmǎn. búguò, dà huátī qiánmiàn yě shì “rén cóng zhòng”, tāmen pái le yí ge duō xiǎoshí de duì, huá xiàlai què zhǐ yòng le jǐshí miǎo. hé miáo shuāi zuò zài xuědì li, xiào de xiàng ge háizi: “tài hǎowánr le, zài lái yí cì!”",
+"Ngày hôm sau, họ đến Thế giới Băng Tuyết. Trời vừa tối, đèn sáng lên, những toà lâu đài băng đủ màu sắc, không khí lung linh vô cùng. Có điều trước cầu trượt lớn cũng đông nghẹt người, họ xếp hàng hơn một tiếng mà trượt xuống chỉ mất vài chục giây. Hà Miêu ngã ngồi trên tuyết, cười như trẻ con: “Vui quá, chơi lần nữa đi!”"
+],
+[
+"到了第三天，两个人累得走不动了，剩下的三个景点都没去。她们坐在暖和的小店里，一边吃冻梨，一边看窗外的大雪。何苗说：“原来慢下来，才看得见风景。下次我们待一个星期吧！”回到广州，有个孩子问她：“老师，雪是什么味道的？”她想了想，笑着说：“凉凉的，可是让人心里很暖。”",
+"dào le dì-sān tiān, liǎng ge rén lèi de zǒu bu dòng le, shèngxià de sān ge jǐngdiǎn dōu méi qù. tāmen zuò zài nuǎnhuo de xiǎo diàn li, yìbiān chī dònglí, yìbiān kàn chuāng wài de dà xuě. hé miáo shuō: “yuánlái màn xiàlai, cái kàn de jiàn fēngjǐng. xià cì wǒmen dāi yí ge xīngqī ba!” huí dào guǎngzhōu, yǒu ge háizi wèn tā: “lǎoshī, xuě shì shénme wèidào de?” tā xiǎng le xiǎng, xiàozhe shuō: “liángliáng de, kěshì ràng rén xīnli hěn nuǎn.”",
+"Đến ngày thứ ba, hai người mệt đến mức không đi nổi nữa, ba điểm còn lại đều bỏ. Họ ngồi trong một quán nhỏ ấm áp, vừa ăn lê đông lạnh vừa ngắm tuyết lớn ngoài cửa sổ. Hà Miêu nói: “Hoá ra phải chậm lại mới nhìn thấy phong cảnh. Lần sau bọn mình ở hẳn một tuần nhé!” Về Quảng Châu, có em nhỏ hỏi cô: “Cô ơi, tuyết có vị gì ạ?” Cô nghĩ một lát rồi cười: “Mát lạnh, nhưng làm lòng người ấm lắm.”"
+]
+],
+"words": "<div class=\"note\"><b>Từ mới trong bài:</b> 幼儿园 yòu’éryuán trường mẫu giáo · 递 dì đưa · 开园 kāi yuán (công viên) mở cửa · 激动 jīdòng phấn khích · 当天 dàngtiān ngay hôm đó · 详细 xiángxì chi tiết · 吓了一跳 xià le yí tiào giật mình · 自动关机 zìdòng guānjī tự tắt nguồn · 中央大街 zhōngyāng dàjiē phố Trung Ương (phố đi bộ cổ ở Cáp Nhĩ Tân) · 铁锅炖 tiěguō dùn món hầm nồi gang · 不肯 bù kěn không chịu · 城堡 chéngbǎo lâu đài · 五颜六色 wǔ yán liù sè đủ màu sắc · 滑梯 huátī cầu trượt · 摔 shuāi ngã · 风景 fēngjǐng phong cảnh.</div>",
+"qs": [
+{
+"q": [
+"1. 何苗为什么这么想去哈尔滨？",
+"hé miáo wèishénme zhème xiǎng qù hā’ěrbīn?",
+"Vì sao Hà Miêu muốn đi Cáp Nhĩ Tân đến thế?"
+],
+"a": [
+"因为她从来没见过雪，又看到了冰雪大世界的照片，觉得特别漂亮。",
+"yīnwèi tā cónglái méi jiàn guo xuě, yòu kàn dào le bīngxuě dàshìjiè de zhàopiàn, juéde tèbié piàoliang.",
+"Vì cô chưa từng thấy tuyết, lại xem được ảnh Thế giới Băng Tuyết, thấy đẹp vô cùng."
+]
+},
+{
+"q": [
+"2. 小满为什么说“是去旅游，还是去上班”？",
+"xiǎomǎn wèishénme shuō “shì qù lǚyóu, háishi qù shàngbān”?",
+"Vì sao Tiểu Mãn nói “đi du lịch hay đi làm”?"
+],
+"a": [
+"因为何苗把行程排得太满了，三天要去八个景点，还要吃十二种小吃。",
+"yīnwèi hé miáo bǎ xíngchéng pái de tài mǎn le, sān tiān yào qù bā ge jǐngdiǎn, hái yào chī shí’èr zhǒng xiǎochī.",
+"Vì Hà Miêu xếp lịch quá kín, ba ngày đi tám điểm, lại còn ăn mười hai món vặt."
+]
+},
+{
+"q": [
+"3. 她们为什么会迷路？后来是谁帮了她们？",
+"tāmen wèishénme huì mílù? hòulái shì shéi bāng le tāmen?",
+"Vì sao họ bị lạc? Sau đó ai đã giúp họ?"
+],
+"a": [
+"因为手机冻得关机了，看不了地图。后来，一位出租车司机免费把她们送到了民宿。",
+"yīnwèi shǒujī dòng de guānjī le, kàn bu liǎo dìtú. hòulái, yí wèi chūzūchē sījī miǎnfèi bǎ tāmen sòng dào le mínsù.",
+"Vì điện thoại lạnh quá tắt nguồn, không xem được bản đồ. Sau đó một bác tài taxi chở họ về homestay miễn phí."
+]
+},
+{
+"q": [
+"4. 玩儿大滑梯的时候，什么让人觉得有点儿可惜？",
+"wánr dà huátī de shíhou, shénme ràng rén juéde yǒudiǎnr kěxī?",
+"Lúc chơi cầu trượt lớn, điều gì khiến người ta hơi tiếc?"
+],
+"a": [
+"她们排了一个多小时的队，可是滑下来只用了几十秒。",
+"tāmen pái le yí ge duō xiǎoshí de duì, kěshì huá xiàlai zhǐ yòng le jǐshí miǎo.",
+"Họ xếp hàng hơn một tiếng nhưng trượt xuống chỉ mất vài chục giây."
+]
+},
+{
+"q": [
+"5. 这次旅行让何苗明白了什么？",
+"zhè cì lǚxíng ràng hé miáo míngbai le shénme?",
+"Chuyến đi này giúp Hà Miêu hiểu ra điều gì?"
+],
+"a": [
+"她明白了旅行不用太着急，慢下来才看得见风景。",
+"tā míngbai le lǚxíng búyòng tài zháojí, màn xiàlai cái kàn de jiàn fēngjǐng.",
+"Cô hiểu rằng đi du lịch không cần vội, chậm lại mới nhìn thấy phong cảnh."
+]
+}
+]
+},
+"reflex": [
+{
+"s": "Bạn Trung Quốc hỏi: “你见过雪吗？”",
+"a": [
+"我从来没见过雪，特别想去哈尔滨看看！",
+"wǒ cónglái méi jiàn guo xuě, tèbié xiǎng qù hā’ěrbīn kànkan!",
+"Mình chưa từng thấy tuyết, rất muốn đi Cáp Nhĩ Tân xem thử!"
+]
+},
+{
+"s": "Bạn muốn nhờ người đi đường chụp ảnh giúp.",
+"a": [
+"您好，能帮我们拍张照吗？最好把后面的冰雕也拍进去。",
+"nín hǎo, néng bāng wǒmen pāi zhāng zhào ma? zuìhǎo bǎ hòumiàn de bīngdiāo yě pāi jìnqu.",
+"Chào anh/chị, chụp giúp bọn em một tấm được không? Tốt nhất là lấy cả tượng băng phía sau ạ."
+]
+},
+{
+"s": "Bạn cùng phòng khoe lịch: 2 ngày đi 9 điểm. Bạn trêu.",
+"a": [
+"你这是特种兵旅行吧？小心累得走不动！",
+"nǐ zhè shì tèzhǒngbīng lǚxíng ba? xiǎoxīn lèi de zǒu bu dòng!",
+"Đi kiểu chạy sô à? Coi chừng mệt lê không nổi đấy!"
+]
+},
+{
+"s": "Máy bay trễ, bạn nhắn cho bạn đang chờ đón.",
+"a": [
+"我的航班晚点了，大概九点才到，你别着急来接我。",
+"wǒ de hángbān wǎndiǎn le, dàgài jiǔ diǎn cái dào, nǐ bié zháojí lái jiē wǒ.",
+"Chuyến bay của mình bị trễ, khoảng 9 giờ mới đến, cậu đừng vội ra đón."
+]
+},
+{
+"s": "Bạn bị lạc, cần hỏi đường.",
+"a": [
+"不好意思，我迷路了，请问去中央大街怎么走？",
+"bù hǎoyìsi, wǒ mílù le, qǐngwèn qù zhōngyāng dàjiē zěnme zǒu?",
+"Xin lỗi, tôi bị lạc, cho hỏi đến phố Trung Ương đi thế nào ạ?"
+]
+},
+{
+"s": "Bạn sắp đi miền Bắc, hỏi nên mặc gì.",
+"a": [
+"里面多穿几层，外面穿羽绒服，别忘了戴帽子和手套。",
+"lǐmiàn duō chuān jǐ céng, wàimiàn chuān yǔróngfú, bié wàng le dài màozi hé shǒutào.",
+"Bên trong mặc nhiều lớp, bên ngoài mặc áo phao, đừng quên đội mũ đeo găng."
+]
+},
+{
+"s": "Đồng nghiệp hỏi chuyến đi thế nào.",
+"a": [
+"虽然冻得直发抖，但是玩儿得很尽兴，不虚此行！",
+"suīrán dòng de zhí fādǒu, dànshì wánr de hěn jìnxìng, bù xū cǐ xíng!",
+"Tuy lạnh run cầm cập nhưng chơi rất đã, không uổng chuyến đi!"
+]
+},
+{
+"s": "Có người giúp bạn tìm lại hộ chiếu. Cảm ơn họ.",
+"a": [
+"太感谢了！多亏了您，不然我就回不了国了。",
+"tài gǎnxiè le! duōkuī le nín, bùrán wǒ jiù huí bu liǎo guó le.",
+"Cảm ơn nhiều lắm! May mà có anh/chị, không thì tôi không về nước được rồi."
+]
+}
+],
+"warnB6": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · Biến điệu &amp; lịch sự</div><div class=\"wi\">一场 <b>yì</b> chǎng, 一次 <b>yí</b> cì, 一出机场 <b>yì</b> chū jīchǎng; 不虚此行 <b>bù</b> xū cǐ xíng, 不用 <b>bú</b>yòng. Trong bổ ngữ khả năng, 不 và 得 đọc nhẹ: 走不动 zǒu <b>bu</b> dòng, 看得见 kàn <b>de</b> jiàn.</div><div class=\"wi\">Hỏi đường mà mở miệng nói ngay 中央大街在哪儿？ thì hơi cộc. Người bản xứ luôn thêm <b>不好意思 / 您好，请问……</b>.</div></div>",
+"task": "<div class=\"task\"><div class=\"zh\">题目：你喜欢跟团游还是自由行？为什么？</div><div class=\"py\">tímù: nǐ xǐhuan gēntuányóu háishi zìyóuxíng? wèishénme?</div><div class=\"vi\">→ Đề: Bạn thích đi du lịch theo đoàn hay tự túc? Vì sao?</div><div class=\"note\"><b>Lưu ý:</b> HSKK trung cấp phần 3 (回答问题): đọc đề, ghi dàn ý trong thời gian chuẩn bị, rồi nói khoảng 2 phút. Đề “A 还是 B” phải <b>chọn rõ một bên ngay câu đầu</b>, sau đó mới nêu lý do; đừng nói vòng vo “都可以” rồi hết ý. Dàn ý: ① chọn → ② lý do 1 → ③ lý do 2 → ④ trải nghiệm thật → ⑤ mặt trái &amp; kết luận.</div></div>",
+"mmtip": "<div class=\"note\"><b>Mẹo:</b> Nhánh ④ là nhánh ăn điểm: kể <b>một</b> chuyến đi thật, có nơi, có thời tiết, có sự cố, có cảm xúc. Từ nối gợi ý: 跟……比起来 → 首先 → 其次 → 我印象最深的是 → 当然 → 我的看法是.</div>",
+"speech": [
+[
+"和跟团游比起来，我更喜欢自由行。下面我来说说为什么。",
+"hé gēntuányóu bǐ qǐlai, wǒ gèng xǐhuan zìyóuxíng. xiàmiàn wǒ lái shuōshuo wèishénme.",
+"So với đi tour, mình thích du lịch tự túc hơn. Sau đây mình xin nói lý do."
+],
+[
+"首先，自由行更自由。跟团的时候，几点起床、去哪儿吃饭，都得听导游的。有的景点我还没看够，导游就喊“快上车”了。自由行就不一样了，喜欢哪儿就多待一会儿，累了就找一家咖啡馆休息休息。",
+"shǒuxiān, zìyóuxíng gèng zìyóu. gēn tuán de shíhou, jǐ diǎn qǐchuáng, qù nǎr chī fàn, dōu děi tīng dǎoyóu de. yǒude jǐngdiǎn wǒ hái méi kàn gòu, dǎoyóu jiù hǎn “kuài shàng chē” le. zìyóuxíng jiù bù yíyàng le, xǐhuan nǎr jiù duō dāi yíhuìr, lèi le jiù zhǎo yì jiā kāfēiguǎn xiūxi xiūxi.",
+"Trước hết, đi tự túc thoải mái hơn. Đi tour thì mấy giờ dậy, ăn ở đâu đều phải nghe hướng dẫn viên. Có chỗ mình còn chưa ngắm đủ, hướng dẫn viên đã gọi “lên xe mau”. Đi tự túc thì khác, thích chỗ nào thì ở lại lâu hơn, mệt thì tìm quán cà phê nghỉ chân."
+],
+[
+"其次，自由行能让我更了解当地人的生活。我喜欢住民宿、逛早市、吃当地的特色小吃。跟老板聊聊天，说不定还能听到攻略上没有的故事。",
+"qícì, zìyóuxíng néng ràng wǒ gèng liǎojiě dāngdì rén de shēnghuó. wǒ xǐhuan zhù mínsù, guàng zǎoshì, chī dāngdì de tèsè xiǎochī. gēn lǎobǎn liáoliao tiān, shuōbudìng hái néng tīng dào gōnglüè shang méiyǒu de gùshi.",
+"Thứ hai, đi tự túc giúp mình hiểu hơn đời sống người địa phương. Mình thích ở homestay, đi chợ sáng, ăn món đặc trưng của vùng. Trò chuyện với chủ quán, biết đâu còn được nghe những câu chuyện không có trong cẩm nang."
+],
+[
+"我印象最深的是去年冬天去越南北部的沙巴。我以前从来没见过雪，那天山顶上突然飘起了雪花。我和朋友冻得直发抖，可是高兴得又跳又叫。下山的时候我们迷路了，多亏一位当地的奶奶给我们带路，我们才赶上了回河内的车。",
+"wǒ yìnxiàng zuì shēn de shì qùnián dōngtiān qù yuènán běibù de shābā. wǒ yǐqián cónglái méi jiàn guo xuě, nà tiān shāndǐng shang tūrán piāo qǐ le xuěhuā. wǒ hé péngyou dòng de zhí fādǒu, kěshì gāoxìng de yòu tiào yòu jiào. xià shān de shíhou wǒmen mílù le, duōkuī yí wèi dāngdì de nǎinai gěi wǒmen dài lù, wǒmen cái gǎn shàng le huí hénèi de chē.",
+"Ấn tượng nhất với mình là mùa đông năm ngoái đi Sa Pa ở miền Bắc Việt Nam. Trước đó mình chưa từng thấy tuyết, hôm ấy trên đỉnh núi bỗng có tuyết bay. Mình và bạn lạnh run cầm cập mà vui đến mức vừa nhảy vừa hét. Lúc xuống núi bọn mình bị lạc, may có một bà cụ địa phương dẫn đường mới kịp chuyến xe về Hà Nội."
+],
+[
+"当然，自由行也有麻烦的地方。机票、酒店、门票都要自己订，有时候还会遇到航班晚点。所以，如果带父母出去玩儿，我觉得跟团游更方便。",
+"dāngrán, zìyóuxíng yě yǒu máfan de dìfang. jīpiào, jiǔdiàn, ménpiào dōu yào zìjǐ dìng, yǒu shíhou hái huì yù dào hángbān wǎndiǎn. suǒyǐ, rúguǒ dài fùmǔ chūqu wánr, wǒ juéde gēntuányóu gèng fāngbiàn.",
+"Tất nhiên, đi tự túc cũng có chỗ phiền. Vé máy bay, khách sạn, vé tham quan đều phải tự đặt, có khi còn gặp chuyến bay trễ. Vì vậy nếu đưa bố mẹ đi chơi, mình thấy đi tour tiện hơn."
+],
+[
+"我的看法是：两种方式都有优点和缺点，适合自己的就是最好的。等我的中文再好一点儿，我想去一趟哈尔滨，看看冰雪大世界，跟热情的东北人聊聊天。谢谢！",
+"wǒ de kànfǎ shì: liǎng zhǒng fāngshì dōu yǒu yōudiǎn hé quēdiǎn, shìhé zìjǐ de jiù shì zuì hǎo de. děng wǒ de zhōngwén zài hǎo yìdiǎnr, wǒ xiǎng qù yí tàng hā’ěrbīn, kànkan bīngxuě dàshìjiè, gēn rèqíng de dōngběi rén liáoliao tiān. xièxie!",
+"Quan điểm của mình là: cách nào cũng có ưu và nhược điểm, hợp với mình là tốt nhất. Khi tiếng Trung khá hơn chút nữa, mình muốn đi Cáp Nhĩ Tân một chuyến, xem Thế giới Băng Tuyết, trò chuyện với người Đông Bắc nhiệt tình. Cảm ơn!"
+]
+],
+"warnB7": "<div class=\"warn\"><div class=\"wt\">⚠ 老师提醒 · 说的时候注意</div><div class=\"wi\"><b>Biến điệu 一/不:</b> 一家 <b>yì</b> jiā, 一会儿 <b>yí</b>huìr, 一位 <b>yí</b> wèi, 一趟 <b>yí</b> tàng, 一点儿 <b>yì</b>diǎnr; 不一样 <b>bù</b> yíyàng.</div><div class=\"wi\"><b>Đa âm:</b> 都得听 dōu <b>děi</b> tīng (得 = phải) nhưng 冻得 dòng <b>de</b>; 待一会儿 <b>dāi</b> yíhuìr (ở lại, thanh 1).</div><div class=\"wi\"><b>旅行 / 旅游:</b> chữ 旅 đọc <b>lǚ</b> (tròn môi như “uy” ngắn), đừng đọc thành lǔ. Luyện: 旅游 — 旅行 — 旅客.</div><div class=\"wi\"><b>Đừng “đọc sách”:</b> đến đoạn kể Sa Pa hãy đổi giọng, nhanh và vui hơn. Đổi chi tiết thành chuyến đi thật của em, giám khảo nghe là biết ngay.</div></div>",
+"mindmap": "<div class=\"mm\"><svg aria-label=\"Sơ đồ tư duy bài nói\" font-family=\"Noto Sans SC, Noto Sans CJK SC, Fira Sans\" role=\"img\" viewBox=\"0 0 820 640\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M410 312 Q 280.0 312 150 94\" fill=\"none\" opacity=\".75\" stroke=\"#c0392b\" stroke-width=\"5\"/><path d=\"M410 312 Q 540.0 312 670 94\" fill=\"none\" opacity=\".75\" stroke=\"#d35400\" stroke-width=\"5\"/><path d=\"M410 312 Q 540.0 312 670 518\" fill=\"none\" opacity=\".75\" stroke=\"#3c8d40\" stroke-width=\"5\"/><path d=\"M410 312 Q 410.0 312 410 535\" fill=\"none\" opacity=\".75\" stroke=\"#2e6b8a\" stroke-width=\"5\"/><path d=\"M410 312 Q 280.0 312 150 518\" fill=\"none\" opacity=\".75\" stroke=\"#8e44ad\" stroke-width=\"5\"/><rect fill=\"#fff8f5\" height=\"124\" rx=\"60\" stroke=\"#8e1e14\" stroke-width=\"3\" width=\"360\" x=\"230\" y=\"250\"/><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"285\">你喜欢跟团游还是自由行？</text><text fill=\"#8e1e14\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" x=\"410\" y=\"308\">为什么？</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" text-anchor=\"middle\" x=\"410\" y=\"331\">gēntuányóu háishi zìyóuxíng? wèishénme?</text><text fill=\"#444\" font-family=\"Fira Sans\" font-size=\"11.5\" text-anchor=\"middle\" x=\"410\" y=\"350\">Đi tour hay đi tự túc? Vì sao?</text><rect fill=\"#fff\" height=\"128\" rx=\"12\" stroke=\"#c0392b\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"16\"/><rect fill=\"#c0392b\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"16\"/><rect fill=\"#c0392b\" height=\"14\" width=\"250\" x=\"25\" y=\"46\"/><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"37\">① 开头：我的选择</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"54\">kāitóu · mở bài, chọn rõ</text><circle cx=\"41\" cy=\"76\" fill=\"#c0392b\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"81\">和跟团游比起来</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"95\">hé gēntuányóu bǐ qǐlai</text><circle cx=\"41\" cy=\"110\" fill=\"#c0392b\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"115\">我更喜欢自由行</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"129\">wǒ gèng xǐhuan zìyóuxíng</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#d35400\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"16\"/><rect fill=\"#d35400\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"16\"/><rect fill=\"#d35400\" height=\"14\" width=\"250\" x=\"545\" y=\"46\"/><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"37\">② 首先：更自由</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"54\">shǒuxiān: gèng zìyóu · lý do 1</text><circle cx=\"561\" cy=\"76\" fill=\"#d35400\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"81\">不用听导游的</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"95\">búyòng tīng dǎoyóu de</text><circle cx=\"561\" cy=\"110\" fill=\"#d35400\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"115\">喜欢哪儿就多待一会儿</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"129\">xǐhuan nǎr jiù duō dāi yíhuìr</text><circle cx=\"561\" cy=\"144\" fill=\"#d35400\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"149\">累了就休息</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"163\">lèi le jiù xiūxi</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#3c8d40\" stroke-width=\"2.5\" width=\"250\" x=\"545\" y=\"440\"/><rect fill=\"#3c8d40\" height=\"44\" rx=\"12\" width=\"250\" x=\"545\" y=\"440\"/><rect fill=\"#3c8d40\" height=\"14\" width=\"250\" x=\"545\" y=\"470\"/><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"557\" y=\"461\">③ 其次：了解当地生活</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"557\" y=\"478\">qícì: liǎojiě dāngdì shēnghuó · lý do 2</text><circle cx=\"561\" cy=\"500\" fill=\"#3c8d40\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"505\">住民宿、逛早市</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"519\">zhù mínsù, guàng zǎoshì</text><circle cx=\"561\" cy=\"534\" fill=\"#3c8d40\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"539\">吃特色小吃</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"553\">chī tèsè xiǎochī</text><circle cx=\"561\" cy=\"568\" fill=\"#3c8d40\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"571\" y=\"573\">说不定能听到新故事</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"571\" y=\"587\">shuōbudìng néng tīng dào xīn gùshi</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#2e6b8a\" stroke-width=\"2.5\" width=\"250\" x=\"285\" y=\"470\"/><rect fill=\"#2e6b8a\" height=\"44\" rx=\"12\" width=\"250\" x=\"285\" y=\"470\"/><rect fill=\"#2e6b8a\" height=\"14\" width=\"250\" x=\"285\" y=\"500\"/><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"297\" y=\"491\">④ 我的经历：沙巴</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"297\" y=\"508\">wǒ de jīnglì: shābā · trải nghiệm</text><circle cx=\"301\" cy=\"530\" fill=\"#2e6b8a\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"535\">从来没见过雪</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"549\">cónglái méi jiàn guo xuě</text><circle cx=\"301\" cy=\"564\" fill=\"#2e6b8a\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"569\">冻得直发抖</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"583\">dòng de zhí fādǒu</text><circle cx=\"301\" cy=\"598\" fill=\"#2e6b8a\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"311\" y=\"603\">多亏一位奶奶带路</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"311\" y=\"617\">duōkuī yí wèi nǎinai dài lù</text><rect fill=\"#fff\" height=\"162\" rx=\"12\" stroke=\"#8e44ad\" stroke-width=\"2.5\" width=\"250\" x=\"25\" y=\"440\"/><rect fill=\"#8e44ad\" height=\"44\" rx=\"12\" width=\"250\" x=\"25\" y=\"440\"/><rect fill=\"#8e44ad\" height=\"14\" width=\"250\" x=\"25\" y=\"470\"/><text fill=\"#fff\" font-size=\"16\" font-weight=\"700\" x=\"37\" y=\"461\">⑤ 缺点和看法</text><text fill=\"#fff\" font-family=\"Fira Sans\" font-size=\"11\" font-style=\"italic\" x=\"37\" y=\"478\">quēdiǎn hé kànfǎ · mặt trái, kết luận</text><circle cx=\"41\" cy=\"500\" fill=\"#8e44ad\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"505\">都要自己订，比较麻烦</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"519\">dōu yào zìjǐ dìng, bǐjiào máfan</text><circle cx=\"41\" cy=\"534\" fill=\"#8e44ad\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"539\">带父母：跟团更方便</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"553\">dài fùmǔ: gēn tuán gèng fāngbiàn</text><circle cx=\"41\" cy=\"568\" fill=\"#8e44ad\" r=\"3.5\"/><text fill=\"#1f2a33\" font-size=\"14\" x=\"51\" y=\"573\">适合自己的最好</text><text fill=\"#2e6b8a\" font-family=\"Fira Sans\" font-size=\"10.5\" font-style=\"italic\" x=\"51\" y=\"587\">shìhé zìjǐ de zuì hǎo</text></svg></div>",
+"quotes": [
+{
+"src": "岑参《白雪歌送武判官归京》— thơ biên tái đời Đường, học sinh Trung Quốc ai cũng thuộc",
+"zh": "忽如一夜春风来，千树万树梨花开。",
+"py": "hū rú yí yè chūnfēng lái, qiān shù wàn shù líhuā kāi.",
+"vi": "Ngỡ như sau một đêm gió xuân thổi về, ngàn cây vạn cây hoa lê bung nở.",
+"n": "Nhà thơ Sầm Tham ở vùng biên ải, sáng dậy thấy tuyết phủ trắng cành cây mà tưởng hoa lê nở. Cả câu tả tuyết nhưng <b>không có chữ 雪 nào</b>! Đầu mùa tuyết, người Trung Quốc rất hay đăng câu này kèm ảnh. 忽如 = bỗng như; 一夜 <b>yí</b> yè (biến điệu)."
+},
+{
+"src": "电视剧《我的阿勒泰》(2024) — phim về thảo nguyên Tân Cương, chuyển thể từ tản văn của 李娟",
+"zh": "再颠簸的生活，也要闪亮地过啊。",
+"py": "zài diānbǒ de shēnghuó, yě yào shǎnliàng de guò a.",
+"vi": "Cuộc sống dù xóc nảy đến đâu, cũng phải sống cho thật rực rỡ.",
+"n": "颠簸 vốn là “xóc nảy” (xe chạy đường núi), ở đây ví cuộc đời vất vả. Phim làm cả nước đổ xô đi du lịch Altay. Em thấy chưa: chính là mẫu <b>再……也……</b> tuần trước, và chữ <b>地</b> đứng trước động từ 过! (Có nơi chép thiếu chữ 啊 cuối câu, nghĩa không đổi.)"
+},
+{
+"src": "电影《后会无期》(2014) — phim đường trường của đạo diễn 韩寒",
+"zh": "你连世界都没观过，哪来的世界观？",
+"py": "nǐ lián shìjiè dōu méi guān guo, nǎ lái de shìjièguān?",
+"vi": "Cậu còn chưa ngắm thế giới bao giờ, lấy đâu ra thế giới quan?",
+"n": "Chơi chữ rất thông minh: 世界观 = thế giới quan; tách ra thì 观 = ngắm, xem → phải <b>观世界</b> (đi xem thế giới) rồi mới có <b>世界观</b>. Người trẻ hay mượn câu này làm cớ… xin nghỉ phép đi chơi. Bình thường không nói 观过 đâu nhé, hằng ngày nói <b>看过 / 见过</b>."
+}
+],
+"ex": [
+{
+"title": "Bài 1. Chọn từ điền vào chỗ trống",
+"type": "pick",
+"box": "攻略 · 晚点 · 迷路 · 门票 · 签证 · 行程 · 手套 · 特色",
+"qs": [
+"我第一次去那个城市，没有地图，很快就____了。",
+"因为下大雪，我们的飞机____了三个小时。",
+"手好冷啊！你带____了吗？",
+"去中国旅游以前，要先去办____。",
+"冰雪大世界的____可以在手机上买。",
+"我在网上看了很多____，知道哪家饭馆最好吃。",
+"我们的____很满，每天要去四五个地方。",
+"锅包肉是哈尔滨的____菜，你一定要尝尝。"
+],
+"ans": [
+[
+"1. 我第一次去那个城市，没有地图，很快就<u><b>迷路</b></u>了。",
+"wǒ dì-yī cì qù nàge chéngshì, méiyǒu dìtú, hěn kuài jiù mílù le.",
+"Lần đầu mình đến thành phố đó, không có bản đồ nên lạc đường rất nhanh. — không có bản đồ → 迷路."
+],
+[
+"2. 因为下大雪，我们的飞机<u><b>晚点</b></u>了三个小时。",
+"yīnwèi xià dà xuě, wǒmen de fēijī wǎndiǎn le sān ge xiǎoshí.",
+"Vì tuyết lớn, máy bay của bọn mình trễ ba tiếng. — phương tiện trễ giờ → 晚点."
+],
+[
+"3. 手好冷啊！你带<u><b>手套</b></u>了吗？",
+"shǒu hǎo lěng a! nǐ dài shǒutào le ma?",
+"Tay lạnh quá! Cậu có mang găng tay không? — tay lạnh → 手套."
+],
+[
+"4. 去中国旅游以前，要先去办<u><b>签证</b></u>。",
+"qù zhōngguó lǚyóu yǐqián, yào xiān qù bàn qiānzhèng.",
+"Trước khi đi du lịch Trung Quốc, phải đi làm visa trước. — 办 + giấy tờ → 签证."
+],
+[
+"5. 冰雪大世界的<u><b>门票</b></u>可以在手机上买。",
+"bīngxuě dàshìjiè de ménpiào kěyǐ zài shǒujī shang mǎi.",
+"Vé vào Thế giới Băng Tuyết có thể mua trên điện thoại. — 买 + địa điểm tham quan → 门票."
+],
+[
+"6. 我在网上看了很多<u><b>攻略</b></u>，知道哪家饭馆最好吃。",
+"wǒ zài wǎngshang kàn le hěn duō gōnglüè, zhīdào nǎ jiā fànguǎn zuì hǎochī.",
+"Mình xem rất nhiều cẩm nang trên mạng nên biết quán nào ngon nhất. — thông tin mẹo đi chơi trên mạng → 攻略."
+],
+[
+"7. 我们的<u><b>行程</b></u>很满，每天要去四五个地方。",
+"wǒmen de xíngchéng hěn mǎn, měi tiān yào qù sì-wǔ ge dìfang.",
+"Lịch trình của bọn mình rất kín, mỗi ngày phải đi bốn năm chỗ. — “… rất kín” → 行程."
+],
+[
+"8. 锅包肉是哈尔滨的<u><b>特色</b></u>菜，你一定要尝尝。",
+"guōbāoròu shì hā’ěrbīn de tèsè cài, nǐ yídìng yào chángchang.",
+"Thịt chiên chua ngọt là món đặc trưng của Cáp Nhĩ Tân, cậu nhất định phải nếm. — món riêng của một vùng → 特色菜."
+]
+],
+"opts": [
+"攻略",
+"晚点",
+"迷路",
+"门票",
+"签证",
+"行程",
+"手套",
+"特色"
+],
+"key": [
+2,
+1,
+6,
+4,
+3,
+0,
+5,
+7
+]
+},
+{
+"title": "Bài 2. Chọn cấu trúc thích hợp",
+"type": "pick",
+"box": "比起来 · 多亏 · 顺便 · 从来 · 得 · 说不定",
+"qs": [
+"我____没坐过飞机，有点儿紧张。",
+"____你帮我拿行李箱，我才赶上了火车。",
+"跟夏天____，我更喜欢冬天。",
+"我去超市买水，____给你买了一个面包。",
+"听到这个好消息，她高兴____跳了起来。",
+"别难过，明天____天气就好了。"
+],
+"ans": [
+[
+"1. 我<u><b>从来</b></u>没坐过飞机，有点儿紧张。",
+"wǒ cónglái méi zuò guo fēijī, yǒudiǎnr jǐnzhāng.",
+"Mình chưa từng đi máy bay, hơi hồi hộp. — phía sau có 没……过 → 从来."
+],
+[
+"2. <u><b>多亏</b></u>你帮我拿行李箱，我才赶上了火车。",
+"duōkuī nǐ bāng wǒ ná xínglixiāng, wǒ cái gǎn shàng le huǒchē.",
+"May nhờ cậu xách vali giúp, mình mới kịp tàu. — nhờ giúp đỡ mà có kết quả tốt, vế sau có 才 → 多亏."
+],
+[
+"3. 跟夏天<u><b>比起来</b></u>，我更喜欢冬天。",
+"gēn xiàtiān bǐ qǐlai, wǒ gèng xǐhuan dōngtiān.",
+"So với mùa hè, mình thích mùa đông hơn. — 跟……比起来 + 更."
+],
+[
+"4. 我去超市买水，<u><b>顺便</b></u>给你买了一个面包。",
+"wǒ qù chāoshì mǎi shuǐ, shùnbiàn gěi nǐ mǎi le yí ge miànbāo.",
+"Mình đi siêu thị mua nước, tiện thể mua cho cậu cái bánh mì. — việc phụ làm kèm → 顺便."
+],
+[
+"5. 听到这个好消息，她高兴<u><b>得</b></u>跳了起来。",
+"tīng dào zhège hǎo xiāoxi, tā gāoxìng de tiào le qǐlai.",
+"Nghe tin vui này, cô ấy mừng đến mức nhảy cẫng lên. — tính từ + 得 + hành động là kết quả."
+],
+[
+"6. 别难过，明天<u><b>说不定</b></u>天气就好了。",
+"bié nánguò, míngtiān shuōbudìng tiānqì jiù hǎo le.",
+"Đừng buồn, biết đâu mai trời lại đẹp. — phỏng đoán → 说不定."
+]
+],
+"opts": [
+"比起来",
+"多亏",
+"顺便",
+"从来",
+"得",
+"说不定"
+],
+"key": [
+3,
+1,
+0,
+2,
+4,
+5
+]
+},
+{
+"title": "Bài 3. Chọn chữ đúng",
+"type": "choice",
+"box": "",
+"qs": [
+"路上结冰了，走路小心，别（滑 / 骨 / 猾）倒！",
+"他摔得很重，不过（滑 / 骨 / 猾）头没事。",
+"我的民宿就在前面那（冻 / 栋 / 陈）楼里。",
+"窗外（飘 / 漂 / 票）着雪花，真美！",
+"进屋喝杯热茶，身体一会儿就（暖 / 缓 / 援）和了。",
+"雪太大了，路上的车都开得很（暖 / 缓 / 援）慢。"
+],
+"ans": [
+[
+"1. 路上结冰了，走路小心，别<u><b>滑</b></u>倒！",
+"lù shang jiébīng le, zǒulù xiǎoxīn, bié huá dǎo!",
+"Đường đóng băng rồi, đi cẩn thận, đừng trượt ngã! — trơn trượt có 氵 → 滑."
+],
+[
+"2. 他摔得很重，不过<u><b>骨</b></u>头没事。",
+"tā shuāi de hěn zhòng, búguò gǔtou méi shì.",
+"Cậu ấy ngã khá nặng, nhưng xương không sao. — xương = 骨头, không thêm bộ."
+],
+[
+"3. 我的民宿就在前面那<u><b>栋</b></u>楼里。",
+"wǒ de mínsù jiù zài qiánmiàn nà dòng lóu li.",
+"Homestay của mình ở ngay toà nhà phía trước. — lượng từ của toà nhà có 木 → 栋."
+],
+[
+"4. 窗外<u><b>飘</b></u>着雪花，真美！",
+"chuāng wài piāo zhe xuěhuā, zhēn měi!",
+"Ngoài cửa sổ tuyết đang bay, đẹp thật! — bay trong gió có 风 → 飘."
+],
+[
+"5. 进屋喝杯热茶，身体一会儿就<u><b>暖</b></u>和了。",
+"jìn wū hē bēi rè chá, shēntǐ yíhuìr jiù nuǎnhuo le.",
+"Vào nhà uống cốc trà nóng, lát là người ấm lên ngay. — ấm có 日 → 暖."
+],
+[
+"6. 雪太大了，路上的车都开得很<u><b>缓</b></u>慢。",
+"xuě tài dà le, lù shang de chē dōu kāi de hěn huǎnmàn.",
+"Tuyết lớn quá, xe trên đường đều chạy rất chậm. — chậm rãi có 纟 → 缓."
+]
+],
+"key": [
+"滑",
+"骨",
+"栋",
+"飘",
+"暖",
+"缓"
+],
+"choices": [
+[
+"滑",
+"骨",
+"猾"
+],
+[
+"滑",
+"骨",
+"猾"
+],
+[
+"冻",
+"栋",
+"陈"
+],
+[
+"飘",
+"漂",
+"票"
+],
+[
+"暖",
+"缓",
+"援"
+],
+[
+"暖",
+"缓",
+"援"
+]
+]
+},
+{
+"title": "Bài 4. Sửa câu sai",
+"type": "reveal",
+"box": "",
+"qs": [
+"我很想旅游中国。",
+"今天零下二十度，你要穿帽子。",
+"我从来没去哈尔滨。",
+"多亏你，才我没迷路。",
+"她滑雪得很好。"
+],
+"ans": [
+[
+"1. ✗ 我很想旅游中国。 → ✓ 我很想<u><b>去中国旅游</b></u>。",
+"wǒ hěn xiǎng qù zhōngguó lǚyóu.",
+"Mình rất muốn đi du lịch Trung Quốc. — 旅游 không mang tân ngữ; phải nói 去 + nơi chốn + 旅游."
+],
+[
+"2. ✗ ……，你要穿帽子。 → ✓ 今天零下二十度，你要<u><b>戴</b></u>帽子。",
+"jīntiān língxià èrshí dù, nǐ yào dài màozi.",
+"Hôm nay âm 20 độ, cậu phải đội mũ. — phụ kiện (mũ, găng, khăn) dùng 戴, không dùng 穿."
+],
+[
+"3. ✗ 我从来没去哈尔滨。 → ✓ 我从来没去<u><b>过</b></u>哈尔滨。",
+"wǒ cónglái méi qù guo hā’ěrbīn.",
+"Mình chưa từng đi Cáp Nhĩ Tân. — 从来没 nói về kinh nghiệm nên phải có 过."
+],
+[
+"4. ✗ 多亏你，才我没迷路。 → ✓ 多亏你，<u><b>我才</b></u>没迷路。",
+"duōkuī nǐ, wǒ cái méi mílù.",
+"May nhờ cậu, mình mới không bị lạc. — 才 là phó từ, phải đứng sau chủ ngữ 我."
+],
+[
+"5. ✗ 她滑雪得很好。 → ✓ 她滑雪<u><b>滑得</b></u>很好。",
+"tā huáxuě huá de hěn hǎo.",
+"Cô ấy trượt tuyết rất giỏi. — 滑雪 là động từ li hợp (滑 + 雪), phải lặp lại 滑 rồi mới thêm 得."
+]
+]
+},
+{
+"title": "Bài 5. Sắp xếp thành câu hoàn chỉnh",
+"type": "order",
+"box": "",
+"tokens": [
+[
+"冷多了",
+"跟广州",
+"哈尔滨",
+"比起来"
+],
+[
+"见过",
+"我",
+"这么大的雪",
+"从来没"
+],
+[
+"才没误机",
+"多亏",
+"我",
+"你提醒"
+],
+[
+"说不出",
+"他",
+"话来",
+"冻得"
+]
+],
+"ans": [
+[
+"1. 跟广州比起来，哈尔滨冷多了。",
+"gēn guǎngzhōu bǐ qǐlai, hā’ěrbīn lěng duō le.",
+"So với Quảng Châu, Cáp Nhĩ Tân lạnh hơn nhiều. — đối tượng so sánh đứng đầu câu."
+],
+[
+"2. 我从来没见过这么大的雪。",
+"wǒ cónglái méi jiàn guo zhème dà de xuě.",
+"Mình chưa từng thấy tuyết lớn thế này. — 从来没 + động từ + 过 + tân ngữ."
+],
+[
+"3. 多亏你提醒，我才没误机。",
+"duōkuī nǐ tíxǐng, wǒ cái méi wùjī.",
+"May nhờ cậu nhắc, mình mới không lỡ máy bay. — 才 đứng sau chủ ngữ 我."
+],
+[
+"4. 他冻得说不出话来。",
+"tā dòng de shuō bu chū huà lái.",
+"Anh ấy lạnh đến mức không nói nên lời. — tân ngữ 话 chen giữa 出 và 来."
+]
+],
+"qs": [
+"冷多了 / 跟广州 / 哈尔滨 / 比起来",
+"见过 / 我 / 这么大的雪 / 从来没",
+"才没误机 / 多亏 / 我 / 你提醒",
+"说不出 / 他 / 话来 / 冻得"
+]
+},
+{
+"title": "Bài 6. Nối từ lóng với nghĩa",
+"type": "match",
+"box": "",
+"qs": [],
+"pairs": [
+[
+"特种兵旅行",
+"a",
+"lên ảnh rất đẹp"
+],
+[
+"出片",
+"b",
+"đông nghẹt người"
+],
+[
+"人从众",
+"c",
+"chiều khách hết mức"
+],
+[
+"嘎嘎",
+"d",
+"đi chơi kiểu chạy sô"
+],
+[
+"反向旅游",
+"e",
+"cực kỳ, siêu"
+],
+[
+"宠粉",
+"f",
+"tránh chỗ đông, đến nơi ít người biết"
+]
+],
+"key": [
+"d",
+"a",
+"b",
+"e",
+"f",
+"c"
+],
+"ans": [
+[
+"1–d：一天去六个景点，真是特种兵旅行。",
+"yì tiān qù liù ge jǐngdiǎn, zhēn shì tèzhǒngbīng lǚxíng.",
+"1–d: Một ngày đi sáu điểm, đúng là du lịch chạy sô. — đi nhanh, ngủ ít như lính đặc nhiệm."
+],
+[
+"2–a：雪后的老街随手一拍都很出片。",
+"xuě hòu de lǎo jiē suíshǒu yì pāi dōu hěn chūpiàn.",
+"2–a: Phố cổ sau tuyết chụp bừa cũng đẹp. — 片 = 照片 (ảnh)."
+],
+[
+"3–b：节假日的长城就是“人从众”。",
+"jiéjiàrì de chángchéng jiù shì “rén cóng zhòng”.",
+"3–b: Trường Thành ngày lễ đông nghẹt người. — chữ càng viết càng thêm người."
+],
+[
+"4–e：东北的饺子嘎嘎好吃！",
+"dōngběi de jiǎozi gāgā hǎochī!",
+"4–e: Sủi cảo Đông Bắc ngon cực kỳ! — 嘎嘎 đứng trước tính từ như 非常."
+],
+[
+"5–f：人多的地方太累了，我们反向旅游吧。",
+"rén duō de dìfang tài lèi le, wǒmen fǎnxiàng lǚyóu ba.",
+"5–f: Chỗ đông mệt lắm, bọn mình đến nơi ít người đi. — 反向 = ngược hướng với số đông."
+],
+[
+"6–c：这家店每次都送小礼物，太宠粉了。",
+"zhè jiā diàn měi cì dōu sòng xiǎo lǐwù, tài chǒngfěn le.",
+"6–c: Quán này lần nào cũng tặng quà nhỏ, chiều khách quá. — 宠 = chiều, 粉 = fan."
+]
+]
+},
+{
+"title": "Bài 7. Dịch sang tiếng Trung",
+"type": "reveal",
+"box": "",
+"qs": [
+"Mình chưa từng thấy tuyết, mùa đông này muốn đi Cáp Nhĩ Tân du lịch.",
+"So với khách sạn, homestay rẻ hơn một chút.",
+"May nhờ có bác tài xế, bọn mình mới tìm được đường về.",
+"Ngoài trời âm 20 độ, cô ấy lạnh run cầm cập."
+],
+"ans": [
+[
+"1. 我从来没见过雪，今年冬天想去哈尔滨旅游。",
+"wǒ cónglái méi jiàn guo xuě, jīnnián dōngtiān xiǎng qù hā’ěrbīn lǚyóu.",
+""
+],
+[
+"2. 跟酒店比起来，民宿便宜一点儿。",
+"gēn jiǔdiàn bǐ qǐlai, mínsù piányi yìdiǎnr.",
+""
+],
+[
+"3. 多亏了那位司机，我们才找到了回去的路。",
+"duōkuī le nà wèi sījī, wǒmen cái zhǎo dào le huíqu de lù.",
+""
+],
+[
+"4. 外面零下二十度，她冻得直发抖。",
+"wàimiàn língxià èrshí dù, tā dòng de zhí fādǒu.",
+""
+]
+]
+}
+],
+"jiyu": "<div class=\"jiyu\"><div class=\"tt\">老师寄语 · 作业 <span>lǎoshī jìyǔ · zuòyè</span></div><div class=\"zh\">林，明天就是二零二七年了！旅行和学中文一样：不用做特种兵，但是要一直往前走。冷的时候多穿一件，累的时候歇一会儿，别回头就行。写一份哈尔滨三日游的攻略给我看，哪个字写错了，老师可不客气！新年快乐！</div><div class=\"py\">lín, míngtiān jiù shì èr líng èr qī nián le! lǚxíng hé xué zhōngwén yíyàng: búyòng zuò tèzhǒngbīng, dànshì yào yìzhí wǎng qián zǒu. lěng de shíhou duō chuān yí jiàn, lèi de shíhou xiē yíhuìr, bié huítóu jiù xíng. xiě yí fèn hā’ěrbīn sān rì yóu de gōnglüè gěi wǒ kàn, nǎge zì xiě cuò le, lǎoshī kě bú kèqi! xīnnián kuàilè!</div><div class=\"vi\">→ Linh, mai là năm 2027 rồi! Đi du lịch cũng như học tiếng Trung: không cần chạy sô, nhưng phải luôn tiến về phía trước. Lạnh thì mặc thêm áo, mệt thì nghỉ một lát, miễn đừng quay đầu. Viết một bản kế hoạch ba ngày ở Cáp Nhĩ Tân cho cô xem, chữ nào sai là cô không nể đâu đấy! Chúc mừng năm mới!</div><ol class=\"hw\"><li>Viết <b>哈尔滨三日游攻略</b> khoảng 150 chữ: mỗi ngày tối đa 2 điểm, có mặc gì, ăn gì, ở đâu. Bắt buộc dùng <b>跟……比起来, 顺便, 从来没……过, 说不定</b>.</li><li>Ghi âm bài nói B7, thay chuyến Sa Pa bằng chuyến đi thật của em, canh giờ 1 phút 30 giây – 2 phút.</li><li>Nhìn tủ quần áo, nói to 5 câu với <b>穿 / 戴</b>: 我穿……, 我戴……. Sai động từ thì nói lại từ đầu!</li></ol><div class=\"note\">Ba lỗi cô muốn em bỏ hẳn từ hôm nay: 旅游中国, 穿帽子, 从来没去. Sửa được ba lỗi này là em đã nói giống người bản xứ hơn rất nhiều.</div></div>"
+}
