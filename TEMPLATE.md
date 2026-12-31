@@ -111,6 +111,8 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
   tự lấy từ các bài trên web, cụm hay đi kèm
   (từ vựng mới của bài mới: thêm 2–3 cụm vào dict/cum-tu.json).
 
+- Tab đang mở tự so `index.html` với bản trên mạng (lúc mở trang, quay lại tab, chuyển trang); có bản mới thì hiện nút “Có bản mới · Tải lại”.
+
 ## Kiểm tra trước khi push
 
 1. `node -e` parse các khối `<script>` của index.html.

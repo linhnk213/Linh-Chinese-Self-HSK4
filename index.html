@@ -462,6 +462,8 @@ a.go2{text-decoration:none;color:#fff}
  .nhero .go{justify-self:end;margin:0;min-height:42px;padding:0 13px;font-size:14px;white-space:nowrap}
  .bhero .lic.cov{width:62px;margin-top:0}.bhero .lic.cov img{width:62px}
 }
+.upd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:35;min-height:48px;padding:0 20px;border:0;border-radius:24px;background:var(--jade);color:light-dark(#fff,#10201d);font-weight:700;white-space:nowrap;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.upd[hidden]{display:none}
 /* tra từ khi bôi đen */
 #app button,#app .fc,#app .built,#deck .fc{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 ::highlight(lk){background:#f2b632;color:#3b2a00}
@@ -497,6 +499,7 @@ button.lkl{width:100%;text-align:left;background:none;border-width:1px 0 0;color
 <button class="totop" id="totop" type="button" aria-label="Về đầu trang" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><button class="sbtn" id="sbtn" type="button" aria-label="Tìm kiếm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
 <div class="nav" id="snav" hidden><button type="button" id="sup" aria-label="Kết quả trước">▲</button><span id="scount">0/0</span><button type="button" id="sdn" aria-label="Kết quả sau">▼</button><button type="button" id="sx" aria-label="Tắt đánh dấu">✕</button></div>
 <div class="sp" id="sp" hidden><div class="row"><input id="sq" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), tiếng Việt…" autocomplete="off"><button class="pill" id="sclose" type="button">Đóng</button></div><div id="sres"></div></div>
+<button class="upd" id="upd" type="button" hidden>Có bản mới · Tải lại</button>
 <div class="lk" id="lk" role="dialog" aria-label="Tra từ" hidden></div>
 <div class="deck" id="deck" hidden><div class="dk"><div class="hint" id="dkc"></div><div id="dkcard"></div><div class="row"><button class="no" id="dkno" type="button">Chưa nhớ</button><button class="yes" id="dkyes" type="button">Đã nhớ</button></div><button class="pill" id="dkx" type="button" style="margin-top:12px;width:100%">Thoát ôn thẻ</button></div></div>
 <script>
@@ -506,7 +509,7 @@ const app=$('#app');
 const store={get(k,d){try{const v=localStorage.getItem('lcs:'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('lcs:'+k,JSON.stringify(v))}catch(e){}}};
 let INDEX=[],TB={books:[]},CACHE={},CUR=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
+async function getJSON(u){const r=await fetch(u,u.startsWith('dict/')&&!u.includes('cum-tu')?{}:{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()}
 /* key: 'nc:08-12' | 'gt:4a-3' */
 async function load(key){if(!CACHE[key]){const [t,id]=key.split(':');CACHE[key]=await getJSON(t==='nc'?'lessons/'+id+'.json':'textbook/'+id+'.json')}return CACHE[key]}
 const ex=e=>`<div class="ex"><div class="zh">${e[0]}</div><div class="py">${e[1]}</div><div class="vi">→ ${e[2]}</div></div>`;
@@ -851,6 +854,15 @@ addEventListener('contextmenu',e=>{if(HELD)e.preventDefault()});
 let PD=null;addEventListener('pointerdown',e=>{PD=[e.clientX,e.clientY]},{passive:true});
 addEventListener('pointerup',e=>{if(HELD||lk.hidden||!PD||lk.contains(e.target)||Math.hypot(e.clientX-PD[0],e.clientY-PD[1])>10)return;setTimeout(()=>{if(getSelection().isCollapsed)lkHide()},60)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!lk.hidden)lkHide()});addEventListener('resize',lkPlace);addEventListener('hashchange',lkHide);
+/* tab mở lâu trên điện thoại vẫn chạy bản cũ: so với bản trên mạng, khác thì mời tải lại (vừa mở trang hoặc chuyển trang thì tự tải) */
+const MYV=[$('style').textContent,document.currentScript.textContent].join(),T0=Date.now();let NEWV='',CHK=0;
+const hashS=t=>{let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))|0;return String(h)};
+function reloadNew(){try{if(sessionStorage.getItem('lcs:upd')===NEWV)return false;sessionStorage.setItem('lcs:upd',NEWV)}catch(e){return false}location.reload();return true}
+async function checkNew(){if(NEWV||Date.now()-CHK<60000)return;CHK=Date.now();try{const r=await fetch(location.pathname,{cache:'no-cache'});if(!r.ok)return;const d=new DOMParser().parseFromString(await r.text(),'text/html'),st=d.querySelector('style'),sc=[...d.querySelectorAll('body script')].pop();if(!st||!sc)return;
+ const v=[st.textContent,sc.textContent].join();if(v===MYV||!v.includes('checkNew'))return;NEWV=hashS(v);if(Date.now()-T0<5000&&scrollY<50&&reloadNew())return;$('#upd').hidden=false}catch(e){}}
+$('#upd').onclick=()=>location.reload();
+addEventListener('hashchange',e=>{if(NEWV&&reloadNew())e.stopImmediatePropagation();else checkNew()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkNew()});addEventListener('pageshow',e=>{if(e.persisted)checkNew()});checkNew();
 addEventListener('hashchange',route);
 Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;route()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});
 }
