@@ -463,6 +463,8 @@ a.go2{text-decoration:none;color:#fff}
  .bhero .lic.cov{width:62px;margin-top:0}.bhero .lic.cov img{width:62px}
 }
 /* tra từ khi bôi đen */
+#app button,#app .fc,#app .built,#deck .fc{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+::highlight(lk){background:#f2b632;color:#3b2a00}
 .lk{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);color:var(--ink);border-top:2px solid var(--red);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.22);max-height:min(46vh,400px);overflow:auto;overscroll-behavior:contain;padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
 .lk[hidden]{display:none}
 .lk.up{bottom:auto;top:0;border-top:0;border-bottom:2px solid var(--red);border-radius:0 0 16px 16px;box-shadow:0 6px 24px rgba(0,0,0,.22);padding:calc(12px + env(safe-area-inset-top)) 16px 14px}
@@ -765,7 +767,8 @@ function lkPlace(){if(lk.hidden||!LKR)return;const r=LKR.getBoundingClientRect()
  if(innerWidth<=700){lk.style.cssText='';lk.classList.toggle('up',r.bottom>innerHeight-h-8&&r.top>h);return}
  lk.classList.remove('up');lk.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-432))+'px';
  lk.style.top=Math.max(12,r.bottom+10+h<innerHeight?r.bottom+10:r.top-10-h>0?r.top-10-h:innerHeight-h-12)+'px'}
-function lkHide(){LKN++;lk.hidden=true;lk.innerHTML='';LKR=null}
+const lkMark=r=>{try{if(r)CSS.highlights.set('lk',new Highlight(r));else CSS.highlights.delete('lk')}catch(e){}};
+function lkHide(){LKN++;lkMark(null);lk.hidden=true;lk.innerHTML='';LKR=null}
 let ctxAll='';
 const lkChips=(chips,w)=>chips.length>1?`<div class="lkc">${chips.map(c=>`<button type="button" data-lk="${c}"${c===w?' class="cur"':''}>${c===ctxAll?'Cả cụm':c}</button>`).join('')}</div>`:'';
 const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)</div><button type="button" class="lkx" aria-label="Đóng">✕</button>`;
@@ -800,7 +803,7 @@ async function lkShow(w,chips,ctx,my){let D=null,E=null,err=false;
  await a;clearTimeout(t);if(!D)await Promise.race([b,new Promise(r=>setTimeout(r,120))]);draw(!D);if(!D){await b;draw(false)}}
 async function lookup(){const s=getSelection();if(!s.rangeCount||s.isCollapsed)return;const r=s.getRangeAt(0);if(!app.contains(r.commonAncestorContainer))return;
  const f=r.cloneContents();$$('.py,.vi,.spk,svg,script,style',f).forEach(x=>x.remove());const runs=(f.textContent.match(HAN)||[]);if(!runs.length){if(!lk.hidden)lkHide();return}
- const my=++LKN;LKR=r.cloneRange();let left=40;const rs=[];for(const x of runs){if(left<=0)break;rs.push(x.slice(0,left));left-=x.length}
+ const my=++LKN;lkMark(null);LKR=r.cloneRange();let left=40;const rs=[];for(const x of runs){if(left<=0)break;rs.push(x.slice(0,left));left-=x.length}
  let n=r.startContainer;n=n.nodeType===1?n:n.parentElement;const z=n.closest('.zh,.zhc,.zhp,p'),p=z&&z.nextElementSibling;
  const ctx={zh:z?z.textContent.replace(/[\s。！？]/g,''):'',py:p&&p.matches('.py')?p.textContent:''};
  let chips,all='';const wt=setTimeout(()=>{if(my!==LKN)return;lk.innerHTML=`<div class="lkh"><span class="lkw">${rs[0]}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace()},200);
@@ -812,9 +815,26 @@ async function lookup(){const s=getSelection();if(!s.rangeCount||s.isCollapsed)r
 async function around(r,c,D){const n=r.startContainer;if(n.nodeType!==3||n.data[r.startOffset]!==c)return[];let a=r.startOffset,b=a+1;while(a>0&&/[一-鿿]/.test(n.data[a-1])&&r.startOffset-a<20)a--;while(/[一-鿿]/.test(n.data[b]||'')&&b-a<40)b++;
  let i=a;for(const w of await cut(n.data.slice(a,b),D)){if(i<=r.startOffset&&r.startOffset<i+w.length)return w.length>1?[w]:[];i+=w.length}return[]}
 document.addEventListener('selectionchange',()=>{clearTimeout(LKT);LKT=setTimeout(lookup,350)});
+/* thẻ từ và nút đáp án: chạm nhanh vẫn lật / chọn như cũ, bấm giữ thì tra chữ dưới ngón tay */
+let HT=0,HELD=false,HP=null;
+function charAt(box,x,y){const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),r=document.createRange();let best=null,bd=40;
+ while(w.nextNode()){const n=w.currentNode;for(let i=0;i<n.data.length;i++){if(!/[一-鿿]/.test(n.data[i]))continue;r.setStart(n,i);r.setEnd(n,i+1);const b=r.getBoundingClientRect();if(!b.width)continue;
+  const d=Math.hypot(Math.max(b.left-x,0,x-b.right),Math.max(b.top-y,0,y-b.bottom));if(d<bd){bd=d;best=[n,i]}}}return best}
+async function holdLook(box,x,y){const h=charAt(box,x,y);if(!h)return false;const [n,i]=h,t=n.data;let a=i,b=i+1;while(a>0&&/[一-鿿]/.test(t[a-1]))a--;while(/[一-鿿]/.test(t[b]||''))b++;
+ HELD=true;getSelection().removeAllRanges();const my=++LKN,run=t.slice(a,b),rg=document.createRange();rg.setStart(n,i);rg.setEnd(n,i+1);LKR=rg;lkMark(rg);
+ lk.innerHTML=`<div class="lkh"><span class="lkw">${run}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace();
+ let ws=[run],w=run,D=null;try{D=await Promise.race([site(),new Promise(q=>setTimeout(q,250))]).catch(()=>null);if(!(D&&D.W.has(run)))ws=await cut(run,D)}catch(e){}
+ if(my!==LKN)return;let k=a;for(const q of ws){if(i<k+q.length){w=q;break}k+=q.length}
+ rg.setStart(n,k);rg.setEnd(n,k+w.length);lkMark(rg);ctxAll=ws.length>1?run:'';lkShow(w,[...new Set(ws.length>1?[run,...ws]:w.length>1?[w,...w]:[w])],{zh:'',py:''},my)}
+addEventListener('pointerdown',e=>{clearTimeout(HT);HELD=false;const b=e.isPrimary&&e.button===0&&e.target.closest('#app button,#app .fc,#app .built,#deck .fc');if(!b||e.target.closest('.spk'))return;
+ const f=b.classList.contains('fc')?$(b.classList.contains('on')?'.fb':'.ff',b):b;HP=[e.clientX,e.clientY];HT=setTimeout(()=>holdLook(f,...HP),450)},{passive:true});
+addEventListener('pointermove',e=>{if(HP&&Math.hypot(e.clientX-HP[0],e.clientY-HP[1])>10)clearTimeout(HT)},{passive:true});
+['pointerup','pointercancel','scroll'].forEach(t=>addEventListener(t,()=>clearTimeout(HT),{passive:true,capture:true}));
+addEventListener('click',e=>{if(HELD&&!lk.contains(e.target)){e.stopPropagation();e.preventDefault()}HELD=false},true);
+addEventListener('contextmenu',e=>{if(HELD)e.preventDefault()});
 /* chạm ra ngoài thì đóng; cuộn trang hoặc kéo chọn thì không */
 let PD=null;addEventListener('pointerdown',e=>{PD=[e.clientX,e.clientY]},{passive:true});
-addEventListener('pointerup',e=>{if(lk.hidden||!PD||lk.contains(e.target)||Math.hypot(e.clientX-PD[0],e.clientY-PD[1])>10)return;setTimeout(()=>{if(getSelection().isCollapsed)lkHide()},60)},{passive:true});
+addEventListener('pointerup',e=>{if(HELD||lk.hidden||!PD||lk.contains(e.target)||Math.hypot(e.clientX-PD[0],e.clientY-PD[1])>10)return;setTimeout(()=>{if(getSelection().isCollapsed)lkHide()},60)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!lk.hidden)lkHide()});addEventListener('resize',lkPlace);addEventListener('hashchange',lkHide);
 addEventListener('hashchange',route);
 Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;route()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});

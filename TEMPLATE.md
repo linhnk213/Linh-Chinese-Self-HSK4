@@ -107,7 +107,7 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
 - Nút về đầu trang (trái dưới), tìm kiếm không dấu (phải dưới), loa đọc bằng speechSynthesis —
   ưu tiên giọng Natural/Online (Edge: 晓晓 Xiaoxiao); không gắn loa trong .tips, .form, .zi.
 
-- Bôi đen chữ Hán trong bài → khung tra từ: pinyin, nút đọc, nghĩa (ưu tiên nghĩa trong bài, rồi CVDICT), 1–2 câu ví dụ
+- Bôi đen chữ Hán trong bài, hoặc bấm giữ chữ trên thẻ từ / nút đáp án (chạm nhanh vẫn lật thẻ, chọn đáp án) → khung tra từ: pinyin, nút đọc, nghĩa (ưu tiên nghĩa trong bài, rồi CVDICT), 1–2 câu ví dụ
   tự lấy từ các bài trên web, cụm hay đi kèm
   (từ vựng mới của bài mới: thêm 2–3 cụm vào dict/cum-tu.json).
 
