@@ -48,6 +48,7 @@ gram     : [{t (cấu trúc), x (giải thích), ex:[[zh,py,vi],…], n (lưu ý
 slang    : [{w, py, cl, m, lit (nghĩa đen), real, ex:[zh,py,vi], ic}]             → A3
 conf     : [{b (chữ dễ nhầm), py, d, tip, ex:[zh,py,vi]}]                         → A4
 reading  : {title, py, vi, paras:[[zh,py,vi]], words (HTML từ mới), qs:[{q:[zh,py,vi], a:[zh,py,vi]}]}  → A5
+           words: mỗi từ một dòng, đúng mẫu <div class="note nw"><b>Từ mới trong bài</b><ul><li><span class="zh">重庆</span><span class="nt"><span class="py">chóngqìng</span> Trùng Khánh</span></li>…</ul></div>
 reflex   : [{s (tình huống), a:[zh,py,vi]}]                                     → B6 (nút 5 giây)
 task, mindmap (svg trong .mm), mmtip, speech:[[zh,py,vi]], warnB7              → B7 bài nói HSKK
 quotes   : [{src, zh, py, vi, n}]                                               → B8
@@ -103,6 +104,7 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
 
 - Phông chữ Hán mặc định 霞鹜文楷 (LXGW WenKai Screen, jsDelivr); đổi được Tống (Noto Serif SC) / Hắc (Noto Sans SC).
 - Máy tính ≥1000px: mục lục dọc dính bên trái; điện thoại: thanh mục ngang.
+- Ngữ pháp: mỗi `<div class="gram">` có `<div class="gt">` ở đầu tự thu gọn còn đề mục; chạm mới mở, mỗi lần một điểm (foldGram).
 - Mỗi mục có nút Đóng ✕ / Mở ▾, "Đóng mục này ↑", "Đánh dấu đã học xong" (lưu localStorage).
 - Nút về đầu trang (trái dưới), tìm kiếm không dấu (phải dưới), loa đọc bằng speechSynthesis —
   ưu tiên giọng Natural/Online (Edge: 晓晓 Xiaoxiao); không gắn loa trong .tips, .form, .zi.
