@@ -75,7 +75,7 @@ section.closed h2{opacity:.75}
  .tabs a:hover{background:var(--redbg)}
  .tabs .tall{display:flex;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
  .tabs .tall button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;min-height:34px;font-size:13px}
- .cards{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+ .cards{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
  .ltop h1{font-size:40px}
 }
 .tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:14px;font-weight:600;min-height:40px;display:flex;align-items:center;gap:5px}
@@ -106,11 +106,15 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .pill{border:1.5px solid var(--red);color:var(--red);background:transparent;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
 .pill.solid{background:var(--red);color:#fff}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
-.fc{perspective:900px;height:236px;border:0;background:none;padding:0;text-align:center;color:inherit}
+.fc{cursor:pointer;perspective:900px;height:268px;border:0;background:none;padding:0;text-align:center;color:inherit}
 .fi{position:relative;height:100%;transition:transform .45s;transform-style:preserve-3d}
 .fc.on .fi{transform:rotateY(180deg)}
 .ff,.fb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1.5px solid var(--line);border-radius:14px;background:var(--card);padding:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
-.fb{transform:rotateY(180deg);background:var(--paper);justify-content:flex-start;overflow:auto}
+.fb{transform:rotateY(180deg);background:var(--paper);justify-content:flex-start;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch}
+/* mặt sau: cỡ chữ cố định cho mọi thẻ; dài thì cuộn trong thẻ, .more hiện mũi tên báo còn chữ ở dưới */
+.fb>*{flex:none;max-width:100%}
+.fb .ct{display:flex;flex-direction:column;gap:5px;margin-top:3px}.fb .hv{color:var(--ink)}.fb .hv b{font-weight:600}
+.fb.more::after{content:'';flex:none;position:sticky;bottom:-10px;width:100%;height:34px;margin-top:-36px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='10' fill='none' stroke='%23c0302a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 2l7 6 7-6'/%3E%3C/svg%3E") no-repeat center bottom 5px,linear-gradient(transparent,var(--paper) 55%)}
 .fc.k .ff{border-color:var(--jade)}
 .fc.k .ff::after{content:'đã nhớ';position:absolute;top:6px;right:8px;font-size:11px;color:var(--jade);font-weight:700}
 .ff svg{width:84px;height:84px}
@@ -265,7 +269,6 @@ td.n{color:var(--mute);width:24px}
  table.voc,table.hskk,.tbl{font-size:17px}table.match td:first-child,.box,.bank span{font-size:22px}
  .btt{font-size:18px}.tpn{font-size:16px}.src{font-size:17px}
  .note{font-size:16.5px}
- .fb .cw{font-size:24px}.fb .cm{font-size:15px}.fb .ct{font-size:13px}
  .cw{font-size:30px}
  .tkt{font-size:28px}
 }
@@ -353,10 +356,10 @@ a.go2{text-decoration:none;color:#fff}
  .ff,.fb{padding:10px 8px;overflow-wrap:anywhere}.fb{gap:2px}
  .ff .txt,.gtc .ff .txt,.gtc .ff .txt.long{width:auto;min-width:140px;height:auto;min-height:140px;padding:8px;font-size:max(34px,min(80px,calc(78cqw/var(--n,2))));line-height:1.2}
  .ff .cw{font-size:max(32px,min(54px,calc(82cqw/var(--n,2))))}
- .fb .cw{font-size:calc(24px + 18px*var(--k1,1))}.fb .cp{font-size:calc(17.5px + 5.5px*var(--k1,1))}.fb .cl{font-size:calc(12px + 3px*var(--k2,1))}
- .fb .cm{font-size:calc(15px + 4px*var(--k2,1))}.fb .ct{font-size:calc(13px + 3.5px*var(--k2,1))}
+ .fb .cw{font-size:max(26px,min(42px,calc((100cqw - 58px)/var(--n,2))))}.fb .cp{font-size:22px}.fb .cl{font-size:15px}
+ .fb .cm{font-size:19px}.fb .ct{font-size:17px}
  .dk .ff .txt{font-size:min(100px,calc(80cqw/var(--n,2)));min-height:170px;min-width:170px}.dk .ff .cw{font-size:min(68px,calc(80cqw/var(--n,2)))}
- .dk .fb .cw{font-size:calc(44px + 10px*var(--k1,1))}.dk .fb .cp{font-size:calc(18px + 9px*var(--k1,1))}.dk .fb .cm{font-size:calc(15px + 7px*var(--k2,1))}.dk .fb .ct{font-size:calc(13px + 5px*var(--k2,1))}
+ .dk .fb .cw{font-size:max(26px,min(54px,calc((100cqw - 58px)/var(--n,2))))}.dk .fb .cp{font-size:27px}.dk .fb .cl{font-size:16px}.dk .fb .cm{font-size:22px}.dk .fb .ct{font-size:19px}
  h2 .hh{font-size:36px}h3 .hh{font-size:29px}h3 .zh{font-size:32px;line-height:1.4}
  .gt{font-size:32px;line-height:1.4}.ph .hz{font-size:38px}
  .ex .zh{font-size:29px;line-height:1.55}
@@ -367,10 +370,10 @@ a.go2{text-decoration:none;color:#fff}
  .ff,.fb{padding:10px 8px;overflow-wrap:anywhere}.fb{gap:2px}
  .ff .txt,.gtc .ff .txt,.gtc .ff .txt.long{width:auto;min-width:min(124px,80cqw);height:auto;min-height:124px;padding:6px;font-size:max(30px,min(68px,calc(80cqw/var(--n,2))));line-height:1.2}
  .ff .cw{font-size:max(28px,min(46px,calc(84cqw/var(--n,2))))}
- .fb .cw{font-size:calc(24px + 12px*var(--k1,1))}.fb .cp{font-size:calc(16.5px + 4.5px*var(--k1,1))}.fb .cl{font-size:calc(12px + 2px*var(--k2,1))}
- .fb .cm{font-size:calc(15px + 3px*var(--k2,1))}.fb .ct{font-size:calc(13px + 2.5px*var(--k2,1))}
+ .fb .cw{font-size:max(26px,min(36px,calc((100cqw - 58px)/var(--n,2))))}.fb .cp{font-size:20px}.fb .cl{font-size:14px}
+ .fb .cm{font-size:18px}.fb .ct{font-size:16.5px}
  .dk .ff .txt{font-size:min(96px,calc(80cqw/var(--n,2)));min-height:160px;min-width:160px}.dk .ff .cw{font-size:min(64px,calc(80cqw/var(--n,2)))}
- .dk .fb .cw{font-size:calc(44px + 6px*var(--k1,1))}.dk .fb .cp{font-size:calc(17px + 8px*var(--k1,1))}.dk .fb .cm{font-size:calc(15px + 6px*var(--k2,1))}.dk .fb .ct{font-size:calc(13px + 4px*var(--k2,1))}
+ .dk .fb .cw{font-size:max(26px,min(50px,calc((100cqw - 58px)/var(--n,2))))}.dk .fb .cp{font-size:25px}.dk .fb .cl{font-size:15px}.dk .fb .cm{font-size:21px}.dk .fb .ct{font-size:18px}
  h2 .hh{font-size:30px}h3 .hh{font-size:25px}h3 .zh{font-size:27px;line-height:1.4}
  .gt{font-size:27px;line-height:1.4}.ph .hz{font-size:32px}
  .ex .zh{font-size:25px;line-height:1.55}
@@ -502,15 +505,21 @@ async function load(key){if(!CACHE[key]){const [t,id]=key.split(':');CACHE[key]=
 const ex=e=>`<div class="ex"><div class="zh">${e[0]}</div><div class="py">${e[1]}</div><div class="vi">→ ${e[2]}</div></div>`;
 const ai=a=>`<div class="aitem"><div class="zh">${a[0]}</div>${a[1]?`<div class="py">${a[1]}</div>`:''}${a[2]?`<div class="vi">${a[2]}</div>`:''}</div>`;
 const ansBox=(items,extra)=>`<button class="show" type="button">Xem đáp án</button><div class="ans" hidden><div class="anst">Đáp án</div>${items.map(ai).join('')}${extra?`<div class="note">${extra}</div>`:''}</div>`;
+/* ghi chú trên thẻ: âm Hán Việt một dòng riêng, phần giải thích / ví dụ xuống dòng dưới */
+function tipHtml(s){if(!s)return'';let hv='',rest=s;
+ const a=s.match(/^(?:Âm )?(?:HV|Hán Việt): (.+?)(?:\s*[.;](?=\s|$)|,\s+|\s+[—→=]\s+|$)/),b=!a&&s.match(/\s*\((?:HV|Hán Việt): ([^)]+)\)/);
+ if(a){hv=a[1];rest=s.slice(a[0].length).trim()}else if(b){hv=b[1];rest=s.replace(b[0],'')}
+ const g=hv.match(/^(.+?)\s+\((.+)\)$/);if(g){hv=g[1];rest=g[2]+'.'+(rest?' '+rest:'')}
+ if(hv&&rest)rest=rest.replace(/^([“"]?)(\p{Ll})/u,(m,q,l)=>q+l.toUpperCase());
+ return (hv?`<div class="hv">Hán Việt: <b>${hv}</b></div>`:'')+(rest?`<div class="tx">${rest}</div>`:'')}
 function fcard(c,kind){const known=(store.get('known',{})[c.w]);
  const front=c.ic?`${c.ic}<div class="cw">${c.w}</div>`:`<div class="txt${[...c.w].length>3?' long':''}">${c.w}</div>`;
- return `<button type="button" class="fc${known?' k':''}" style="--n:${Math.max(1,[...c.w].length)}" data-w="${esc(c.w)}" aria-label="Thẻ ${esc(c.w)} — chạm để lật"><div class="fi"><div class="ff">${front}<div class="hint">chạm để lật</div></div><div class="fb"><div class="cw">${c.w}</div><div class="cp">${c.py||''}</div><div class="cl">${c.cl||''}</div><div class="cm">${c.m||''}</div><div class="ct">${(kind==='s'?c.lit:c.tip)||''}</div></div></div></button>`}
-/* thẻ giữ nguyên kích thước: chữ mặt sau to hết mức còn vừa thẻ (co ghi chú trước, chữ Hán sau); ghi chú quá dài thì để chữ to và cuộn trong thẻ */
-function fitCards(r=document){$$('.fb',r).forEach(b=>{if(!b.clientHeight)return;const over=()=>b.scrollHeight>b.clientHeight+1;
- b.style.setProperty('--k1',1);b.style.setProperty('--k2',1);
- for(let k=.75;k>=0&&over();k-=.25)b.style.setProperty('--k2',k);
- for(let k=.75;k>=.25&&over();k-=.25)b.style.setProperty('--k1',k);
- if(over()){b.style.setProperty('--k1',1);b.style.setProperty('--k2',.6)}})}
+ return `<div role="button" tabindex="0" class="fc${known?' k':''}" style="--n:${Math.max(1,[...c.w].length)}" data-w="${esc(c.w)}" aria-label="Thẻ ${esc(c.w)} — chạm để lật"><div class="fi"><div class="ff">${front}<div class="hint">chạm để lật</div></div><div class="fb"><div class="cw">${c.w}</div><div class="cp">${c.py||''}</div><div class="cl">${c.cl||''}</div><div class="cm">${c.m||''}</div><div class="ct">${tipHtml(kind==='s'?c.lit:c.tip)}</div></div></div></div>`}
+/* cỡ chữ mặt sau cố định; chỉ đánh dấu thẻ nào còn chữ ở dưới để hiện mũi tên cuộn */
+function moreMark(b){b.classList.toggle('more',b.clientHeight>0&&b.scrollHeight-b.scrollTop-b.clientHeight>4)}
+function fitCards(r=document){$$('.fb',r).forEach(moreMark)}
+document.addEventListener('scroll',e=>{const b=e.target;if(b.classList&&b.classList.contains('fb'))moreMark(b)},{capture:true,passive:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('fc')){e.preventDefault();e.target.click()}});
 let FITW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==FITW){FITW=innerWidth;fitCards()}});
 if(document.fonts&&document.fonts.addEventListener){let ft;document.fonts.addEventListener('loadingdone',()=>{clearTimeout(ft);ft=setTimeout(()=>fitCards(),120)})}
 function setOf(name){const L=CUR;if(!L)return[];if(L.sets&&L.sets[name])return L.sets[name];return L[name]||[]}
