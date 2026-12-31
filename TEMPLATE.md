@@ -14,6 +14,8 @@ lessons/index.json      # danh sách bài "Tự học nâng cao" (mới nhất �
 lessons/DD-MM.json      # từng bài nâng cao
 textbook/index.json     # danh sách quyển + lesson giáo trình
 textbook/<book>-<id>.json   # từng lesson giáo trình, vd 4a-3.json
+dict/000…255.json       # từ điển Trung–Việt CVDICT (CC BY-SA 4.0), tạo bằng dict/build.py
+dict/cum-tu.json         # cụm hay đi kèm + ví dụ soạn sẵn: {"từ":{"c":[[cụm,pinyin,nghĩa]],"ex":[[câu,pinyin,nghĩa]]}}
 ```
 
 ## Đường dẫn (hash route)
@@ -104,6 +106,10 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
 - Mỗi mục có nút Đóng ✕ / Mở ▾, "Đóng mục này ↑", "Đánh dấu đã học xong" (lưu localStorage).
 - Nút về đầu trang (trái dưới), tìm kiếm không dấu (phải dưới), loa đọc bằng speechSynthesis —
   ưu tiên giọng Natural/Online (Edge: 晓晓 Xiaoxiao); không gắn loa trong .tips, .form, .zi.
+
+- Bôi đen chữ Hán trong bài, hoặc bấm giữ chữ trên thẻ từ / nút đáp án (chạm nhanh vẫn lật thẻ, chọn đáp án) → khung tra từ: pinyin, nút đọc, nghĩa (ưu tiên nghĩa trong bài, rồi CVDICT), 1–2 câu ví dụ
+  tự lấy từ các bài trên web, cụm hay đi kèm
+  (từ vựng mới của bài mới: thêm 2–3 cụm vào dict/cum-tu.json).
 
 ## Kiểm tra trước khi push
 

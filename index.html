@@ -462,6 +462,28 @@ a.go2{text-decoration:none;color:#fff}
  .nhero .go{justify-self:end;margin:0;min-height:42px;padding:0 13px;font-size:14px;white-space:nowrap}
  .bhero .lic.cov{width:62px;margin-top:0}.bhero .lic.cov img{width:62px}
 }
+/* tra từ khi bôi đen */
+#app button,#app .fc,#app .built,#deck .fc{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+::highlight(lk){background:#f2b632;color:#3b2a00}
+.lk{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);color:var(--ink);border-top:2px solid var(--red);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.22);max-height:min(46vh,400px);overflow:auto;overscroll-behavior:contain;padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+.lk[hidden]{display:none}
+.lk.up{bottom:auto;top:0;border-top:0;border-bottom:2px solid var(--red);border-radius:0 0 16px 16px;box-shadow:0 6px 24px rgba(0,0,0,.22);padding:calc(12px + env(safe-area-inset-top)) 16px 14px}
+.lkh{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;padding-right:48px}
+.lkw{font:700 30px/1.2 var(--zhf);color:var(--redd)}
+.lkp{color:var(--py);font-size:18px;font-style:italic}
+.lk .spk{width:44px;height:44px;margin:0}.lk .spk svg{width:22px;height:22px}
+.lkx{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--mute);font-size:20px}.lk.up .lkx{top:calc(10px + env(safe-area-inset-top))}
+.lkc{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px;padding-right:48px;scrollbar-width:none}
+.lkc button{flex:none;min-height:40px;min-width:40px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:18px var(--zhf)}
+.lkc button.cur{border-color:var(--red);background:var(--redbg);color:var(--redd);font-weight:700}
+.lkm{margin:6px 0 0}.lkm i{color:var(--py)}.lkm .hint{margin-left:4px}
+.lke{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.lke .zh{font-size:19px;line-height:1.45}.lke .zh b{color:var(--red)}.lke .py{color:var(--py);font-size:14.5px;font-style:italic}.lke .vi{font-size:15px}
+.lkt{font-size:13px;font-weight:700;color:var(--jade)}
+.lkl{padding:5px 0}.lkl .zh{font-size:18px;font-weight:700;margin-right:6px}.lkl .py{color:var(--py);font-style:italic;font-size:14.5px}
+button.lkl{display:block;width:100%;min-height:44px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:inherit;padding:7px 0}
+.lks{font-size:12px;color:var(--mute);margin-top:10px}.lks a{color:inherit}
+@media(min-width:701px){.lk,.lk.up{left:auto;right:auto;top:auto;bottom:auto;width:420px;border:1.5px solid var(--red);border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:14px 16px}.lk.up .lkx{top:10px}}
 </style>
 </head>
 <body>
@@ -470,6 +492,7 @@ a.go2{text-decoration:none;color:#fff}
 <button class="totop" id="totop" type="button" aria-label="Về đầu trang" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><button class="sbtn" id="sbtn" type="button" aria-label="Tìm kiếm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
 <div class="nav" id="snav" hidden><button type="button" id="sup" aria-label="Kết quả trước">▲</button><span id="scount">0/0</span><button type="button" id="sdn" aria-label="Kết quả sau">▼</button><button type="button" id="sx" aria-label="Tắt đánh dấu">✕</button></div>
 <div class="sp" id="sp" hidden><div class="row"><input id="sq" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), tiếng Việt…" autocomplete="off"><button class="pill" id="sclose" type="button">Đóng</button></div><div id="sres"></div></div>
+<div class="lk" id="lk" role="dialog" aria-label="Tra từ" hidden></div>
 <div class="deck" id="deck" hidden><div class="dk"><div class="hint" id="dkc"></div><div id="dkcard"></div><div class="row"><button class="no" id="dkno" type="button">Chưa nhớ</button><button class="yes" id="dkyes" type="button">Đã nhớ</button></div><button class="pill" id="dkx" type="button" style="margin-top:12px;width:100%">Thoát ôn thẻ</button></div></div>
 <script>
 {
@@ -707,6 +730,112 @@ let st;$('#sq').oninput=e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.v
 $('#zhf').value=store.get('zhf','kai');$('#zhf').onchange=e=>{const v=e.target.value;store.set('zhf',v);if(v==='kai')delete document.documentElement.dataset.zhf;else document.documentElement.dataset.zhf=v};
 $('#vhint').onclick=()=>{$('#vhint').hidden=true;store.set('vhintX',true)};
 const tt=$('#totop');addEventListener('scroll',()=>{tt.hidden=scrollY<500},{passive:true});tt.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+/* ---------- tra từ khi bôi đen: nghĩa trong bài của Linh trước, rồi tới từ điển CVDICT (dict/*.json) ---------- */
+const HAN=/[一-鿿]+/g,lk=$('#lk'),DICT={};let SITE=null,LKN=0,LKT,LKR=null;
+const dictOf=c=>{const n=String(c.charCodeAt(0)%256).padStart(3,'0');return DICT[n]||(DICT[n]=getJSON('dict/'+n+'.json').catch(e=>{delete DICT[n];throw e}))};
+const txt=h=>{const d=document.createElement('textarea');d.innerHTML=String(h||'').replace(/<svg[\s\S]*?<\/svg>/g,'').replace(/<br\s*\/?>/g,' ').replace(/<[^>]+>/g,'');return d.value.replace(/\s+/g,' ').trim()};
+/* gom từ và câu ví dụ của mọi bài trên web (bài mới thêm tự có) */
+function site(){return SITE||(SITE=(async()=>{const W=new Map(),S=[],seen=new Set();
+ const add=(w,o)=>{w=txt(w);if(!w)return;if(!W.has(w))W.set(w,[]);W.get(w).push(o)};
+ const sent=(z,p,v)=>{z=txt(z).replace(/^(\d+[.、]|\d+\s*[–-]\s*[a-z][：:]|[A-ZＡ-Ｚ甲乙][：:])\s*/i,'');p=txt(p).replace(/^(\d+[.、]|\d+\s*[–-]\s*[a-z][：:]|[A-Z][：:])\s*/i,'');v=txt(v).replace(/^→\s*/,'').replace(/\s+—\s[^—]*→[^—]*$/,'').replace(/^(\d+[.、]|\d+\s*[–-]\s*[a-z][：:]|[A-Z][：:])\s*/i,'');
+  const a=z.split(/(?<=[。！？][”’]?)(?![”’。！？])/).filter(x=>x.trim()),b=p.split(/(?<=[.!?][”’"]?)\s+/),c=v.split(/(?<=[.!?][”’"]?)\s+/);
+  (a.length>1&&a.length===b.length&&a.length===c.length?a.map((x,i)=>[x.trim(),b[i],c[i]]):[[z,p,v]]).forEach(t=>{if(t[0].length>60||/_|＿/.test(t[0])||!t[2]||seen.has(t[0]))return;seen.add(t[0]);S.push(t)})};
+ const html=h=>{const d=new DOMParser().parseFromString(h,'text/html');d.querySelectorAll('.zh').forEach(z=>{const p=z.nextElementSibling,v=p&&p.nextElementSibling;if(p&&v&&p.matches('.py')&&v.matches('.vi'))sent(z.innerHTML,p.innerHTML,v.innerHTML)})};
+ const walk=o=>{if(typeof o==='string'){if(o.includes('class="zh"'))html(o);return}if(!o||typeof o!=='object')return;
+  if(Array.isArray(o)&&o.length>=3){const t=o.slice(-3);if(o.length<5&&t.every(x=>typeof x==='string')&&/[一-鿿]/.test(t[0])&&/[āáǎàēéěèīíǐìōóǒòūúǔùǚǜ]/.test(t[1])&&!/[一-鿿]/.test(t[1]))sent(...t)}
+  if(!Array.isArray(o)){if(o.w&&o.m)add(o.w,{py:txt(o.py),cl:txt(o.cl||o.lt).replace(/^\(([^()]*)\)$/,'$1'),m:txt(o.m)});else if(o.h&&o.p&&o.v)add(o.h,{py:txt(o.p),cl:txt(o.t),m:txt(o.v),ex:o.ex})}
+  Object.values(o).forEach(walk)};
+ const keys=[...INDEX.map(l=>'nc:'+l.id),...tbLessons().map(l=>'gt:'+l.book.key+'-'+l.id)];let bad=0;
+ (await Promise.all(keys.map(k=>load(k).catch(()=>{bad++})))).forEach(walk);let C={};try{C=await getJSON('dict/cum-tu.json')}catch(e){bad++}if(bad)SITE=null;return{W,S,C}})())}
+const pyHas=(s,p)=>(' '+s.toLowerCase().replace(/[^\p{L}]+/gu,' ')+' ').includes(' '+p.toLowerCase().replace(/[^\p{L}]+/gu,' ').trim()+' ');
+/* 的/地/得 cùng đọc “de”: bỏ câu có lẫn chữ “de” khác để khỏi lấy nhầm */
+const deMix=(w,z)=>/^[的地得]$/.test(w)&&/[的地得]/.test(z.split(w).join(''));
+function examples(w,pys,D,here){const cur=[...((D.C[w]||{}).ex||[]),...(D.W.get(w)||[]).flatMap(o=>o.ex||[])].map(e=>e.map(txt)),got=new Set(cur.map(e=>e[0]));
+ return[...cur.map(e=>[e,60]),...D.S.filter(e=>e[0].includes(w)&&!got.has(e[0])).map(e=>[e,0])].map(([e,s])=>{const i=pys.findIndex(p=>pyHas(e[1],p)),n=e[0].length;
+  if((i<0&&w.length===1&&!/[一不]/.test(w))||deMix(w,e[0]))return null;
+  return[e,s+(i<0?0:50-i*8)-Math.max(0,n-16)-Math.max(0,w.length+4-n)*6-(here&&here.includes(e[0].replace(/[\s。！？]/g,''))?500:0)]}).filter(Boolean).sort((a,b)=>b[1]-a[1]).slice(0,2).map(x=>x[0])}
+/* cụm hay đi kèm: soạn sẵn trong dict/cum-tu.json, thiếu thì lấy cụm có chứa từ đó trong bài */
+function collo(w,pys,D){const r=((D.C[w]||{}).c||[]).slice(),has=z=>z===w||r.some(e=>e[0]===z);
+ for(const o of Object.values(D.C))for(const e of o.c||[])if(r.length<4&&e[0].includes(w)&&!has(e[0])&&!deMix(w,e[0])&&pys.some(p=>pyHas(e[1],p)))r.push(e);
+ if(w.length>1)for(const [k,v] of D.W)if(r.length<4&&k.includes(w)&&!has(k)&&k.length<9&&/^[一-鿿]+$/.test(k)&&v[0].py)r.push([k,v[0].py,v[0].m]);
+ return r.slice(0,4)}
+/* tách cụm dài thành từ: ít mảnh nhất, ưu tiên từ có trong bài */
+async function cut(run,D){const n=run.length,sh=await Promise.all([...run].map(dictOf)),b=Array(n+1).fill(null);b[n]=[0,0];
+ for(let i=n-1;i>=0;i--)for(let l=1;l<=Math.min(8,n-i);l++){const w=run.substr(i,l),in1=D&&D.W.has(w);if(l>1&&!in1&&!sh[i][w])continue;const c=b[i+l][0]+1-(in1&&l>1?.1:0);if(!b[i]||c<b[i][0])b[i]=[c,l]}
+ const r=[];for(let i=0;i<n;i+=b[i][1])r.push(run.substr(i,b[i][1]));return r}
+function lkPlace(){if(lk.hidden||!LKR)return;const r=LKR.getBoundingClientRect(),h=lk.offsetHeight;
+ if(innerWidth<=700){lk.style.cssText='';lk.classList.toggle('up',r.bottom>innerHeight-h-8&&r.top>h);return}
+ lk.classList.remove('up');lk.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-432))+'px';
+ lk.style.top=Math.max(12,r.bottom+10+h<innerHeight?r.bottom+10:r.top-10-h>0?r.top-10-h:innerHeight-h-12)+'px'}
+const lkMark=r=>{try{if(r)CSS.highlights.set('lk',new Highlight(r));else CSS.highlights.delete('lk')}catch(e){}};
+function lkHide(){LKN++;lkMark(null);lk.hidden=true;lk.innerHTML='';LKR=null}
+let ctxAll='';
+const lkChips=(chips,w)=>chips.length>1?`<div class="lkc">${chips.map(c=>`<button type="button" data-lk="${c}"${c===w?' class="cur"':''}>${c===ctxAll?'Cả cụm':c}</button>`).join('')}</div>`:'';
+const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)</div><button type="button" class="lkx" aria-label="Đóng">✕</button>`;
+const lkEx=(e,w)=>`<div class="lke"><div class="zh">${esc(e[0]).split(w).join(`<b>${w}</b>`)}</div><div class="py">${esc(e[1])}</div><div class="vi">→ ${esc(e[2])}</div></div>`;
+function lkBind(w,chips,ctx){lk.hidden=false;lk.scrollTop=0;const c=$('.lkc .cur',lk);if(c)c.parentElement.scrollLeft=c.offsetLeft-60;
+ $('[data-say]',lk).onclick=e=>speak(w,e.currentTarget);$('.lkx',lk).onclick=()=>{getSelection().removeAllRanges();lkHide()};
+ $$('[data-lk]',lk).forEach(b=>b.onclick=()=>{const n=b.dataset.lk;(n===ctxAll?lkAll:lkShow)(n,chips,ctx,++LKN)});lkPlace()}
+/* bôi đen cả cụm nhiều từ: liệt kê từng từ, kèm câu trong bài có đúng cụm đó */
+async function lkAll(w,chips,ctx,my){const ws=chips.filter(c=>c!==w);let D;try{D=await site()}catch(e){D={W:new Map(),S:[],C:{}}}
+ const rows=await Promise.all(ws.map(async c=>{const o=(D.W.get(c)||[])[0];let d=[];try{d=(await dictOf(c[0]))[c]||[]}catch(e){}
+  const n=p=>(ctx.py&&pyHas(ctx.py,p)?1e4:0)+D.S.reduce((a,e)=>a+(e[0].includes(c)&&pyHas(e[1],p)?1:0),0);if(d.length>1)d=d.map(e=>[e,n(e[0])]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+  return[c,o&&o.py||(d[0]||[''])[0],o?o.m:d[0]?d[0][1].filter((x,i,a)=>a.length<2||!/^(lượng từ|biến thể|cũng đọc|họ \()/.test(x)).slice(0,3).join('; '):'']}));
+ if(my!==LKN)return;const ex=D.S.filter(e=>e[0].includes(w)).sort((a,b)=>a[0].length-b[0].length).slice(0,2);
+ lk.innerHTML=lkChips(chips,w)+`<div class="lkh"><span class="lkw"${w.length>6?' style="font-size:21px"':''}>${w}</span><button type="button" class="spk" data-say aria-label="Nghe đọc">${SPK}</button></div>`+ex.map(e=>lkEx(e,w)).join('')+`<div class="lke"><div class="lkt">Từng từ trong cụm (chạm để xem kỹ)</div>`+rows.map(r=>`<button type="button" class="lkl" data-lk="${r[0]}"><span class="zh">${r[0]}</span><span class="py">${esc(r[1])}</span><div class="vi">${esc(r[2])||'Từ điển chưa có từ này.'}</div></button>`).join('')+'</div>'+LKF;lkBind(w,chips,ctx)}
+async function lkShow(w,chips,ctx,my){let D=null,E=null,err=false;
+ const draw=wait=>{if(my!==LKN)return;const S=(D&&D.W.get(w))||[],d=(E||[]).slice();
+  const score=p=>(ctx.py&&pyHas(ctx.py,p)?1e4:0)+(D?D.S.reduce((a,e)=>a+(e[0].includes(w)&&pyHas(e[1],p)?1:0),0):0);
+  const sc=new Map(d.map(e=>[e,score(e[0])]));d.sort((a,b)=>sc.get(b)-sc.get(a));
+  const pys=[...new Set([...S.map(o=>o.py),...d.map(e=>e[0])].filter(Boolean))].sort((a,b)=>(ctx.py&&pyHas(ctx.py,b)?1:0)-(ctx.py&&pyHas(ctx.py,a)?1:0));
+  const ms=[...new Set(S.map(o=>(o.cl?`<span class="hint">(${esc(o.cl)})</span> `:'')+esc(o.m)))].slice(0,2),many=d.length>1;
+  let h=lkChips(chips,w);
+  h+=`<div class="lkh"><span class="lkw">${w}</span><button type="button" class="spk" data-say aria-label="Nghe đọc">${SPK}</button><span class="lkp">${esc(pys[0]||'')}</span></div>`;
+  h+=ms.map(m=>`<div class="lkm"><b>${m}</b></div>`).join('');
+  h+=d.slice(0,3).map(e=>`<div class="lkm">${many?`<i>${esc(e[0])}</i> · `:''}${ms.length&&!many?'<span class="hint">Từ điển:</span> ':''}${esc(e[1].filter(x=>!/^(lượng từ|biến thể|cũng đọc|họ \()/.test(x)||e[1].length===1).flatMap(x=>x.split(/;\s*/)).filter((x,i,a)=>a.indexOf(x)===i).slice(0,6).join('; '))}</div>`).join('');
+  if(!ms.length&&!d.length)h+=`<div class="lkm">${wait?'Đang tra…':err?'Không tải được từ điển. Bạn kiểm tra mạng rồi bôi đen lại nhé.':'Từ điển chưa có từ này.'}</div>`;
+  if(D){const ex=examples(w,pys,D,ctx.zh);h+=ex.map(e=>lkEx(e,w)).join('')||(w.length>1||chips.length<2)&&`<div class="lke hint">Chưa có câu ví dụ cho từ này trong các bài trên web.</div>`||'';
+   const cs=collo(w,pys,D);if(cs.length)h+=`<div class="lke"><div class="lkt">Cụm hay đi kèm</div>${cs.map(e=>`<div class="lkl"><span class="zh">${esc(e[0])}</span><span class="py">${esc(e[1])}</span><div class="vi">${esc(e[2])}</div></div>`).join('')}</div>`}
+  else if(!wait||E)h+=`<div class="lke hint">Đang tìm câu ví dụ…</div>`;
+  lk.innerHTML=h+LKF;lkBind(w,chips,ctx)};
+ const t=setTimeout(()=>draw(true),150);
+ const a=dictOf(w[0]).then(x=>{E=x[w]||[]},()=>{err=true;E=[]}),b=site().then(x=>{D=x},()=>{D={W:new Map(),S:[],C:{}}});
+ await a;clearTimeout(t);if(!D)await Promise.race([b,new Promise(r=>setTimeout(r,120))]);draw(!D);if(!D){await b;draw(false)}}
+async function lookup(){const s=getSelection();if(!s.rangeCount||s.isCollapsed)return;const r=s.getRangeAt(0);if(!app.contains(r.commonAncestorContainer))return;
+ const f=r.cloneContents();$$('.py,.vi,.spk,svg,script,style',f).forEach(x=>x.remove());const runs=(f.textContent.match(HAN)||[]);if(!runs.length){if(!lk.hidden)lkHide();return}
+ const my=++LKN;lkMark(null);LKR=r.cloneRange();let left=40;const rs=[];for(const x of runs){if(left<=0)break;rs.push(x.slice(0,left));left-=x.length}
+ let n=r.startContainer;n=n.nodeType===1?n:n.parentElement;const z=n.closest('.zh,.zhc,.zhp,p'),p=z&&z.nextElementSibling;
+ const ctx={zh:z?z.textContent.replace(/[\s。！？]/g,''):'',py:p&&p.matches('.py')?p.textContent:''};
+ let chips,all='';const wt=setTimeout(()=>{if(my!==LKN)return;lk.innerHTML=`<div class="lkh"><span class="lkw">${rs[0]}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace()},200);
+ try{const D=await Promise.race([site(),new Promise(q=>setTimeout(q,250))]).catch(()=>null);const one=rs.length===1?rs[0]:'';
+  if(one&&((D&&D.W.has(one))||(await dictOf(one[0]))[one]))chips=one.length>1?[one,...one]:[one,...await around(r,one,D)];
+  else{chips=[...new Set((await Promise.all(rs.map(x=>cut(x,D)))).flat())];if(chips.length>1){all=rs.join('，');chips.unshift(all)}}}catch(e){chips=[rs[0]]}
+ clearTimeout(wt);if(my!==LKN)return;ctxAll=all;chips=[...new Set(chips)];(all?lkAll:lkShow)(chips[0],chips,ctx,my)}
+/* chạm trúng một chữ của từ ghép thì kèm luôn từ ghép đó */
+async function around(r,c,D){const n=r.startContainer;if(n.nodeType!==3||n.data[r.startOffset]!==c)return[];let a=r.startOffset,b=a+1;while(a>0&&/[一-鿿]/.test(n.data[a-1])&&r.startOffset-a<20)a--;while(/[一-鿿]/.test(n.data[b]||'')&&b-a<40)b++;
+ let i=a;for(const w of await cut(n.data.slice(a,b),D)){if(i<=r.startOffset&&r.startOffset<i+w.length)return w.length>1?[w]:[];i+=w.length}return[]}
+document.addEventListener('selectionchange',()=>{clearTimeout(LKT);LKT=setTimeout(lookup,350)});
+/* thẻ từ và nút đáp án: chạm nhanh vẫn lật / chọn như cũ, bấm giữ thì tra chữ dưới ngón tay */
+let HT=0,HELD=false,HP=null;
+function charAt(box,x,y){const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),r=document.createRange();let best=null,bd=40;
+ while(w.nextNode()){const n=w.currentNode;for(let i=0;i<n.data.length;i++){if(!/[一-鿿]/.test(n.data[i]))continue;r.setStart(n,i);r.setEnd(n,i+1);const b=r.getBoundingClientRect();if(!b.width)continue;
+  const d=Math.hypot(Math.max(b.left-x,0,x-b.right),Math.max(b.top-y,0,y-b.bottom));if(d<bd){bd=d;best=[n,i]}}}return best}
+async function holdLook(box,x,y){const h=charAt(box,x,y);if(!h)return false;const [n,i]=h,t=n.data;let a=i,b=i+1;while(a>0&&/[一-鿿]/.test(t[a-1]))a--;while(/[一-鿿]/.test(t[b]||''))b++;
+ HELD=true;getSelection().removeAllRanges();const my=++LKN,run=t.slice(a,b),rg=document.createRange();rg.setStart(n,i);rg.setEnd(n,i+1);LKR=rg;lkMark(rg);
+ lk.innerHTML=`<div class="lkh"><span class="lkw">${run}</span></div><div class="lkm">Đang tra…</div>`;lk.hidden=false;lkPlace();
+ let ws=[run],w=run,D=null;try{D=await Promise.race([site(),new Promise(q=>setTimeout(q,250))]).catch(()=>null);if(!(D&&D.W.has(run)))ws=await cut(run,D)}catch(e){}
+ if(my!==LKN)return;let k=a;for(const q of ws){if(i<k+q.length){w=q;break}k+=q.length}
+ rg.setStart(n,k);rg.setEnd(n,k+w.length);lkMark(rg);ctxAll=ws.length>1?run:'';lkShow(w,[...new Set(ws.length>1?[run,...ws]:w.length>1?[w,...w]:[w])],{zh:'',py:''},my)}
+addEventListener('pointerdown',e=>{clearTimeout(HT);HELD=false;const b=e.isPrimary&&e.button===0&&e.target.closest('#app button,#app .fc,#app .built,#deck .fc');if(!b||e.target.closest('.spk'))return;
+ const f=b.classList.contains('fc')?$(b.classList.contains('on')?'.fb':'.ff',b):b;HP=[e.clientX,e.clientY];HT=setTimeout(()=>holdLook(f,...HP),450)},{passive:true});
+addEventListener('pointermove',e=>{if(HP&&Math.hypot(e.clientX-HP[0],e.clientY-HP[1])>10)clearTimeout(HT)},{passive:true});
+['pointerup','pointercancel','scroll'].forEach(t=>addEventListener(t,()=>clearTimeout(HT),{passive:true,capture:true}));
+addEventListener('click',e=>{if(HELD&&!lk.contains(e.target)){e.stopPropagation();e.preventDefault()}HELD=false},true);
+addEventListener('contextmenu',e=>{if(HELD)e.preventDefault()});
+/* chạm ra ngoài thì đóng; cuộn trang hoặc kéo chọn thì không */
+let PD=null;addEventListener('pointerdown',e=>{PD=[e.clientX,e.clientY]},{passive:true});
+addEventListener('pointerup',e=>{if(HELD||lk.hidden||!PD||lk.contains(e.target)||Math.hypot(e.clientX-PD[0],e.clientY-PD[1])>10)return;setTimeout(()=>{if(getSelection().isCollapsed)lkHide()},60)},{passive:true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!lk.hidden)lkHide()});addEventListener('resize',lkPlace);addEventListener('hashchange',lkHide);
 addEventListener('hashchange',route);
 Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;route()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});
 }
