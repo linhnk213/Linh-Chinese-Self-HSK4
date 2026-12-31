@@ -113,6 +113,29 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .pill{border:1.5px solid var(--red);color:var(--red);background:transparent;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
 .pill.solid{background:var(--red);color:#fff}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+/* nút chuyển Thẻ từ / Cụm từ ở A1, dính ngay dưới thanh mục khi cuộn */
+.psw{position:sticky;top:var(--tabh,56px);z-index:4;background:var(--bg);padding:8px 0;margin:0 0 6px}
+.psw>div{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:13px;background:var(--redbg)}
+.psw button{flex:1;min-height:44px;border:1.5px solid transparent;border-radius:10px;background:none;color:var(--mute);font-weight:600;font-size:16px;padding:0 8px}
+.psw button[aria-pressed=true]{background:var(--bg);border-color:var(--red);color:var(--red);font-weight:700}
+.psw .pcl,.rtit{display:none}
+@media(min-width:1000px){.psw{top:0}.psw>div{max-width:460px}}
+/* điện thoại: bỏ tiêu đề và lời dẫn trùng ý, nút chuyển và nút đóng nằm chung một hàng */
+@media(max-width:700px){
+ section.split{padding-top:0}
+ section.split:not(.closed) .sh,.split .pane>.intro{display:none}
+ .psw{display:flex;gap:8px;padding:5px 0;margin:0}
+ .psw>div{flex:1;padding:1px;border-radius:10px}.psw>div button{min-height:30px;font-size:14px;border-radius:8px;border-width:1px}
+ .psw .pcl{display:block;flex:0 0 36px;min-height:0;padding:0;border-width:1px;border-color:var(--line);background:var(--paper);font-size:13px}
+ .split .bar{align-items:center;flex-wrap:nowrap;margin:3px 0 9px}
+ .split .bar .pill{min-height:30px;padding:0 11px;font-size:13px;border-width:1px;border-radius:8px;white-space:nowrap}
+ /* nút trông nhỏ nhưng vùng chạm vẫn cao khoảng 40px */
+ .psw button,.split .bar .pill,.split .tog .pill{position:relative}.psw button::before,.split .bar .pill::before,.split .tog .pill::before{content:'';position:absolute;inset:-5px -2px}
+ .rtit{display:block;font:700 21px/1.35 var(--zhf);color:var(--redd)}.rtit+p.py,.rtit+.sub-py{margin:0 0 8px!important}
+ .split .tog{margin:0 0 9px}.split .tog .pill{min-height:30px;padding:0 11px;font-size:13px;border-width:1px;border-radius:8px}
+ .split .bar .hint{margin-left:auto;text-align:right}
+ .split .pane>:first-child{margin-top:2px}
+}
 .fc{cursor:pointer;perspective:900px;height:268px;border:0;background:none;padding:0;text-align:center;color:inherit}
 .fi{position:relative;height:100%;transition:transform .45s;transform-style:preserve-3d}
 .fc.on .fi{transform:rotateY(180deg)}
@@ -564,7 +587,32 @@ function shell(o){
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
  $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
  $$('h2,h3',app).forEach(h=>[...h.childNodes].forEach(t=>{if(t.nodeType!==3||h.classList.contains('zh')||!/[一-鿿]/.test(t.data))return;const s=document.createElement('span');s.innerHTML=esc(t.data).replace(/[一-鿿]+/g,'<span class="hh">$&</span>');t.replaceWith(...s.childNodes)}));
- foldGram();addSpeakers(app);fitCards(app);markTabs();countKnown();window.scrollTo(0,0)}
+ splitPhr();foldGram();addSpeakers(app);fitCards(app);markTabs();countKnown();window.scrollTo(0,0)}
+/* A1 và Tiếng lóng: tách thẻ từ với cụm từ / ví dụ; Đoạn đọc: tách bài đọc với câu hỏi. Mỗi lần chỉ hiện một phần (mục nào không có đủ hai phần thì giữ nguyên) */
+function splitPhr(){$$('section',app).forEach(sec=>{const sb=$('.sb',sec),kids=[...sb.children],rd=kids.some(x=>x.matches('.reading')),ci=kids.findIndex(x=>x.matches(rd?'.reading':'.cards'));if(ci<0)return;
+ const h3=(x,re)=>x.tagName==='H3'&&re.test(x.textContent.trim()),slang=/lóng|流行语/.test($('h2',sec).textContent);
+ const i=kids.findIndex((x,j)=>j>ci&&(rd?h3(x,/^Câu hỏi đọc hiểu/):h3(x,/^Cụm từ/)||slang&&(h3(x,/^(Ví dụ từng từ|Câu ví dụ)/)||x.matches('.grid,.grid2')&&$('.sl',x))));if(i<0)return;
+ const h=kids[i],end=kids.indexOf($('.done-btn',sb)),c=sec.id;
+ const mk=(id,els)=>{const d=document.createElement('div');d.className='pane';d.id=id;d.append(...els);return d};
+ const a=mk(c+'-the',kids.slice(0,i)),b=mk(c+'-cum',kids.slice(h.tagName==='H3'?i+1:i,end));b.hidden=true;
+ if(h.tagName==='H3')h.remove();if(!rd)$$(':scope>h3',a).forEach(x=>{if(/^Thẻ từ vựng/.test(x.textContent.trim()))x.remove()});
+ const nb=$$('.sl',b).length||$$(rd?':scope>.q':':scope>.box2,:scope>.phr,:scope>.ex',b).length,sw=document.createElement('div');sw.className='psw';
+ sw.innerHTML=`<div role="group" aria-label="Chọn phần"><button type="button" data-pane="${a.id}" aria-pressed="true">${rd?'Đoạn đọc':`Thẻ từ (${$$('.fc',a).length})`}</button><button type="button" data-pane="${b.id}" aria-pressed="false">${rd?'Câu hỏi':slang?'Ví dụ':'Cụm từ'} (${nb})</button></div><button type="button" class="pcl" data-cls="${c}" aria-label="Đóng mục ${c}">✕</button>`;
+ sb.prepend(sw,a,b);sec.classList.add('split');
+ /* điện thoại ẩn tiêu đề mục nên tên bài đọc chuyển vào đầu phần Đoạn đọc */
+ if(rd){const t=$('h2',sec).textContent.split('：')[1];if(t)a.insertAdjacentHTML('afterbegin',`<div class="rtit">${esc(t)}</div>`);return}
+ /* hàng nút giống nhau ở mọi mục: Ôn thẻ · Lật tất cả · Đã nhớ */
+ const od=$('[data-deck]',a);if(!od)return;const set=od.dataset.deck;od.textContent='Ôn thẻ';
+ if(!$('[data-flip]',a))od.insertAdjacentHTML('afterend',`<button class="pill" type="button" data-flip="${set}">Lật tất cả</button>`);
+ $$('.hint',od.parentElement).forEach(x=>x.remove());od.parentElement.insertAdjacentHTML('beforeend',`<span class="hint kn" data-kn="${set}"></span>`)});tabH()}
+function tabH(){const t=$('.tabs');if(t)document.documentElement.style.setProperty('--tabh',(t.offsetHeight-1)+'px')}
+addEventListener('resize',tabH);
+/* đang cuộn dở thì nhớ chỗ của từng phần, chuyển qua lại không bị mất chỗ */
+function setPane(id){const nw=document.getElementById(id);if(!nw||!nw.hidden)return;const sb=nw.parentElement,old=$('.pane:not([hidden])',sb);
+ const start=sb.getBoundingClientRect().top+scrollY-(desk()?0:$('.tabs').offsetHeight-1),y=scrollY-start;
+ if(old){old._y=y;old.hidden=true}nw.hidden=false;
+ $$('[data-pane]',sb).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===id));fitCards(nw);
+ if(y>-2){NAVLOCK=Date.now()+150;window.scrollTo({top:start+Math.max(0,nw._y||0),behavior:'instant'})}}
 
 /* ---------- bài nâng cao dạng có cấu trúc (08/12 trở đi) ---------- */
 const SECS=[['A1','Thẻ từ vựng'],['A2','Ngữ pháp'],['A3','Tiếng lóng'],['A4','Chữ dễ nhầm'],['A5','Đoạn đọc'],['B6','Phản xạ nhanh'],['B7','Bài nói HSKK'],['B8','Trích dẫn'],['B9','Bài tập']];
@@ -577,7 +625,7 @@ function exHTML(e,ei){let h=`<div class="bt" data-ei="${ei}"><div class="btt">${
  if(e.type!=='reveal')h+=`<button type="button" class="pill solid chk" style="margin-top:10px">Kiểm tra</button> <span class="score"></span>`;
  return h+`<div>${ansBox(e.ans)}</div></div>`}
 function jsonLesson(L){const R=L.reading;
- const A1=`<p class="intro">Chạm thẻ để lật. “Ôn thẻ” cho em xem từng thẻ một và ghi lại thẻ nào đã nhớ.</p><div class="bar"><button class="pill solid" type="button" data-deck="vocab">Ôn thẻ (${L.vocab.length})</button><button class="pill" type="button" data-flip="vocab">Lật tất cả</button><span class="hint" id="kn"></span></div><div class="cards" data-set="vocab"></div>${L.warnA1}<h3>Cụm từ & cách nói hay dùng 常用说法</h3>${L.phr.map(p=>`<div class="box2"><div class="ph"><span class="hz zh">${p.w}</span><span class="py">${p.py}</span><span class="lt">${p.lt}</span></div><div>${p.m}</div>${ex(p.ex)}</div>`).join('')}`;
+ const A1=`<p class="intro">Chạm thẻ để lật. “Ôn thẻ” cho em xem từng thẻ một và ghi lại thẻ nào đã nhớ.</p><div class="bar"><button class="pill solid" type="button" data-deck="vocab">Ôn thẻ (${L.vocab.length})</button><button class="pill" type="button" data-flip="vocab">Lật tất cả</button><span class="hint kn" data-kn="vocab"></span></div><div class="cards" data-set="vocab"></div>${L.warnA1}<h3>Cụm từ & cách nói hay dùng 常用说法</h3>${L.phr.map(p=>`<div class="box2"><div class="ph"><span class="hz zh">${p.w}</span><span class="py">${p.py}</span><span class="lt">${p.lt}</span></div><div>${p.m}</div>${ex(p.ex)}</div>`).join('')}`;
  const A2=L.gram.map(g=>`<div class="gram"><div class="gt">${g.t}</div><div>${g.x}</div>${g.ex.map(ex).join('')}<div class="note">${g.n}</div></div>`).join('')+L.warnA2;
  const A3=`<p class="intro">Nghĩa đen chỉ để hiểu cách tạo từ; khi dịch câu, dùng nghĩa tự nhiên.</p><div class="bar"><button class="pill solid" type="button" data-deck="slang">Ôn thẻ (${L.slang.length})</button></div><div class="cards" data-set="slang"></div><h3>Ví dụ từng từ</h3><div class="grid2">${L.slang.map(s=>`<div class="sl"><div class="ph"><span class="hz zh">${s.w}</span><span class="py">${s.py}</span></div><div class="lit">${s.lit}</div><div class="mean">Nghĩa thực: ${s.m}. ${s.real}</div>${ex(s.ex)}</div>`).join('')}</div>${L.warnA3}`;
  const A4=`<div class="grid2">${L.conf.map(c=>`<div class="cf"><div class="ph"><span class="big">${c.b}</span><span class="py">${c.py}</span></div><div>${c.d}</div><div class="note"><b>Mẹo:</b> ${c.tip}</div>${ex(c.ex)}</div>`).join('')}</div>${L.warnA4}`;
@@ -629,7 +677,7 @@ function goSec(code,instant){const t=document.getElementById(code);if(!t)return;
  const rm=instant||matchMedia('(prefers-reduced-motion:reduce)').matches;NAVLOCK=Date.now()+(rm?150:1200);
  window.scrollTo({top:y,behavior:rm?'auto':'smooth'})}
 function markTabs(){const d=store.get('done',{})[CUR.__id]||[];$$('.tabs a').forEach(a=>a.classList.toggle('done',d.includes(a.dataset.go)))}
-function countKnown(){const k=store.get('known',{});const el=$('#kn');if(!el||!CUR||!CUR.vocab)return;const n=CUR.vocab.filter(c=>k[c.w]).length;el.textContent=`Đã nhớ ${n}/${CUR.vocab.length} từ`}
+function countKnown(){const k=store.get('known',{});$$('.kn').forEach(el=>{const v=setOf(el.dataset.kn);el.textContent=`Đã nhớ ${v.filter(c=>k[c.w]).length}/${v.length} từ`})}
 /* T2 giáo trình: chạm từ để mở khung ví dụ ngay dưới hàng, mỗi lần chỉ mở một từ */
 function setWord(chip,open){const top=chip.getBoundingClientRect().top;
  $$('.wchip.on',chip.closest('.sb')).forEach(c=>{c.classList.remove('on');c.setAttribute('aria-expanded','false');c.nextElementSibling.hidden=true});
@@ -653,9 +701,10 @@ function onClick(ev){const t=ev.target;
  const fc=t.closest('.fc');if(fc&&!t.closest('.spk')&&!fc.closest('.deck')){fc.classList.toggle('on');return}
  const sh=t.closest('.show');if(sh){const a=sh.nextElementSibling;a.hidden=!a.hidden;sh.textContent=a.hidden?'Xem đáp án':'Ẩn đáp án';return}
  const fl=t.closest('[data-flip]');if(fl){const box=fl.closest('.sb');const cs=$$('.fc',box);const on=!cs.every(c=>c.classList.contains('on'));cs.forEach(c=>c.classList.toggle('on',on));return}
+ const pn=t.closest('[data-pane]');if(pn){setPane(pn.dataset.pane);return}
  const dk=t.closest('[data-deck]');if(dk){openDeck(dk.dataset.deck);return}
  const tg=t.closest('[data-tg]');if(tg){const b=document.getElementById(tg.dataset.tg);b.hidden=!b.hidden;tg.textContent=(b.hidden?'Hiện ':'Ẩn ')+(tg.dataset.tg==='pyb'?'pinyin':'bản dịch');return}
- const cl=t.closest('[data-cls]');if(cl){const s=cl.closest('section');const c=!s.classList.contains('closed');setClosed(s,c);if(c&&cl.classList.contains('cls2')){NAVLOCK=Date.now()+150;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-offTop()})}return}
+ const cl=t.closest('[data-cls]');if(cl){const s=cl.closest('section');const c=!s.classList.contains('closed');setClosed(s,c);if(c&&cl.matches('.cls2,.pcl')){NAVLOCK=Date.now()+150;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-offTop()})}return}
  const db=t.closest('.done-btn');if(db){const all=store.get('done',{});const id=CUR.__id;const d=new Set(all[id]||[]);const c=db.dataset.sec;if(d.has(c))d.delete(c);else d.add(c);all[id]=[...d];store.set('done',all);db.classList.toggle('on',d.has(c));db.textContent=d.has(c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này';markTabs();return}
  const five=t.closest('[data-five]');if(five){const sp=five.nextElementSibling;let n=5;clearInterval(five._t);sp.textContent=n;const box=five.parentElement;box.querySelector('.ans').hidden=true;five._t=setInterval(()=>{n--;sp.textContent=n>0?n:'';if(n<=0){clearInterval(five._t);box.querySelector('.ans').hidden=false;box.querySelector('.show').textContent='Ẩn đáp án'}},1000);return}
  const op=t.closest('.opt');if(op){const box=op.parentElement;const tf=box.dataset.tf!==undefined;const ok=tf?op.dataset.v===box.dataset.tf:+op.dataset.j===+box.dataset.a;
@@ -751,9 +800,9 @@ function clearMarks(){$$('mark').forEach(m=>m.replaceWith(document.createTextNod
 function markIn(f){clearMarks();const w=document.createTreeWalker(app,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,svg,option')?2:1});const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(n=>{const hs=finds(n.data,f);if(!hs.length)return;let last=0;
   const frag=document.createDocumentFragment();hs.forEach(([a,b])=>{frag.append(n.data.slice(last,a));const m=document.createElement('mark');m.textContent=n.data.slice(a,b);frag.append(m);MK.push(m);last=b});frag.append(n.data.slice(last));n.replaceWith(frag)});
- MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden&&!p.matches('.word,.gb'))p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
+ MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden&&!p.matches('.word,.pane,.gb'))p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
  MI=0;if(MK.length){$('#snav').hidden=false;goMark()}}
-function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');const wp=m.closest('.word');if(wp&&wp.hidden)setWord(wp.previousElementSibling,true);const gp=m.closest('.gb');if(gp&&gp.hidden)setGram(gp.parentElement,true);m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
+function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');const pn=m.closest('.pane');if(pn)setPane(pn.id);const wp=m.closest('.word');if(wp&&wp.hidden)setWord(wp.previousElementSibling,true);const gp=m.closest('.gb');if(gp&&gp.hidden)setGram(gp.parentElement,true);m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
 $('#sup').onclick=()=>{MI=(MI-1+MK.length)%MK.length;goMark()};$('#sdn').onclick=()=>{MI=(MI+1)%MK.length;goMark()};$('#sx').onclick=clearMarks;
 $('#sbtn').onclick=()=>{$('#sp').hidden=false;$('#sq').focus()};$('#sclose').onclick=()=>{$('#sp').hidden=true};
 let st;$('#sq').oninput=e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value),200)};
