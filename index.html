@@ -401,7 +401,7 @@ a.go2{text-decoration:none;color:#fff}
  .teacher .tt,.jiyu .tt{font-size:28px}.tt span{font-size:20px}.sb .gt .pyc{font-size:20px}
 }
 /* đầu trang quyển sách; trên điện thoại thu gọn: thanh trên một hàng, tên quyển một dòng */
-.bkick{opacity:.9;margin-top:12px}.bhero h1{font-size:clamp(30px,5vw,44px)}.bfull{font-size:24px}
+.hk{opacity:.9}.bkick{opacity:.9;margin-top:12px}.bhero h1{font-size:clamp(30px,5vw,44px)}.bfull{font-size:24px}
 @media(max-width:700px){
  .top{padding:calc(env(safe-area-inset-top) + 8px) 0 8px}
  .top .wrap{gap:6px;flex-wrap:nowrap}
@@ -416,6 +416,13 @@ a.go2{text-decoration:none;color:#fff}
  .bhero .bkick{display:none}
  .bhero h1{font-size:27px;margin-top:8px}.bhero .bfull{font-size:19px;line-height:1.3}
  .bhero p{flex-basis:100%;margin:2px 0 0;font-size:14px;opacity:.92}
+ .hhero{padding:4px 0 14px}
+ .hhero .wrap{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center}
+ .hhero .hk{display:none}
+ .hhero .tgrid{gap:4px;margin:0;flex-wrap:nowrap}.hhero .tgrid span{width:38px;font-size:25px}
+ .hhero h1{font-size:clamp(15px,4.3vw,20px);line-height:1.25}
+ .hhero .stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+ .hhero .stat{padding:5px 4px 6px;border-radius:10px;text-align:center;font-size:clamp(11px,3.05vw,13px);line-height:1.3;white-space:nowrap}.hhero .stat b{font-size:18px}
  .nhero{padding:2px 0 14px}
  .nhero .wrap{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}
  .nhero .tbtn{justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
@@ -598,7 +605,7 @@ function tier(v){const t=((v.name||'')+' '+(v.voiceURI||'')).toLowerCase();if(/e
 function vScore(v){const n=(v.name||'').toLowerCase();let s=tier(v)*1000+100;const fi=FEM.findIndex(x=>n.includes(x));if(fi>=0)s+=60-fi;if(MALE.some(x=>n.includes(x)))s-=80;return s}
 function zhV(){try{const seen=new Set();return speechSynthesis.getVoices().filter(v=>/zh[-_](CN|Hans)/i.test(v.lang)&&tier(v)>0).filter(v=>{const k=v.voiceURI||v.name;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>vScore(b)-vScore(a))}catch(e){return[]}}
 function pickVoice(){const vs=zhV();const saved=store.get('voice','');TTS.voice=vs.find(v=>v.name===saved)||vs[0]||null;const sel=$('#voice');sel.hidden=false;$('#vhint').hidden=!!(TTS.voice&&tier(TTS.voice)>=2)||store.get('vhintX',false);
- sel.innerHTML=`<optgroup label="Giọng">${vs.length?vs.map(v=>`<option value="${esc(v.name)}"${TTS.voice&&v.name===TTS.voice.name?' selected':''}>${esc(v.name.replace(/\s*\(.*?\)\s*/g,' ').trim())} · ${['','Phổ thông','Enhanced','Premium'][tier(v)]}</option>`).join(''):'<option value="">Chưa có giọng phổ thông</option>'}</optgroup><optgroup label="Tốc độ">${[1,1.25].map(x=>`<option value="__sp${x}">${TTS.speed===x?'✓ ':''}Tốc độ ${x}x</option>`).join('')}</optgroup>`}
+ sel.innerHTML=`<optgroup label="Giọng phổ thông">${vs.length?vs.map(v=>`<option value="${esc(v.name)}"${TTS.voice&&v.name===TTS.voice.name?' selected':''}>${esc(v.name.replace(/\s*\(.*?\)\s*/g,' ').trim())}${['','',' · Enhanced',' · Premium'][tier(v)]}</option>`).join(''):'<option value="">Chưa có giọng phổ thông</option>'}</optgroup><optgroup label="Tốc độ">${[1,1.25].map(x=>`<option value="__sp${x}">${TTS.speed===x?'✓ ':''}Tốc độ ${x}x</option>`).join('')}</optgroup>`}
 $('#voice').onchange=e=>{const v=e.target.value;if(v.startsWith('__sp')){TTS.speed=parseFloat(v.slice(4));store.set('speed',TTS.speed)}else if(v){store.set('voice',v)}pickVoice()};
 if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;[400,1500,4000].forEach(t=>setTimeout(pickVoice,t))}
 const SPK='<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -615,7 +622,7 @@ function addSpeakers(root){const S='.zh,.zhc,.zhp,.cw,.big,.reading p,.hanzi-onl
 const doneN=id=>(store.get('done',{})[id]||[]).length;
 const tbLessons=()=>TB.books.flatMap(b=>b.lessons.map(l=>({...l,book:b})));
 function home(){const k=store.get('known',{}),dn=store.get('done',{});const L0=INDEX[0];const nGt=tbLessons().length;
- app.innerHTML=`<div class="hero"><div class="wrap"><div style="opacity:.9">Chuẩn HSK 3.0 · cấp 4</div><div class="tgrid" aria-label="自学汉语"><span>自</span><span>学</span><span>汉</span><span>语</span></div><h1>Góc tự học tiếng Trung HSK4 của Linh</h1><div class="stats"><div class="stat"><b>${INDEX.length+nGt}</b>bài trên web</div><div class="stat"><b>${Object.keys(k).length}</b>thẻ đã nhớ</div><div class="stat"><b>${Object.values(dn).reduce((a,b)=>a+b.length,0)}</b>mục đã học xong</div></div></div></div>
+ app.innerHTML=`<div class="hero hhero"><div class="wrap"><div class="hk">Chuẩn HSK 3.0 · cấp 4</div><div class="tgrid" aria-label="自学汉语"><span>自</span><span>学</span><span>汉</span><span>语</span></div><h1>Góc tự học tiếng Trung HSK4 của Linh</h1><div class="stats"><div class="stat"><b>${INDEX.length+nGt}</b>bài trên web</div><div class="stat"><b>${Object.keys(k).length}</b>thẻ đã nhớ</div><div class="stat"><b>${Object.values(dn).reduce((a,b)=>a+b.length,0)}</b>mục đã học xong</div></div></div></div>
  <div class="wrap"><div class="tracks">
   <a class="track" href="#nc"><div class="tk1">Phần 1</div><div class="tkt">Tự học nâng cao HSK4</div><div class="tkz zh">进阶自学</div><p>Bài chủ đề đời sống hiện đại, tiếng lóng giới trẻ, bài nói HSKK — cập nhật theo tuần.</p><div class="tkm"><b>${INDEX.length}</b> bài · mới nhất ${L0?L0.date:''}</div><div class="tkv">${INDEX.slice(0,4).map(e=>`<span class="mini" title="${esc(e.title)}">${e.ic||''}</span>`).join('')}</div><span class="go2">Vào học →</span></a>
   <div class="track" onclick="if(!event.target.closest('a'))location.hash='gt'"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<a class="bk2l" href="#gt-${b.key}" title="Mở ${b.full}"><img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><span>${b.name}</span></a>`).join('')}</div><a class="go2" href="#gt">Vào học →</a></div>
