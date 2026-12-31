@@ -117,11 +117,14 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 @media(max-width:700px){
  section.split{padding-top:0}
  section.split:not(.closed) .sh,.split .pane>.intro{display:none}
- .psw{display:flex;gap:8px;padding:6px 0;margin:0}
- .psw>div{flex:1;padding:2px;border-radius:12px}.psw>div button{min-height:40px}
- .psw .pcl{display:block;flex:0 0 44px;padding:0;border-color:var(--line);background:var(--paper);font-size:15px}
- .split .bar{align-items:center;flex-wrap:nowrap;margin:2px 0 10px}
- .split .bar .pill{min-height:40px;font-size:15px;white-space:nowrap}
+ .psw{display:flex;gap:8px;padding:5px 0;margin:0}
+ .psw>div{flex:1;padding:1px;border-radius:10px}.psw>div button{min-height:30px;font-size:14px;border-radius:8px;border-width:1px}
+ .psw .pcl{display:block;flex:0 0 36px;min-height:0;padding:0;border-width:1px;border-color:var(--line);background:var(--paper);font-size:13px}
+ .split .bar{align-items:center;flex-wrap:nowrap;margin:3px 0 9px}
+ .split .bar .pill{min-height:30px;padding:0 11px;font-size:13px;border-width:1px;border-radius:8px;white-space:nowrap}
+ .split .bar .pill.solid{background:var(--redbg);color:var(--red)}
+ /* nút trông nhỏ nhưng vùng chạm vẫn cao khoảng 40px */
+ .psw button,.split .bar .pill{position:relative}.psw button::before,.split .bar .pill::before{content:'';position:absolute;inset:-5px -2px}
  .split .bar .hint{margin-left:auto;text-align:right}
  .split #pnCum>:first-child{margin-top:2px}
 }
@@ -577,7 +580,8 @@ function splitPhr(){const cards=$('#A1 .cards');if(!cards)return;const sb=cards.
  const a=mk('pnTu',kids.slice(0,i)),b=mk('pnCum',kids.slice(i+1,end));b.hidden=true;
  const nb=[...b.children].filter(x=>x.matches('.box2,.phr')).length,sw=document.createElement('div');sw.className='psw';
  sw.innerHTML=`<div role="group" aria-label="Chọn phần"><button type="button" data-pane="pnTu" aria-pressed="true">Thẻ từ (${$$('.fc',a).length})</button><button type="button" data-pane="pnCum" aria-pressed="false">Cụm từ (${nb})</button></div><button type="button" class="pcl" data-cls="A1" aria-label="Đóng mục A1">✕</button>`;
- h.replaceWith(sw);sb.prepend(sw,a,b);sb.closest('section').classList.add('split');tabH()}
+ h.replaceWith(sw);sb.prepend(sw,a,b);sb.closest('section').classList.add('split');
+ const od=$('[data-deck]',a);if(od)od.textContent='Ôn thẻ';/* số thẻ đã có ở nút Thẻ từ */tabH()}
 function tabH(){const t=$('.tabs');if(t)document.documentElement.style.setProperty('--tabh',(t.offsetHeight-1)+'px')}
 addEventListener('resize',tabH);
 /* đang cuộn dở thì nhớ chỗ của từng phần, chuyển qua lại không bị mất chỗ */
