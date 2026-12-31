@@ -48,6 +48,7 @@ gram     : [{t (cấu trúc), x (giải thích), ex:[[zh,py,vi],…], n (lưu ý
 slang    : [{w, py, cl, m, lit (nghĩa đen), real, ex:[zh,py,vi], ic}]             → A3
 conf     : [{b (chữ dễ nhầm), py, d, tip, ex:[zh,py,vi]}]                         → A4
 reading  : {title, py, vi, paras:[[zh,py,vi]], words (HTML từ mới), qs:[{q:[zh,py,vi], a:[zh,py,vi]}]}  → A5
+           words: mỗi từ một dòng, đúng mẫu <div class="note nw"><b>Từ mới trong bài</b><ul><li><span class="zh">重庆</span><span class="nt"><span class="py">chóngqìng</span> Trùng Khánh</span></li>…</ul></div>
 reflex   : [{s (tình huống), a:[zh,py,vi]}]                                     → B6 (nút 5 giây)
 task, mindmap (svg trong .mm), mmtip, speech:[[zh,py,vi]], warnB7              → B7 bài nói HSKK
 quotes   : [{src, zh, py, vi, n}]                                               → B8

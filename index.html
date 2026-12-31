@@ -100,6 +100,13 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .culture{border:1.5px dashed var(--jade);background:var(--jadebg);border-radius:12px;padding:12px 16px;margin:14px 0}
 .culture .ctt{font-weight:700;color:var(--jade)}
 .note{background:light-dark(#fff6d9,#2d2716);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:15px}
+/* từ mới sau bài đọc: mỗi từ một dòng, chữ Hán thẳng cột bên trái */
+.nw{padding:10px 14px 4px}
+.nw ul{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px}
+.nw li{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:baseline;position:relative;padding:4px 34px 4px 0;border-top:1px solid light-dark(#eadfb4,#4a4126)}
+.nw .zh,.sb .nw .zh{font-size:24px;line-height:1.35;white-space:nowrap}
+.nw .spk{position:absolute;right:0;top:5px;width:30px;height:30px;margin:0}
+.nw .nt{font-size:18px;line-height:1.4}.nw .py,.sb .nw .py{font-size:inherit;margin-right:6px}
 .ex{margin:8px 0;padding-left:10px;border-left:3px solid var(--line)}
 /* flashcards */
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
