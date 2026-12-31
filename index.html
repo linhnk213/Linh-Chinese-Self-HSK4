@@ -106,6 +106,12 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .pill{border:1.5px solid var(--red);color:var(--red);background:transparent;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
 .pill.solid{background:var(--red);color:#fff}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+/* nút chuyển Thẻ từ / Cụm từ ở A1, dính ngay dưới thanh mục khi cuộn */
+.psw{position:sticky;top:var(--tabh,56px);z-index:4;background:var(--bg);padding:8px 0;margin:0 0 6px}
+.psw>div{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:13px;background:var(--redbg)}
+.psw button{flex:1;min-height:44px;border:1.5px solid transparent;border-radius:10px;background:none;color:var(--mute);font-weight:600;font-size:16px;padding:0 8px}
+.psw button[aria-pressed=true]{background:var(--bg);border-color:var(--red);color:var(--red);font-weight:700}
+@media(min-width:1000px){.psw{top:0}.psw>div{max-width:460px}}
 .fc{cursor:pointer;perspective:900px;height:268px;border:0;background:none;padding:0;text-align:center;color:inherit}
 .fi{position:relative;height:100%;transition:transform .45s;transform-style:preserve-3d}
 .fc.on .fi{transform:rotateY(180deg)}
@@ -549,7 +555,24 @@ function shell(o){
  $('#openall').onchange=e=>{$$('.ans').forEach(a=>a.hidden=!e.target.checked);$$('.show').forEach(b=>b.textContent=e.target.checked?'Ẩn đáp án':'Xem đáp án')};
  $$('.zh,.zhc,.zhp',app).forEach(el=>{if(/[　 ]+[A-ZＡ-Ｚ甲乙][：:]/.test(el.innerHTML))el.innerHTML=el.innerHTML.replace(/(?<![)）\d])[　 ]+(?=[A-ZＡ-Ｚ甲乙][：:])/g,'<br>')});
  $$('h2,h3',app).forEach(h=>[...h.childNodes].forEach(t=>{if(t.nodeType!==3||h.classList.contains('zh')||!/[一-鿿]/.test(t.data))return;const s=document.createElement('span');s.innerHTML=esc(t.data).replace(/[一-鿿]+/g,'<span class="hh">$&</span>');t.replaceWith(...s.childNodes)}));
- addSpeakers(app);fitCards(app);markTabs();countKnown();window.scrollTo(0,0)}
+ splitPhr();addSpeakers(app);fitCards(app);markTabs();countKnown();window.scrollTo(0,0)}
+/* A1: tách thẻ từ và cụm từ, mỗi lần chỉ hiện một phần (bài không có mục "Cụm từ" ngay trong A1 thì giữ nguyên) */
+function splitPhr(){const cards=$('#A1 .cards');if(!cards)return;const sb=cards.closest('.sb');
+ const h=[...sb.children].find(x=>x.tagName==='H3'&&/^Cụm từ/.test(x.textContent.trim()));if(!h)return;
+ const kids=[...sb.children],i=kids.indexOf(h),end=kids.indexOf($('.done-btn',sb));
+ const mk=(id,els)=>{const d=document.createElement('div');d.className='pane';d.id=id;d.append(...els);return d};
+ const a=mk('pnTu',kids.slice(0,i)),b=mk('pnCum',kids.slice(i+1,end));b.hidden=true;
+ const nb=[...b.children].filter(x=>x.matches('.box2,.phr')).length,sw=document.createElement('div');sw.className='psw';
+ sw.innerHTML=`<div role="group" aria-label="Chọn phần"><button type="button" data-pane="pnTu" aria-pressed="true">Thẻ từ (${$$('.fc',a).length})</button><button type="button" data-pane="pnCum" aria-pressed="false">Cụm từ (${nb})</button></div>`;
+ h.replaceWith(sw);sb.prepend(sw,a,b);tabH()}
+function tabH(){const t=$('.tabs');if(t)document.documentElement.style.setProperty('--tabh',(t.offsetHeight-1)+'px')}
+addEventListener('resize',tabH);
+/* đang cuộn dở thì nhớ chỗ của từng phần, chuyển qua lại không bị mất chỗ */
+function setPane(id){const nw=document.getElementById(id);if(!nw||!nw.hidden)return;const sb=nw.parentElement,old=$('.pane:not([hidden])',sb);
+ const start=sb.getBoundingClientRect().top+scrollY-(desk()?0:$('.tabs').offsetHeight-1),y=scrollY-start;
+ if(old){old._y=y;old.hidden=true}nw.hidden=false;
+ $$('[data-pane]',sb).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===id));fitCards(nw);
+ if(y>0){NAVLOCK=Date.now()+150;window.scrollTo({top:start+Math.max(0,nw._y||0),behavior:'instant'})}}
 
 /* ---------- bài nâng cao dạng có cấu trúc (08/12 trở đi) ---------- */
 const SECS=[['A1','Thẻ từ vựng'],['A2','Ngữ pháp'],['A3','Tiếng lóng'],['A4','Chữ dễ nhầm'],['A5','Đoạn đọc'],['B6','Phản xạ nhanh'],['B7','Bài nói HSKK'],['B8','Trích dẫn'],['B9','Bài tập']];
@@ -628,6 +651,7 @@ function onClick(ev){const t=ev.target;
  const fc=t.closest('.fc');if(fc&&!t.closest('.spk')&&!fc.closest('.deck')){fc.classList.toggle('on');return}
  const sh=t.closest('.show');if(sh){const a=sh.nextElementSibling;a.hidden=!a.hidden;sh.textContent=a.hidden?'Xem đáp án':'Ẩn đáp án';return}
  const fl=t.closest('[data-flip]');if(fl){const box=fl.closest('.sb');const cs=$$('.fc',box);const on=!cs.every(c=>c.classList.contains('on'));cs.forEach(c=>c.classList.toggle('on',on));return}
+ const pn=t.closest('[data-pane]');if(pn){setPane(pn.dataset.pane);return}
  const dk=t.closest('[data-deck]');if(dk){openDeck(dk.dataset.deck);return}
  const tg=t.closest('[data-tg]');if(tg){const b=document.getElementById(tg.dataset.tg);b.hidden=!b.hidden;tg.textContent=(b.hidden?'Hiện ':'Ẩn ')+(tg.dataset.tg==='pyb'?'pinyin':'bản dịch');return}
  const cl=t.closest('[data-cls]');if(cl){const s=cl.closest('section');const c=!s.classList.contains('closed');setClosed(s,c);if(c&&cl.classList.contains('cls2')){NAVLOCK=Date.now()+150;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-offTop()})}return}
@@ -726,9 +750,9 @@ function clearMarks(){$$('mark').forEach(m=>m.replaceWith(document.createTextNod
 function markIn(f){clearMarks();const w=document.createTreeWalker(app,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,svg,option')?2:1});const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(n=>{const hs=finds(n.data,f);if(!hs.length)return;let last=0;
   const frag=document.createDocumentFragment();hs.forEach(([a,b])=>{frag.append(n.data.slice(last,a));const m=document.createElement('mark');m.textContent=n.data.slice(a,b);frag.append(m);MK.push(m);last=b});frag.append(n.data.slice(last));n.replaceWith(frag)});
- MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden&&!p.classList.contains('word'))p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
+ MK.forEach(m=>{let p=m.parentElement;while(p&&p!==app){if(p.hidden&&!p.matches('.word,.pane'))p.hidden=false;if(p.tagName==='SECTION')setClosed(p,false);if(p.classList.contains('fc'))p.classList.add('on');p=p.parentElement}});
  MI=0;if(MK.length){$('#snav').hidden=false;goMark()}}
-function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');const wp=m.closest('.word');if(wp&&wp.hidden)setWord(wp.previousElementSibling,true);m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
+function goMark(){MK.forEach(m=>m.classList.remove('curm'));const m=MK[MI];m.classList.add('curm');const pn=m.closest('.pane');if(pn)setPane(pn.id);const wp=m.closest('.word');if(wp&&wp.hidden)setWord(wp.previousElementSibling,true);m.scrollIntoView({block:'center'});$('#scount').textContent=(MI+1)+'/'+MK.length}
 $('#sup').onclick=()=>{MI=(MI-1+MK.length)%MK.length;goMark()};$('#sdn').onclick=()=>{MI=(MI+1)%MK.length;goMark()};$('#sx').onclick=clearMarks;
 $('#sbtn').onclick=()=>{$('#sp').hidden=false;$('#sq').focus()};$('#sclose').onclick=()=>{$('#sp').hidden=true};
 let st;$('#sq').oninput=e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value),200)};
