@@ -171,7 +171,7 @@ h3{font-size:17px;margin:20px 0 8px;color:var(--redd)}
 .sb .mt .zh{font-size:22px;font-weight:700;line-height:1.35}
 .sb .mt .py{font-size:15px;line-height:1.4}
 .mtr{border:2.5px solid var(--redd);border-radius:24px;background:var(--redbg);color:var(--ink)}
-.sb .mt .mtr .zh{color:var(--redd);font-size:28px;line-height:1.3;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}.mt .mtr{padding:12px 14px}.mt .mtr::after{top:auto;bottom:16px}.mtr>div:last-child{padding-right:28px}.sb .mt .vi{font-size:15px;line-height:1.4}
+.sb .mt .mtr .zh{color:var(--redd);font-size:26px;letter-spacing:0;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}.mt .mtr{padding:12px}.mt .mtr::after{top:auto;bottom:16px}.mtr>div:last-child{padding-right:28px}.sb .mt .vi{font-size:15px;line-height:1.4}
 .mtb{border:2px solid var(--c);border-radius:14px;background:var(--cbg);color:var(--ink)}
 
 .mth::after{content:'';position:absolute;right:15px;top:50%;width:9px;height:9px;margin-top:-7px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .3s}
@@ -645,7 +645,7 @@ function gtLesson(L,book){
 function mmRead(svg){const root={zh:[],py:[],vi:[]},br=[];
  for(const t of $$('text',svg)){const a=k=>t.getAttribute(k)||'',s=t.textContent.trim(),it=a('font-style')==='italic',b=br[br.length-1];
   if(!s)continue;
-  if(a('text-anchor')==='middle'){if(it)root.py.push(s);else if(+a('font-weight')>=700)root.zh.push(s);else if(!s.startsWith('≈'))root.vi.push(s)}
+  if(a('text-anchor')==='middle'){if(it)root.py.push(s);else if(+a('font-weight')>=700){/* svg tự ngắt dòng giữa câu: nối lại để chữ chạy hết bề ngang */const z=root.zh,k=z.length-1;if(k>=0&&!/[？！。?!]$/.test(z[k]))z[k]+=s;else z.push(s)}else if(!s.startsWith('≈'))root.vi.push(s)}
   else if(!it&&a('fill')==='#fff')br.push({zh:s,sub:'',items:[]});
   else if(!b)return null;
   else if(it&&a('fill')==='#fff')b.sub=s;
