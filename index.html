@@ -400,6 +400,33 @@ a.go2{text-decoration:none;color:#fff}
  .tpn,.src,.anst{font-size:21px}
  .teacher .tt,.jiyu .tt{font-size:28px}.tt span{font-size:20px}.sb .gt .pyc{font-size:20px}
 }
+/* đầu trang quyển sách; trên điện thoại thu gọn: thanh trên một hàng, tên quyển một dòng */
+.bkick{opacity:.9;margin-top:12px}.bhero h1{font-size:clamp(30px,5vw,44px)}.bfull{font-size:24px}
+@media(max-width:700px){
+ .top{padding:calc(env(safe-area-inset-top) + 8px) 0 8px}
+ .top .wrap{gap:6px;flex-wrap:nowrap}
+ .top .wrap:has(.vhint:not([hidden])){flex-wrap:wrap}
+ .brand{flex:none;font-size:clamp(13px,3.6vw,15.5px);letter-spacing:0;white-space:nowrap;padding:8px 0}.brand small{display:none}
+ select.voice{-webkit-appearance:none;appearance:none;flex:1 1 0;min-height:40px;border-radius:9px;padding:0 15px 0 7px;font-size:13px;text-overflow:ellipsis;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='12' fill='none' stroke='%231f2328' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 4.5L4 2l2.5 2.5M1.5 7.5L4 10l2.5-2.5'/%3E%3C/svg%3E") no-repeat right 5px center}
+ .bhero{padding:2px 0 14px}
+ .bhero .lhead{align-items:center;gap:14px}
+ .bhero .lhl{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+ .bhero .tbtn{min-height:40px;padding:0 12px;font-size:15px;margin-right:50%;white-space:nowrap}
+ .bhero .bkick{display:none}
+ .bhero h1{font-size:27px;margin-top:8px}.bhero .bfull{font-size:19px;line-height:1.3}
+ .bhero p{flex-basis:100%;margin:2px 0 0;font-size:14px;opacity:.92}
+ .nhero{padding:2px 0 14px}
+ .nhero .wrap{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}
+ .nhero .tbtn{justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
+ .nhero .bkick{margin:0;font-size:14px}.nhero .bkick::first-letter{text-transform:uppercase}.nhero .kx{display:none}
+ .nhero .tgrid{grid-column:1/-1;gap:4px;margin:8px 0 6px}
+ .nhero .tgrid span{width:38px;font-size:25px}.nhero .tgrid span.p{width:auto}
+ .nhero h1{grid-column:1/-1;font-size:19px;line-height:1.25;margin-bottom:6px}
+ .nhero .py{font-size:14px;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .nhero .go{justify-self:end;margin:0;min-height:42px;padding:0 13px;font-size:14px;white-space:nowrap}
+ .bhero .lic.cov{width:62px;margin-top:0}.bhero .lic.cov img{width:62px}
+}
 </style>
 </head>
 <body>
@@ -594,7 +621,7 @@ function home(){const k=store.get('known',{}),dn=store.get('done',{});const L0=I
   <div class="track" onclick="if(!event.target.closest('a'))location.hash='gt'"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<a class="bk2l" href="#gt-${b.key}" title="Mở ${b.full}"><img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><span>${b.name}</span></a>`).join('')}</div><a class="go2" href="#gt">Vào học →</a></div>
  </div></div>`;window.scrollTo(0,0)}
 function ncList(){const L0=INDEX[0];
- app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học nâng cao HSK4 · bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
+ app.innerHTML=`<div class="hero nhero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div class="bkick"><span class="kx">Tự học nâng cao HSK4 · </span>bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
  <div class="wrap"><h2 style="margin-top:28px">Tất cả bài nâng cao</h2><div class="list">${INDEX.map((l,i)=>`<button type="button" class="lc" data-open="nc:${l.id}"><span class="lci" aria-hidden="true">${l.ic||''}</span><div class="d">${l.date}${i===0?'<span class="new">Mới</span>':''}</div><div class="t">${l.title}</div><div class="lv">${l.vi}</div><div class="hint">${doneN(l.id)}/${l.n||9} mục đã xong</div></button>`).join('')}</div></div>`;
  bindOpen();window.scrollTo(0,0)}
 function gtList(){
@@ -602,7 +629,7 @@ function gtList(){
  <div class="wrap"><div class="books">${TB.books.map(b=>`<a class="book" href="#gt-${b.key}"><img src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><div class="bn">${b.name}</div><div class="zh bf">${b.full}</div><div class="hint">${b.lessons.length?b.lessons.length+' bài đã có trên web':'Sắp cập nhật'}</div><span class="go2">Mở quyển này →</span></a>`).join('')}</div></div>`;
  window.scrollTo(0,0)}
 function gtBook(b){
- app.innerHTML=`<div class="hero"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><div style="opacity:.9;margin-top:12px">Tự học Giáo trình HSK4</div><h1 style="font-size:clamp(30px,5vw,44px)">${b.name}</h1><div class="zh" style="font-size:24px">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
+ app.innerHTML=`<div class="hero bhero"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><div class="bkick">Tự học Giáo trình HSK4</div><h1>${b.name}</h1><div class="zh bfull">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
  <div class="wrap">${b.lessons.length?`<h2 style="margin-top:28px">Các bài trong ${b.name}</h2><div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci${l.ic?'':' book'}" aria-hidden="true">${l.ic||`<img src="assets/book-${b.key}.jpg" alt="">`}</span><div class="d">Lesson ${l.id} · ${b.name}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon" style="margin-top:28px">Chưa có bài nào của ${b.name}. Khi Linh gửi tài liệu quyển này, bài học sẽ xuất hiện ở đây.</div>`}</div>`;
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
