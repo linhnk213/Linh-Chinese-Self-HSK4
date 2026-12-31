@@ -416,6 +416,15 @@ a.go2{text-decoration:none;color:#fff}
  .bhero .bkick{display:none}
  .bhero h1{font-size:27px;margin-top:8px}.bhero .bfull{font-size:19px;line-height:1.3}
  .bhero p{flex-basis:100%;margin:2px 0 0;font-size:14px;opacity:.92}
+ .nhero{padding:2px 0 14px}
+ .nhero .wrap{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}
+ .nhero .tbtn{justify-self:start;min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}
+ .nhero .bkick{margin:0;font-size:14px}.nhero .bkick::first-letter{text-transform:uppercase}.nhero .kx{display:none}
+ .nhero .tgrid{grid-column:1/-1;gap:4px;margin:8px 0 6px}
+ .nhero .tgrid span{width:38px;font-size:25px}.nhero .tgrid span.p{width:auto}
+ .nhero h1{grid-column:1/-1;font-size:19px;line-height:1.25;margin-bottom:6px}
+ .nhero .py{font-size:14px;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .nhero .go{justify-self:end;margin:0;min-height:42px;padding:0 13px;font-size:14px;white-space:nowrap}
  .bhero .lic.cov{width:62px;margin-top:0}.bhero .lic.cov img{width:62px}
 }
 </style>
@@ -612,7 +621,7 @@ function home(){const k=store.get('known',{}),dn=store.get('done',{});const L0=I
   <div class="track" onclick="if(!event.target.closest('a'))location.hash='gt'"><div class="tk1">Phần 2</div><div class="tkt">Tự học Giáo trình HSK4</div><div class="tkz zh">新HSK教程 4</div><p>Học theo sách: thẻ từ, ví dụ, ngữ pháp và bài tập cho từng lesson.</p><div class="tkm">${TB.books.map(b=>`<b>${b.name}</b> ${b.lessons.length?b.lessons.length+' bài':'sắp cập nhật'}`).join(' · ')}</div><div class="tkv">${TB.books.map(b=>`<a class="bk2l" href="#gt-${b.key}" title="Mở ${b.full}"><img class="bk2" src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><span>${b.name}</span></a>`).join('')}</div><a class="go2" href="#gt">Vào học →</a></div>
  </div></div>`;window.scrollTo(0,0)}
 function ncList(){const L0=INDEX[0];
- app.innerHTML=`<div class="hero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div style="opacity:.9;margin-top:12px">Tự học nâng cao HSK4 · bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
+ app.innerHTML=`<div class="hero nhero"><div class="wrap"><button class="tbtn" type="button" onclick="location.hash='home'">← Trang chủ</button><div class="bkick"><span class="kx">Tự học nâng cao HSK4 · </span>bài mới nhất ${L0.date}</div><div class="tgrid" aria-label="${esc(L0.title)}">${[...L0.title].map(c=>/[一-鿿]/.test(c)?`<span>${c}</span>`:`<span class="p">${c}</span>`).join('')}</div><h1>${L0.vi}</h1><div class="py">${L0.py}</div><button class="go" type="button" data-open="nc:${L0.id}">Học bài này →</button></div></div>
  <div class="wrap"><h2 style="margin-top:28px">Tất cả bài nâng cao</h2><div class="list">${INDEX.map((l,i)=>`<button type="button" class="lc" data-open="nc:${l.id}"><span class="lci" aria-hidden="true">${l.ic||''}</span><div class="d">${l.date}${i===0?'<span class="new">Mới</span>':''}</div><div class="t">${l.title}</div><div class="lv">${l.vi}</div><div class="hint">${doneN(l.id)}/${l.n||9} mục đã xong</div></button>`).join('')}</div></div>`;
  bindOpen();window.scrollTo(0,0)}
 function gtList(){
