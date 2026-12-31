@@ -401,7 +401,7 @@ a.go2{text-decoration:none;color:#fff}
  .teacher .tt,.jiyu .tt{font-size:28px}.tt span{font-size:20px}.sb .gt .pyc{font-size:20px}
 }
 /* đầu trang quyển sách; trên điện thoại thu gọn: thanh trên một hàng, tên quyển một dòng */
-.hk{opacity:.9}.bkick{opacity:.9;margin-top:12px}.bhero h1{font-size:clamp(30px,5vw,44px)}.bfull{font-size:24px}
+.bnav{display:flex;gap:8px}.bnav svg{vertical-align:-2px}.hk{opacity:.9}.bkick{opacity:.9;margin-top:12px}.bhero h1{font-size:clamp(30px,5vw,44px)}.bfull{font-size:24px}
 @media(max-width:700px){
  .top{padding:calc(env(safe-area-inset-top) + 8px) 0 8px}
  .top .wrap{gap:6px;flex-wrap:nowrap}
@@ -412,7 +412,7 @@ a.go2{text-decoration:none;color:#fff}
  .bhero{padding:2px 0 14px}
  .bhero .lhead{align-items:center;gap:14px}
  .bhero .lhl{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
- .bhero .tbtn{min-height:40px;padding:0 12px;font-size:15px;margin-right:50%;white-space:nowrap}
+ .bhero .tbtn{min-height:40px;padding:0 12px;font-size:15px;white-space:nowrap}.bhero .bnav{flex-basis:100%}
  .bhero .bkick{display:none}
  .bhero h1{font-size:27px;margin-top:8px}.bhero .bfull{font-size:19px;line-height:1.3}
  .bhero p{flex-basis:100%;margin:2px 0 0;font-size:14px;opacity:.92}
@@ -636,7 +636,7 @@ function gtList(){
  <div class="wrap"><div class="books">${TB.books.map(b=>`<a class="book" href="#gt-${b.key}"><img src="assets/book-${b.key}.jpg" alt="Bìa ${b.full}"><div class="bn">${b.name}</div><div class="zh bf">${b.full}</div><div class="hint">${b.lessons.length?b.lessons.length+' bài đã có trên web':'Sắp cập nhật'}</div><span class="go2">Mở quyển này →</span></a>`).join('')}</div></div>`;
  window.scrollTo(0,0)}
 function gtBook(b){
- app.innerHTML=`<div class="hero bhero"><div class="wrap lhead"><div class="lhl"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><div class="bkick">Tự học Giáo trình HSK4</div><h1>${b.name}</h1><div class="zh bfull">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
+ app.innerHTML=`<div class="hero bhero"><div class="wrap lhead"><div class="lhl"><div class="bnav"><button class="tbtn" type="button" onclick="location.hash='gt'">← Chọn quyển</button><button class="tbtn" type="button" onclick="location.hash='home'"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></svg> Trang chủ</button></div><div class="bkick">Tự học Giáo trình HSK4</div><h1>${b.name}</h1><div class="zh bfull">${b.full}</div><p>${b.lessons.length?b.lessons.length+' bài đã có trên web':'Quyển này sẽ được cập nhật khi có tài liệu.'}</p></div><div class="lic cov" aria-hidden="true"><img src="assets/book-${b.key}.jpg" alt=""></div></div></div>
  <div class="wrap">${b.lessons.length?`<h2 style="margin-top:28px">Các bài trong ${b.name}</h2><div class="list">${b.lessons.map(l=>`<button type="button" class="lc" data-open="gt:${b.key}-${l.id}"><span class="lci${l.ic?'':' book'}" aria-hidden="true">${l.ic||`<img src="assets/book-${b.key}.jpg" alt="">`}</span><div class="d">Lesson ${l.id} · ${b.name}</div><div class="t">${l.zh}</div><div class="lv">${l.vi}</div><div class="hint">${doneN('gt-'+b.key+'-'+l.id)}/${l.n} mục đã xong</div></button>`).join('')}</div>`:`<div class="soon" style="margin-top:28px">Chưa có bài nào của ${b.name}. Khi Linh gửi tài liệu quyển này, bài học sẽ xuất hiện ở đây.</div>`}</div>`;
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
