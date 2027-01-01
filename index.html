@@ -295,11 +295,17 @@ td.n{color:var(--mute);width:24px}
 .form{background:var(--redbg);border-radius:10px;padding:8px 12px;margin:8px 0;font-weight:600}
 .tips{margin:8px 0;padding-left:20px}.tips li{margin:3px 0}
 .bk{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px}
-.bank{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;padding:10px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
-.bank span{border:1.5px solid var(--py);border-radius:8px;padding:2px 10px;font-size:18px}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .opt{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:4px 12px;text-align:left}
 .opt.ok{border-color:var(--jade);background:var(--jadebg)}.opt.no{border-color:var(--red);background:var(--redbg)}
+/* 选词填空: chọn từ rồi chấm cả nhóm */
+.fill .opts{gap:7px}.fill .opt{min-height:40px;padding:2px 10px}.sb .fill .opt .zh{font-size:22px;line-height:1.4}
+.fill .opt.used{opacity:.45}.fill .opt.sel{border-color:var(--py);background:var(--paper);box-shadow:inset 0 0 0 1px var(--py)}
+.fill.done .opt{opacity:1;cursor:default}.fill .opt.ok{border-color:var(--jade);background:var(--jadebg);box-shadow:none}.fill .opt.no{border-color:var(--red);background:var(--redbg);box-shadow:none}
+.fill:not(.done) .show{display:none}
+.blk.on{text-decoration:none;border-bottom:2px solid var(--py);padding:0 6px;color:var(--py)}.blk.ok{color:var(--jade);border-color:var(--jade)}.blk.no{background:none;color:var(--red);border-color:var(--red)}
+.fmk{font-weight:700;margin:4px 0 6px}.fmk.ok{color:var(--jade)}.fmk.no{background:none;color:var(--red)}.fsc{color:var(--jade);margin-left:8px;white-space:nowrap}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 26px}.fbar [hidden]{display:none}
 .pass{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 16px;margin:12px 0}
 .pass p{text-indent:2em;margin:6px 0}
 .ordl div{margin:4px 0}
@@ -318,7 +324,7 @@ td.n{color:var(--mute);width:24px}
  .hanzi-only{font-size:25px}
  .tt,.teacher .tt,.jiyu .tt{font-size:21px}
  .zhc{font-size:23px}.zhp{font-size:24px}
- table.voc,table.hskk,.tbl{font-size:17px}table.match td:first-child,.box,.bank span{font-size:22px}
+ table.voc,table.hskk,.tbl{font-size:17px}table.match td:first-child,.box{font-size:22px}
  .btt{font-size:18px}.tpn{font-size:16px}.src{font-size:17px}
  .note{font-size:16.5px}
  .cw{font-size:30px}
@@ -363,7 +369,7 @@ select.zf{max-width:150px}
  .gt{font-size:22px}.ph .hz{font-size:23px}.big{font-size:34px}
  .reading{font-size:22px}.hanzi-only{font-size:22px}.pyblock{font-size:16.5px}
  .zhc{font-size:20px}.zhp{font-size:21px}
- table.match td:first-child,.box,.bank span{font-size:20px}
+ table.match td:first-child,.box{font-size:20px}
  .intro,.note{font-size:16px}
  .tabs a{font-size:15px}
 }
@@ -676,7 +682,8 @@ function gtLesson(L,book){
  let n=0;const L4='ABCDEF';
  const mc=(it,k)=>`<div class="q"><div class="zh">${k}. ${it.q}</div><div class="opts" data-a="${it.a}">${it.o.map((o,j)=>`<button type="button" class="opt" data-j="${j}"><b>${L4[j]}</b> <span class="zh">${o}</span></button>`).join('')}</div>${ansBox([[L4[it.a]+'　'+it.ans[0],it.ans[1],it.ans[2]]],it.why)}</div>`;
  const P=L.practice.map((p,pi)=>{let b='';
-  if(p.type==='fill')b=p.groups.map(g=>`<div class="bank">${g.opts.map((o,j)=>`<span class="zh">${L4[j]} ${o}</span>`).join('')}</div>`+g.items.map(it=>{n++;return `<div class="q"><div class="zh" style="white-space:pre-line">${n}. ${it.q.replace('____','<u>　　　　</u>')}</div>${ansBox([it.ans],`<b>${L4[g.opts.indexOf(it.a)]} ${it.a}</b> — ${it.why}`)}</div>`}).join('')).join('');
+  if(p.type==='fill')b=p.groups.map((g,gi)=>{const a=n+1,qs=g.items.map(it=>{n++;const k=g.opts.indexOf(it.a);return `<div class="q"><div class="zh" style="white-space:pre-line">${n}. ${it.q.replace('____','<u class="blk">　　　　</u>')}</div><div class="opts" data-a="${k}">${g.opts.map((o,j)=>`<button type="button" class="opt" data-j="${j}" aria-pressed="false"><b>${L4[j]}</b> <span class="zh">${o}</span></button>`).join('')}</div><div class="fmk" hidden></div>${ansBox([it.ans],`<b>${L4[k]} ${it.a}</b> — ${it.why}`)}</div>`}).join('');
+   return `<div class="fill"><h3>Nhóm ${gi+1} · Câu ${a}–${n}<span class="fsc"></span></h3>${qs}<div class="fbar"><button type="button" class="pill solid fchk">Kiểm tra đáp án</button><button type="button" class="pill fre" hidden>Làm lại</button><span class="score" role="status"></span></div></div>`}).join('');
   if(p.type==='order')b=p.items.map((it,j)=>`<div class="q"><div class="ordl">${Object.entries(it.o).map(([k,v])=>`<div><b>${k}</b> <span class="zh">${v}</span></div>`).join('')}</div>${ansBox([it.ans],`<b>${it.a.split('').join(' → ')}</b>${it.why?' — '+it.why:''}`)}</div>`).join('');
   if(p.type==='mc')b=p.items.map((it,j)=>`<div class="pass"><p class="zh">${it.pass}</p></div>`+mc(it,j+1)).join('');
   if(p.type==='long')b=`<div class="pass"><h3 class="zh" style="text-align:center">${p.head}</h3>${p.pass.map(x=>`<p class="zh">${x}</p>`).join('')}</div><h3>Chọn đáp án đúng</h3>${p.items.map((it,j)=>mc(it,j+1)).join('')}<h3>判断对错 — Đúng (对) hay sai (错)?</h3>${p.tf.map((it,j)=>`<div class="q"><div class="zh">${p.items.length+j+1}. ${it.q}</div><div class="opts" data-tf="${it.a}"><button type="button" class="opt" data-v="true">对</button><button type="button" class="opt" data-v="false">错</button></div>${ansBox([it.ans],`<b>${it.a?'对 (đúng)':'错 (sai)'}</b>`)}</div>`).join('')}`;
@@ -769,6 +776,7 @@ function onClick(ev){const t=ev.target;
  const cl=t.closest('[data-cls]');if(cl){const s=cl.closest('section');const c=!s.classList.contains('closed');setClosed(s,c);if(c&&cl.matches('.cls2,.pcl')){NAVLOCK=Date.now()+150;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-offTop()})}return}
  const db=t.closest('.done-btn');if(db){const all=store.get('done',{});const id=CUR.__id;const d=new Set(all[id]||[]);const c=db.dataset.sec;if(d.has(c))d.delete(c);else d.add(c);all[id]=[...d];store.set('done',all);db.classList.toggle('on',d.has(c));db.textContent=d.has(c)?'Đã học xong mục này ✓':'Đánh dấu đã học xong mục này';markTabs();return}
  const five=t.closest('[data-five]');if(five){const sp=five.nextElementSibling;let n=5;clearInterval(five._t);sp.textContent=n;const box=five.parentElement;box.querySelector('.ans').hidden=true;five._t=setInterval(()=>{n--;sp.textContent=n>0?n:'';if(n<=0){clearInterval(five._t);box.querySelector('.ans').hidden=false;box.querySelector('.show').textContent='Ẩn đáp án'}},1000);return}
+ const fl2=t.closest('.fill');if(fl2){const o=t.closest('.opt');if(o){fillPick(fl2,o);return}if(t.closest('.fchk')){fillCheck(fl2);return}if(t.closest('.fre')){fillReset(fl2);return}}
  const op=t.closest('.opt');if(op){const box=op.parentElement;const tf=box.dataset.tf!==undefined;const ok=tf?op.dataset.v===box.dataset.tf:+op.dataset.j===+box.dataset.a;
   $$('.opt',box).forEach(o=>o.classList.remove('ok','no'));op.classList.add(ok?'ok':'no');if(!ok){const r=tf?$(`[data-v="${box.dataset.tf}"]`,box):$(`[data-j="${box.dataset.a}"]`,box);if(r)r.classList.add('ok')}
   const q=box.closest('.q');const a=$('.ans',q),s=$('.show',q);if(a){a.hidden=false;s.textContent='Ẩn đáp án'}return}
@@ -779,6 +787,25 @@ function onClick(ev){const t=ev.target;
  const ck=t.closest('.chk');if(ck){check(ck.closest('.bt'));return}
 }
 const norm=s=>s.replace(/[\s，。、！？,.!?“”"：:；;]/g,'');
+/* 选词填空: chọn từ cho từng câu (chạm lại để bỏ), xong cả nhóm mới chấm một lượt */
+const BLANK='　　　　';
+function fillPick(f,o){if(f.classList.contains('done'))return;const q=o.closest('.q'),on=!o.classList.contains('sel');
+ $$('.opt',q).forEach(x=>{const s=x===o&&on;x.classList.toggle('sel',s);x.setAttribute('aria-pressed',s)});
+ const u=$('.blk',q);u.textContent=on?$('.zh',o).textContent:BLANK;u.classList.toggle('on',on);
+ /* từ đã dùng ở câu khác thì mờ đi, vẫn chọn lại được */
+ const used=$$('.opt.sel',f);$$('.opt',f).forEach(x=>x.classList.toggle('used',used.some(s=>s!==x&&s.dataset.j===x.dataset.j)));
+ $('.score',f).textContent=`Đã chọn ${used.length}/${$$('.q',f).length} câu`}
+function setAns(q,open){$('.ans',q).hidden=!open;$('.show',q).textContent=open?'Ẩn đáp án':'Xem đáp án'}
+function fillTop(el){const y=el.getBoundingClientRect().top-offTop()-8;if(y<0){NAVLOCK=Date.now()+150;window.scrollBy({top:y,behavior:'instant'})}}
+function fillCheck(f){let ok=0;const qs=$$('.q',f);f.classList.add('done');
+ qs.forEach(q=>{const s=$('.opt.sel',q),a=$(`.opt[data-j="${$('.opts',q).dataset.a}"]`,q),good=s===a,m=$('.fmk',q),u=$('.blk',q);if(good)ok++;
+  a.classList.add('ok');if(s&&!good)s.classList.add('no');if(s)u.classList.add(good?'ok':'no');
+  m.hidden=false;m.className='fmk '+(good?'ok':'no');m.textContent=good?'✓ Đúng':(s?'✗ Sai':'Chưa chọn')+` · Đáp án: ${$('b',a).textContent} ${$('.zh',a).textContent}`;
+  setAns(q,!good)});
+ $('.score',f).textContent=$('.fsc',f).textContent=`Đúng ${ok}/${qs.length}`;$('.fchk',f).hidden=true;$('.fre',f).hidden=false;fillTop(f)}
+function fillReset(f){f.classList.remove('done');$$('.opt',f).forEach(x=>{x.classList.remove('sel','ok','no','used');x.setAttribute('aria-pressed',false)});
+ $$('.q',f).forEach(q=>{const u=$('.blk',q);u.textContent=BLANK;u.className='blk';$('.fmk',q).hidden=true;setAns(q,false)});
+ $('.score',f).textContent=$('.fsc',f).textContent='';$('.fchk',f).hidden=false;$('.fre',f).hidden=true;fillTop(f)}
 function check(bt){let ok=0,n=0;
  $$('.it',bt).forEach(it=>{n++;let good=false,ans=false;
   const sel=$('select',it);
@@ -811,7 +838,7 @@ function speak(text,btn){if(!('speechSynthesis' in window))return;if(TTS.cur===b
  speechSynthesis.cancel();if(TTS.cur)TTS.cur.classList.remove('on');const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=.85*TTS.speed;if(TTS.voice)u.voice=TTS.voice;
  u.onend=u.onerror=()=>{btn.classList.remove('on');if(TTS.cur===btn)TTS.cur=null};TTS.cur=btn;btn.classList.add('on');speechSynthesis.speak(u)}
 function addSpeakers(root){const S='.zh,.zhc,.zhp,.cw,.big,.reading p,.hanzi-only';
- $$(S,root).filter(e=>!e.parentElement.closest(S)&&/[一-鿿]/.test(e.textContent)&&!e.closest('.it,.ff,.btt,h1,h2,h3,.opt,.bank,.tabs,.tips,.form,.zi')&&!e.classList.contains('zi')).forEach(el=>{
+ $$(S,root).filter(e=>!e.parentElement.closest(S)&&/[一-鿿]/.test(e.textContent)&&!e.closest('.it,.ff,.btt,h1,h2,h3,.opt,.tabs,.tips,.form,.zi')&&!e.classList.contains('zi')).forEach(el=>{
   if(el.classList.contains('cw')&&!el.closest('.fb'))return;
   const b=document.createElement('button');b.type='button';b.className='spk';b.setAttribute('aria-label','Nghe đọc');b.innerHTML=SPK;
   b.addEventListener('click',ev=>{ev.stopPropagation();const c=el.cloneNode(true);$$('.spk,mark',c).forEach(x=>x.replaceWith(x.textContent||''));speak(c.textContent.replace(/[_＿]{2,}/g,'，').replace(/\s+/g,''),b)});el.appendChild(b)})}

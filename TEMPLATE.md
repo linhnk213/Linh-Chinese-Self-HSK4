@@ -85,7 +85,7 @@ texts    : [{n, zh, vi}]                         # các bài khoá 1–4
 words    : [{h (chữ), p (pinyin), t (từ loại), v (nghĩa), x (bài khoá số), ex:[[zh,py,vi]×3], n? (ghi chú)}]
 grammar  : [{k (cấu trúc), py, vi, form, ex1 (giải thích), ex:[[zh,py,vi]], tips:[…], book?:[[câu SGK, py, vi]]}]
 practice : [{type, title "Phần N · 中文 — tiếng Việt", ins, …}]
-   fill  : groups:[{opts:[6 từ], items:[{q (có ____), a, ans:[zh,py,vi], why}]}]
+   fill  : groups:[{opts:[6 từ], items:[{q (có ____), a, ans:[zh,py,vi], why}]}]   # mỗi câu có đủ 6 nút chọn; “Kiểm tra đáp án” chấm cả nhóm (a phải trùng một từ trong opts)
    order : items:[{o:{A,B,C}, a:"BCA", ans:[zh,py,vi], why}]
    mc    : items:[{pass, q, o:[4], a:<chỉ số>, ans:[zh,py,vi], why}]
    long  : head, pass:[đoạn], items:[mc…], tf:[{q, a:true|false, ans:[zh,py,vi]}]
