@@ -302,7 +302,7 @@ td.n{color:var(--mute);width:24px}
 .fill .opts{gap:7px}.fill .opt{min-height:40px;padding:2px 10px}.sb .fill .opt .zh{line-height:1.4}.sb .fill .opt b{font-size:.8em}.sb .fill .opt{font-size:var(--qz)}
 .fill .opt.used{opacity:.45}.fill .opt.sel{border-color:var(--py);background:var(--paper);box-shadow:inset 0 0 0 1px var(--py)}
 .fill.done .opt{opacity:1;cursor:default}.fill .opt.ok{border-color:var(--jade);background:var(--jadebg);box-shadow:none}.fill .opt.no{border-color:var(--red);background:var(--redbg);box-shadow:none}
-.fill:not(.done) .show{display:none}
+.fill:not(.done) .q:not(.keep) .show{display:none}.fill .q.keep .opt{opacity:1;cursor:default}
 .blk{display:inline-block;white-space:pre;line-height:1.25}.blk.on{text-decoration:none;border-bottom:2px solid var(--py);padding:0 6px;color:var(--py)}.blk.ok{color:var(--jade);border-color:var(--jade)}.blk.no{background:none;color:var(--red);border-color:var(--red)}
 .fmk{font-weight:700;margin:4px 0 6px}.fmk.ok{color:var(--jade)}.fmk.no{background:none;color:var(--red)}.fsc{color:var(--jade);margin-left:8px;white-space:nowrap}
 .fmk.cmp,.mark.cmp{color:var(--py)}.fill>.fsc{font-weight:700;margin:0;font-size:1.1em}
@@ -834,7 +834,7 @@ const BLANK='　　　　',same=(v,a)=>a.split('|').some(x=>norm(x)===norm(v));
 function fillVal(q){const t=q.dataset.t;return t==='pick'?($('.opt.sel',q)||{dataset:{j:''}}).dataset.j:t==='ord'?(q._v||[]).join(''):t==='sort'?$('.built',q).textContent:$('.wr',q).value.trim()}
 function fillCount(f){const qs=$$('.q',f);$('.score',f).textContent=`Đã làm ${qs.filter(q=>q.dataset.t==='ord'?(q._v||[]).length===$$('.opt',q).length:fillVal(q)).length}/${qs.length} câu`}
 function fillClick(f,t){if(t.closest('.fchk')){fillCheck(f);return true}if(t.closest('.fre')){fillReset(f);return true}
- const o=t.closest('.opt'),k=t.closest('.tk'),b=t.closest('.built');if(!o&&!k&&!b)return false;if(f.classList.contains('done'))return true;
+ const o=t.closest('.opt'),k=t.closest('.tk'),b=t.closest('.built');if(!o&&!k&&!b)return false;if(f.classList.contains('done')||t.closest('.q.keep'))return true;
  if(o)o.closest('.q').dataset.t==='ord'?ordPick(o):fillPick(f,o);
  else if(k){const s=document.createElement('span');s.textContent=k.textContent;$('.built',k.closest('.q')).append(s);k.disabled=true}
  else{b.textContent='';$$('.tk',b.closest('.q')).forEach(x=>x.disabled=false)}
@@ -843,25 +843,31 @@ function ordPick(o){const q=o.closest('.q'),v=q._v=q._v||[],i=v.indexOf(o.datase
 function ordShow(q){$$('.opt',q).forEach(x=>{const i=(q._v||[]).indexOf(x.dataset.j);x.classList.toggle('sel',i>=0);x.setAttribute('aria-pressed',i>=0);$('.on0',x).textContent=i<0?'':i+1})}
 function fillPick(f,o){const q=o.closest('.q'),on=!o.classList.contains('sel');
  $$('.opt',q).forEach(x=>{const s=x===o&&on;x.classList.toggle('sel',s);x.setAttribute('aria-pressed',s)});
- const u=$('.blk',q);if(!u)return;u.textContent=on?$('.zh',o).textContent:BLANK;u.classList.toggle('on',on);
- /* 选词填空: từ đã dùng ở câu khác thì mờ đi, vẫn chọn lại được */
- const used=$$('.opt.sel',f);$$('.opt',f).forEach(x=>x.classList.toggle('used',used.some(s=>s!==x&&s.dataset.j===x.dataset.j)))}
+ const u=$('.blk',q);if(!u)return;u.textContent=on?$('.zh',o).textContent:BLANK;u.classList.toggle('on',on);fillUsed(f)}
+/* 选词填空: từ đã dùng ở câu khác thì mờ đi, vẫn chọn lại được */
+function fillUsed(f){if(!$('.blk',f))return;const used=$$('.opt.sel',f);$$('.opt',f).forEach(x=>x.classList.toggle('used',used.some(s=>s!==x&&s.dataset.j===x.dataset.j)))}
 function setAns(q,open){$('.ans',q).hidden=!open;$('.show',q).textContent=open?'Ẩn đáp án':'Xem đáp án'}
 function fillTop(el){const y=el.getBoundingClientRect().top-offTop()-8;if(y<0){NAVLOCK=Date.now()+150;window.scrollBy({top:y,behavior:'instant'})}}
-function fillCheck(f){let ok=0;const qs=$$('.q',f);f.classList.add('done');
- qs.forEach(q=>{const t=q.dataset.t,a=q.dataset.a,v=fillVal(q),good=!!v&&same(v,a),m=$('.fmk',q);let key='',cls=good?'ok':'no',bad='✗ Sai';if(good)ok++;
+/* chấm một câu, trả về đúng hay không */
+function fillMark(q){const t=q.dataset.t,a=q.dataset.a,v=fillVal(q),good=!!v&&same(v,a),m=$('.fmk',q);let key='',cls=good?'ok':'no',bad='✗ Sai';
   if(t==='pick'){const r=$(`.opt[data-j="${a}"]`,q),s=$('.opt.sel',q),u=$('.blk',q);key=($('b',r)?$('b',r).textContent+' ':'')+$('.zh',r).textContent;r.classList.add('ok');if(s&&!good)s.classList.add('no');if(s&&u)u.classList.add(cls)}
   else if(t==='ord'){key=a.split('|')[0].split('').join(' → ');if(v)bad=`✗ Sai (bạn xếp ${v.split('').join(' → ')})`;const g=good?v:a.split('|')[0];$$('.opt',q).forEach(x=>{const i=(q._v||[]).indexOf(x.dataset.j);if(i>=0)x.classList.add(g[i]===x.dataset.j?'ok':'no')})}
   else if(t==='sort'){key=a.split('|')[0];if(v)$('.built',q).classList.add(cls)}
   else{$('.wr',q).readOnly=true;if(v)$('.wr',q).classList.add(good?'ok':'cmp');if(v&&!good){cls='cmp';bad='≈ Khác câu mẫu, bạn so lại với đáp án bên dưới'}}
   m.hidden=false;m.className='fmk '+cls;m.textContent=good?'✓ Đúng':(v?bad:'Chưa làm')+(key?' · Đáp án: '+key:'');
-  setAns(q,!good)});
+  setAns(q,!good);return good}
+function fillCheck(f){const qs=$$('.q',f);f.classList.add('done');qs.forEach(q=>q.classList.remove('keep'));const ok=qs.filter(fillMark).length,bad=qs.length-ok;
  const tx=qs.some(q=>q.dataset.t==='text');
- $('.score',f).textContent=$('.fsc',f).textContent=`${tx?'Khớp đáp án':'Đúng'} ${ok}/${qs.length}`;$('.fchk',f).hidden=true;$('.fre',f).hidden=false;fillTop(f)}
-function fillReset(f){f.classList.remove('done');$$('.opt',f).forEach(x=>{x.classList.remove('sel','ok','no','used');x.setAttribute('aria-pressed',false)});
- $$('.q',f).forEach(q=>{const u=$('.blk',q),b=$('.built',q),w=$('.wr',q);if(u){u.textContent=BLANK;u.className='blk'}if(b){b.textContent='';b.className='built';$$('.tk',q).forEach(x=>x.disabled=false)}if(w){w.value='';w.readOnly=false;w.className='wr'}
+ $('.score',f).textContent=$('.fsc',f).textContent=`${tx?'Khớp đáp án':'Đúng'} ${ok}/${qs.length}`;$('.fchk',f).hidden=true;$('.fre',f).hidden=false;$('.fre',f).textContent=bad&&ok?`Làm lại ${bad} câu ${tx?'chưa khớp':'sai'}`:'Làm lại từ đầu';fillTop(f)}
+/* Làm lại: câu đúng giữ nguyên và khoá (.keep), chỉ xoá câu sai / chưa làm; đúng hết thì làm lại cả phần.
+   Câu tự viết khác mẫu thì giữ chữ để sửa tiếp */
+function fillReset(f){const qs=$$('.q',f),good=qs.filter(q=>same(fillVal(q),q.dataset.a)&&fillVal(q)),all=good.length===qs.length;f.classList.remove('done');
+ qs.forEach(q=>{if(!all&&good.includes(q)){q.classList.add('keep');setAns(q,false);return}
+  $$('.opt',q).forEach(x=>{x.classList.remove('sel','ok','no','used');x.setAttribute('aria-pressed',false)});
+  const u=$('.blk',q),b=$('.built',q),w=$('.wr',q);if(u){u.textContent=BLANK;u.className='blk'}if(b){b.textContent='';b.className='built';$$('.tk',q).forEach(x=>x.disabled=false)}if(w){if(all)w.value='';w.readOnly=false;w.className='wr'}
   if(q.dataset.t==='ord'){q._v=[];ordShow(q)}$('.fmk',q).hidden=true;setAns(q,false)});
- $('.score',f).textContent=$('.fsc',f).textContent='';$('.fchk',f).hidden=false;$('.fre',f).hidden=true;fillTop(f)}
+ fillUsed(f);$('.fsc',f).textContent='';if(all)$('.score',f).textContent='';else fillCount(f);$('.fchk',f).hidden=false;$('.fre',f).hidden=true;
+ fillTop(all?f:qs.find(q=>!q.classList.contains('keep')))}
 document.addEventListener('input',e=>{const f=e.target.matches('.fill .wr')&&e.target.closest('.fill');if(f)fillCount(f)});
 function check(bt){let ok=0,n=0,txt=false;
  $$('.it',bt).forEach(it=>{n++;let good=false,ans=false;
@@ -955,7 +961,7 @@ function posSave(){clearTimeout(pt);if(!SCR||HOLD)return;const o={y:Math.max(0,M
   o.gr=idx('.gram',e=>e.classList.contains('on'));o.wc=idx('.wchip',e=>e.classList.contains('on'));o.mm=idx('.mth',e=>e.getAttribute('aria-expanded')==='true');
   o.tx=vals('[data-txsel]',e=>e.value);o.tg=['pyb','trb'].filter(i=>{const b=document.getElementById(i);return b&&b.hidden});
   o.an=idx('.ans',e=>!e.hidden);o.oa=$('#openall').checked;o.fc=idx('.fc',e=>e.classList.contains('on'));
-  o.fi=$$('.fill',app).map(f=>({ok:f.classList.contains('done'),q:$$('.q',f).map(q=>q.dataset.t==='sort'?[...$('.built',q).children].map(x=>x.textContent):fillVal(q))}));
+  o.fi=$$('.fill',app).map(f=>({ok:f.classList.contains('done'),k:$$('.q',f).map((q,i)=>q.classList.contains('keep')?i:-1).filter(i=>i>=0),q:$$('.q',f).map(q=>q.dataset.t==='sort'?[...$('.built',q).children].map(x=>x.textContent):fillVal(q))}));
   o.wr=vals('.it .wr',e=>e.value);o.wk=vals('.it .wr,.it .mark',has('ok','cmp'));o.ch=vals('.ch',has('sel','ok','bad'));o.it=vals('.it',has('ok','bad'));o.se=vals('.it select',e=>e.value);
   o.tk=idx('.it .tk',e=>e.disabled);o.bu=vals('.it .built',e=>e.textContent);o.mk=vals('.it .mark,.score',e=>e.textContent);
   if(D&&!$('#deck').hidden&&D.i<D.arr.length)o.dk={s:D.set,w:D.arr.map(c=>c.w),i:D.i,on:!!$('#dkcard .fc.on')}}
@@ -994,7 +1000,7 @@ function fillPut(f,s){let any=false;$$('.q',f).forEach((q,i)=>{const t=q.dataset
   else if(t==='ord'){q._v=[...v];ordShow(q)}
   else if(t==='sort')v.forEach(w=>{const k=$$('.tk',q).find(x=>!x.disabled&&x.textContent===w);if(k)fillClick(f,k)})
   else $('.wr',q).value=v});
- if(s.ok)fillCheck(f);else if(any)fillCount(f)}
+ if(s.ok)fillCheck(f);else if(any){$$('.q',f).forEach((q,i)=>{if((s.k||[]).includes(i)&&fillMark(q))q.classList.add('keep')});fillCount(f)}}
 function showPane(id){const p=document.getElementById(id);if(!p||!p.hidden)return;const sb=p.parentElement;
  $$(':scope>.pane',sb).forEach(x=>{x.hidden=x!==p});$$('[data-pane]',sb).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===id))}
 function openGram(g){g.classList.add('on');$('.gth',g).setAttribute('aria-expanded','true');$('.gb',g).hidden=false}

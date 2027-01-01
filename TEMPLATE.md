@@ -93,7 +93,7 @@ practice : [{type, title "Phần N · 中文 — tiếng Việt", ins, …}]
    book  : items:[[số câu, zh, py, vi]]      # đáp án SGK
 ```
 
-Mọi phần bài tập đều phải làm được và chấm được: làm hết các câu rồi bấm “Kiểm tra đáp án” (Linh yêu cầu).
+Mọi phần bài tập đều phải làm được và chấm được: làm hết các câu rồi bấm “Kiểm tra đáp án”; “Làm lại” chỉ làm lại câu sai, câu đúng giữ nguyên (Linh yêu cầu).
 
 Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 Ngữ pháp · P1…Pn bài tập.
 
