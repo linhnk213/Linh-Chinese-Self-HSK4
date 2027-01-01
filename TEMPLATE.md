@@ -60,7 +60,7 @@ ex       : bài tập B9, mỗi bài {type, title, box, qs, ans:[[zh,py,vi]], �
            type "choice" : choices[[…]], key[] (chuỗi đáp án)    — bấm nút
            type "order"  : tokens[[mảnh…]]                       — ghép câu, so với ans
            type "match"  : pairs[[hán, chữ cái, nghĩa]], key[]   — nối nghĩa
-           type "reveal" : chỉ qs + ans (tự làm rồi xem đáp án)
+           type "reveal" : chỉ qs + ans, mỗi câu có ô tự viết để so với đáp án mẫu (nhiều đáp án cách nhau bằng “ / ”)
 jiyu     : HTML lời nhắn cuối bài
 warnA1…warnA4 : HTML khối .warn (lỗi hay gặp)
 ```
@@ -85,13 +85,15 @@ texts    : [{n, zh, vi}]                         # các bài khoá 1–4
 words    : [{h (chữ), p (pinyin), t (từ loại), v (nghĩa), x (bài khoá số), ex:[[zh,py,vi]×3], n? (ghi chú)}]
 grammar  : [{k (cấu trúc), py, vi, form, ex1 (giải thích), ex:[[zh,py,vi]], tips:[…], book?:[[câu SGK, py, vi]]}]
 practice : [{type, title "Phần N · 中文 — tiếng Việt", ins, …}]
-   fill  : groups:[{opts:[6 từ], items:[{q (có ____), a, ans:[zh,py,vi], why}]}]   # mỗi câu có đủ 6 nút chọn; “Kiểm tra đáp án” chấm cả nhóm (a phải trùng một từ trong opts)
-   order : items:[{o:{A,B,C}, a:"BCA", ans:[zh,py,vi], why}]
+   fill  : groups:[{opts:[6 từ], items:[{q (có ____), a, ans:[zh,py,vi], why}]}]   # a phải trùng một từ trong opts
+   order : items:[{o:{A,B,C}, a:"BCA", alt?:["CBA"], ans:[zh,py,vi], why}]   # alt = thứ tự khác cũng đúng
    mc    : items:[{pass, q, o:[4], a:<chỉ số>, ans:[zh,py,vi], why}]
    long  : head, pass:[đoạn], items:[mc…], tf:[{q, a:true|false, ans:[zh,py,vi]}]
-   write : items:[{q, ans:[zh,py,vi]}]
+   write : items:[{q, ans:[zh,py,vi], alt?:[câu khác cũng đúng]}]   # q bắt đầu bằng “连词成句: a / b / c” → ghép từ; còn lại → ô tự viết
    book  : items:[[số câu, zh, py, vi]]      # đáp án SGK
 ```
+
+Mọi phần bài tập đều phải làm được và chấm được: làm hết các câu rồi bấm “Kiểm tra đáp án” (Linh yêu cầu).
 
 Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 Ngữ pháp · P1…Pn bài tập.
 
