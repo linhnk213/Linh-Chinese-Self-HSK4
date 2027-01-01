@@ -109,6 +109,7 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
 - Máy tính ≥1000px: mục lục dọc dính bên trái; điện thoại: thanh mục ngang.
 - Ngữ pháp: mỗi `<div class="gram">` có `<div class="gt">` ở đầu tự thu gọn còn đề mục; chạm mới mở, mỗi lần một điểm (foldGram).
 - Mỗi mục có nút Đóng ✕ / Mở ▾, "Đóng mục này ↑", "Đánh dấu đã học xong" (lưu localStorage).
+- Web tự nhớ chỗ đang học (localStorage `lcs:last`, `lcs:pos`): mở lại trang là về đúng chỗ, kể cả phần đang mở và bài làm dở. Bài mới không cần làm gì thêm.
 - Nút về đầu trang (trái dưới), tìm kiếm không dấu (phải dưới), loa đọc bằng speechSynthesis —
   ưu tiên giọng Natural/Online (Edge: 晓晓 Xiaoxiao); không gắn loa trong .tips, .form, .zi.
 
