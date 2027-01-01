@@ -115,6 +115,7 @@ Trang lesson tự sinh mục: T1 Thẻ từ · T2 Từ vựng & ví dụ · T3 N
 - Bôi đen chữ Hán trong bài, hoặc bấm giữ chữ trên thẻ từ / nút đáp án (chạm nhanh vẫn lật thẻ, chọn đáp án) → khung tra từ: pinyin, nút đọc, nghĩa (ưu tiên nghĩa trong bài, rồi CVDICT), 1–2 câu ví dụ
   tự lấy từ các bài trên web, cụm hay đi kèm
   (từ vựng mới của bài mới: thêm 2–3 cụm vào dict/cum-tu.json).
+  Từ nào trong bài chưa có câu ví dụ thì soạn 1–2 câu vào "ex" của từ đó trong dict/cum-tu.json.
 
 ## Kiểm tra trước khi push
 
