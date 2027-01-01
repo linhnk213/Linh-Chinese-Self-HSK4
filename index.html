@@ -940,7 +940,7 @@ let COLD=true,SCR=null,RN=0,HOLD=0,pt;
 async function route(){posSave();SCR=null;HOLD=0;const n=++RN,cold=COLD;COLD=false;await draw();if(n!==RN)return;
  const s=$('.hhero')?'home':location.hash.slice(1),f=PEND;PEND=null;store.set('last',s==='home'?'':s);SCR=s;
  const o=store.get('pos',{})[s];if(o&&(cold||CUR))posGo(o,cold,!f);if(f)markIn(f)}
-const posEls=()=>$$('.content *',app).filter(e=>e.tagName!=='MARK');
+const posEls=()=>$$('.content *',app).filter(e=>e.tagName!=='MARK'&&!e.parentElement.matches('.built'));
 const posTxt=e=>e.tagName+e.textContent.replace(/\s+/g,'').slice(0,24);
 /* đi dần vào phần tử khối nhỏ nhất nằm ngay dưới thanh mục */
 function posTop(){const ln=offTop();let e=$('.content',app);if(!e||e.getBoundingClientRect().top>=ln)return null;
@@ -955,8 +955,9 @@ function posSave(){clearTimeout(pt);if(!SCR||HOLD)return;const o={y:Math.max(0,M
   o.gr=idx('.gram',e=>e.classList.contains('on'));o.wc=idx('.wchip',e=>e.classList.contains('on'));o.mm=idx('.mth',e=>e.getAttribute('aria-expanded')==='true');
   o.tx=vals('[data-txsel]',e=>e.value);o.tg=['pyb','trb'].filter(i=>{const b=document.getElementById(i);return b&&b.hidden});
   o.an=idx('.ans',e=>!e.hidden);o.oa=$('#openall').checked;o.fc=idx('.fc',e=>e.classList.contains('on'));
-  o.op=vals('.opt',has('ok','no'));o.ch=vals('.ch',has('sel','ok','bad'));o.it=vals('.it',has('ok','bad'));o.se=vals('.it select',e=>e.value);
-  o.tk=idx('.tk',e=>e.disabled);o.bu=vals('.built',e=>e.textContent);o.mk=vals('.it .mark,.score',e=>e.textContent);
+  o.fi=$$('.fill',app).map(f=>({ok:f.classList.contains('done'),q:$$('.q',f).map(q=>q.dataset.t==='sort'?[...$('.built',q).children].map(x=>x.textContent):fillVal(q))}));
+  o.wr=vals('.it .wr',e=>e.value);o.wk=vals('.it .wr,.it .mark',has('ok','cmp'));o.ch=vals('.ch',has('sel','ok','bad'));o.it=vals('.it',has('ok','bad'));o.se=vals('.it select',e=>e.value);
+  o.tk=idx('.it .tk',e=>e.disabled);o.bu=vals('.it .built',e=>e.textContent);o.mk=vals('.it .mark,.score',e=>e.textContent);
   if(D&&!$('#deck').hidden&&D.i<D.arr.length)o.dk={s:D.set,w:D.arr.map(c=>c.w),i:D.i,on:!!$('#dkcard .fc.on')}}
  const all=store.get('pos',{});all[SCR]=o;store.set('pos',all)}
 function posGo(o,full,scroll){if(!CUR){settle(()=>window.scrollTo({top:o.y,behavior:'instant'}));return}
@@ -968,11 +969,12 @@ function posGo(o,full,scroll){if(!CUR){settle(()=>window.scrollTo({top:o.y,behav
   $$('.mm.tree',app).forEach(m=>{if($$('.mth',m).every(b=>!b.nextElementSibling.hidden))$('.mta',m).textContent='Thu gọn'});
   put('[data-txsel]',o.tx,(e,v)=>{e.value=v;e.onchange()});
   (o.tg||[]).forEach(i=>{const b=$(`[data-tg="${i}"]`,app);if(b)b.click()})}
- if(same&&full){$('#openall').checked=!!o.oa;at('.ans',o.an,a=>{a.hidden=false;const s=a.previousElementSibling;if(s&&s.matches('.show'))s.textContent='Ẩn đáp án'});
+ if(same&&full){$$('.fill',app).forEach((f,i)=>{const s=(o.fi||[])[i];if(s)fillPut(f,s)});
+  $('#openall').checked=!!o.oa;$$('.ans',app).forEach((a,i)=>{const s=a.previousElementSibling;a.hidden=!(o.an||[]).includes(i);if(s&&s.matches('.show'))s.textContent=a.hidden?'Xem đáp án':'Ẩn đáp án'});
   at('.fc',o.fc,e=>e.classList.add('on'));
   const cls=(e,v)=>e.classList.add(...v.split(' ')),tx=(e,v)=>{e.textContent=v};
-  put('.opt',o.op,cls);put('.it',o.it,cls);put('.ch',o.ch,(e,v)=>{cls(e,v);if(e.classList.contains('sel'))e.closest('.it').dataset.v=e.textContent});
-  put('.it select',o.se,(e,v)=>{e.value=v});at('.tk',o.tk,e=>{e.disabled=true});put('.built',o.bu,tx);put('.it .mark,.score',o.mk,tx)}
+  put('.it .wr',o.wr,(e,v)=>{e.value=v});put('.it .wr,.it .mark',o.wk,cls);put('.it',o.it,cls);put('.ch',o.ch,(e,v)=>{cls(e,v);if(e.classList.contains('sel'))e.closest('.it').dataset.v=e.textContent});
+  put('.it select',o.se,(e,v)=>{e.value=v});at('.it .tk',o.tk,e=>{e.disabled=true});put('.it .built',o.bu,tx);put('.it .mark,.score',o.mk,tx)}
  if(full&&o.dk){const arr=o.dk.w.map(w=>setOf(o.dk.s).find(c=>c.w===w)).filter(Boolean);
   if(arr.length===o.dk.w.length){D={arr,i:o.dk.i,set:o.dk.s};$('#deck').hidden=false;showDeck();if(o.dk.on)$('#dkcard .fc').classList.add('on')}}
  fitCards(app);if(!scroll)return;
@@ -986,13 +988,20 @@ function posGo(o,full,scroll){if(!CUR){settle(()=>window.scrollTo({top:o.y,behav
 function settle(go){go();const h=HOLD={},again=()=>{if(HOLD===h)go()};[120,400,1000,2000].forEach(t=>setTimeout(again,t));
  if(document.fonts&&document.fonts.addEventListener){document.fonts.addEventListener('loadingdone',again);setTimeout(()=>document.fonts.removeEventListener('loadingdone',again),4000)}
  setTimeout(()=>{if(HOLD===h){go();HOLD=0}},4000)}
+/* điền lại bài giáo trình làm dở; phần đã chấm thì chấm lại để có đủ màu và lời nhận xét */
+function fillPut(f,s){let any=false;$$('.q',f).forEach((q,i)=>{const t=q.dataset.t,v=s.q[i];if(!v||!v.length)return;any=true;
+  if(t==='pick'){const x=$(`.opt[data-j="${v}"]`,q);if(x)fillPick(f,x)}
+  else if(t==='ord'){q._v=[...v];ordShow(q)}
+  else if(t==='sort')v.forEach(w=>{const k=$$('.tk',q).find(x=>!x.disabled&&x.textContent===w);if(k)fillClick(f,k)})
+  else $('.wr',q).value=v});
+ if(s.ok)fillCheck(f);else if(any)fillCount(f)}
 function showPane(id){const p=document.getElementById(id);if(!p||!p.hidden)return;const sb=p.parentElement;
  $$(':scope>.pane',sb).forEach(x=>{x.hidden=x!==p});$$('[data-pane]',sb).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===id))}
 function openGram(g){g.classList.add('on');$('.gth',g).setAttribute('aria-expanded','true');$('.gb',g).hidden=false}
 function openWord(c){c.classList.add('on');c.setAttribute('aria-expanded','true');c.nextElementSibling.hidden=false}
 const posSoon=()=>{clearTimeout(pt);pt=setTimeout(posSave,250)};
 ['pointerdown','touchstart','wheel','keydown'].forEach(n=>addEventListener(n,()=>{HOLD=0},{capture:true,passive:true}));
-addEventListener('scroll',posSoon,{passive:true});['click','change'].forEach(n=>document.addEventListener(n,posSoon,true));
+addEventListener('scroll',posSoon,{passive:true});['click','change','input'].forEach(n=>document.addEventListener(n,posSoon,true));
 /* iPhone hay tắt trang mà không báo pagehide nên ghi cả khi trang vừa bị ẩn */
 addEventListener('pagehide',posSave);document.addEventListener('visibilitychange',()=>{if(document.hidden)posSave()});
 try{history.scrollRestoration='manual'}catch(e){}
