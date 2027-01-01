@@ -922,13 +922,79 @@ function gtBook(b){
  bindOpen();window.scrollTo(0,0)}
 const hashOf=k=>{const [t,id]=k.split(':');return t==='nc'?'bai-'+id:'gt-'+id};
 function bindOpen(){$$('[data-open]').forEach(b=>b.onclick=()=>{location.hash=hashOf(b.dataset.open)})}
-async function route(){clearMarks();const h=location.hash.slice(1)||'home';try{speechSynthesis.cancel()}catch(e){}
+async function draw(){clearMarks();const h=location.hash.slice(1)||'home';try{speechSynthesis.cancel()}catch(e){}
  app.removeEventListener('click',onClick);let m;
  if((m=h.match(/^bai-(\d\d-\d\d)$/))&&INDEX.some(l=>l.id===m[1])){app.innerHTML='<div class="load">Đang mở bài…</div>';CUR=await load('nc:'+m[1]);CUR.__id=CUR.id;ncLesson(CUR)}
- else if((m=h.match(/^gt-(\w+)-(\d+)$/))){const book=TB.books.find(b=>b.key===m[1]);if(!book||!book.lessons.some(l=>l.id===+m[2]))return home();app.innerHTML='<div class="load">Đang mở bài…</div>';CUR=await load('gt:'+m[1]+'-'+m[2]);CUR.__id='gt-'+m[1]+'-'+m[2];gtLesson(CUR,book)}
+ else if((m=h.match(/^gt-(\w+)-(\d+)$/))){const book=TB.books.find(b=>b.key===m[1]);if(!book||!book.lessons.some(l=>l.id===+m[2])){CUR=null;return home()}app.innerHTML='<div class="load">Đang mở bài…</div>';CUR=await load('gt:'+m[1]+'-'+m[2]);CUR.__id='gt-'+m[1]+'-'+m[2];gtLesson(CUR,book)}
  else if((m=h.match(/^gt-(\w+)$/))&&TB.books.some(b=>b.key===m[1])){CUR=null;gtBook(TB.books.find(b=>b.key===m[1]));return}
- else{CUR=null;if(h==='nc')ncList();else if(h==='gt')gtList();else home();return}
- if(PEND){const p=PEND;PEND=null;markIn(p)}}
+ else{CUR=null;if(h==='nc')ncList();else if(h==='gt')gtList();else home()}}
+/* ---------- ghi nhớ chỗ đang học ----------
+   lcs:last = màn đang mở (hash); lcs:pos = chỗ đang xem của từng màn.
+   Trong bài: nhớ phần tử đầu tiên dưới thanh mục và độ lệch của nó (không chỉ số pixel), kèm những gì đang mở.
+   Mở lại trang thì khôi phục hết; chọn bài từ danh sách thì chỉ về chỗ cũ, đáp án và bài làm để trống. */
+const LASTRE=/^(nc|gt|bai-\d\d-\d\d|gt-\w+(-\d+)?)$/;
+let COLD=true,SCR=null,RN=0,HOLD=0,pt;
+async function route(){posSave();SCR=null;HOLD=0;const n=++RN,cold=COLD;COLD=false;await draw();if(n!==RN)return;
+ const s=$('.hhero')?'home':location.hash.slice(1),f=PEND;PEND=null;store.set('last',s==='home'?'':s);SCR=s;
+ const o=store.get('pos',{})[s];if(o&&(cold||CUR))posGo(o,cold,!f);if(f)markIn(f)}
+const posEls=()=>$$('.content *',app).filter(e=>e.tagName!=='MARK');
+const posTxt=e=>e.tagName+e.textContent.replace(/\s+/g,'').slice(0,24);
+/* đi dần vào phần tử khối nhỏ nhất nằm ngay dưới thanh mục */
+function posTop(){const ln=offTop();let e=$('.content',app);if(!e||e.getBoundingClientRect().top>=ln)return null;
+ for(;;){const c=[...e.children].find(x=>{const r=x.getBoundingClientRect();return r.height>0&&r.bottom>ln+8&&!x.matches('.psw,.spk,mark')});
+  if(!c||e.matches('.fc,svg')||/^(inline|contents)/.test(getComputedStyle(c).display)&&!c.matches('button'))return e.matches('.content')?null:e;e=c}}
+const idx=(s,f)=>$$(s,app).map((e,i)=>f(e)?i:-1).filter(i=>i>=0),at=(s,a,f)=>{const l=$$(s,app);(a||[]).forEach(i=>l[i]&&f(l[i]))};
+const vals=(s,f)=>$$(s,app).map((e,i)=>[i,f(e)]).filter(x=>x[1]),put=(s,a,f)=>{const l=$$(s,app);(a||[]).forEach(([i,v])=>l[i]&&f(l[i],v))};
+const has=(...c)=>e=>c.filter(x=>e.classList.contains(x)).join(' ');
+function posSave(){clearTimeout(pt);if(!SCR||HOLD)return;const o={y:Math.max(0,Math.round(scrollY))};
+ if(CUR&&$('.content',app)){const els=posEls(),a=posTop();o.n=els.length;if(a){o.i=els.indexOf(a);o.t=posTxt(a);o.d=Math.round(a.getBoundingClientRect().top-offTop())}
+  o.cl=$$('section.closed',app).map(s=>s.id);o.pn=$$('.pane:not([hidden])',app).map(p=>p.id);
+  o.gr=idx('.gram',e=>e.classList.contains('on'));o.wc=idx('.wchip',e=>e.classList.contains('on'));o.mm=idx('.mth',e=>e.getAttribute('aria-expanded')==='true');
+  o.tx=vals('[data-txsel]',e=>e.value);o.tg=['pyb','trb'].filter(i=>{const b=document.getElementById(i);return b&&b.hidden});
+  o.an=idx('.ans',e=>!e.hidden);o.oa=$('#openall').checked;o.fc=idx('.fc',e=>e.classList.contains('on'));
+  o.op=vals('.opt',has('ok','no'));o.ch=vals('.ch',has('sel','ok','bad'));o.it=vals('.it',has('ok','bad'));o.se=vals('.it select',e=>e.value);
+  o.tk=idx('.tk',e=>e.disabled);o.bu=vals('.built',e=>e.textContent);o.mk=vals('.it .mark,.score',e=>e.textContent);
+  if(D&&!$('#deck').hidden&&D.i<D.arr.length)o.dk={s:D.set,w:D.arr.map(c=>c.w),i:D.i,on:!!$('#dkcard .fc.on')}}
+ const all=store.get('pos',{});all[SCR]=o;store.set('pos',all)}
+function posGo(o,full,scroll){if(!CUR){settle(()=>window.scrollTo({top:o.y,behavior:'instant'}));return}
+ const els=posEls(),same=els.length===o.n;
+ (o.cl||[]).forEach(i=>{const s=document.getElementById(i);if(s)setClosed(s,true)});
+ (o.pn||[]).forEach(showPane);
+ if(same){at('.gram',o.gr,openGram);at('.wchip',o.wc,openWord);
+  at('.mth',o.mm,b=>{b.setAttribute('aria-expanded','true');b.nextElementSibling.hidden=false});
+  $$('.mm.tree',app).forEach(m=>{if($$('.mth',m).every(b=>!b.nextElementSibling.hidden))$('.mta',m).textContent='Thu gọn'});
+  put('[data-txsel]',o.tx,(e,v)=>{e.value=v;e.onchange()});
+  (o.tg||[]).forEach(i=>{const b=$(`[data-tg="${i}"]`,app);if(b)b.click()})}
+ if(same&&full){$('#openall').checked=!!o.oa;at('.ans',o.an,a=>{a.hidden=false;const s=a.previousElementSibling;if(s&&s.matches('.show'))s.textContent='Ẩn đáp án'});
+  at('.fc',o.fc,e=>e.classList.add('on'));
+  const cls=(e,v)=>e.classList.add(...v.split(' ')),tx=(e,v)=>{e.textContent=v};
+  put('.opt',o.op,cls);put('.it',o.it,cls);put('.ch',o.ch,(e,v)=>{cls(e,v);if(e.classList.contains('sel'))e.closest('.it').dataset.v=e.textContent});
+  put('.it select',o.se,(e,v)=>{e.value=v});at('.tk',o.tk,e=>{e.disabled=true});put('.built',o.bu,tx);put('.it .mark,.score',o.mk,tx)}
+ if(full&&o.dk){const arr=o.dk.w.map(w=>setOf(o.dk.s).find(c=>c.w===w)).filter(Boolean);
+  if(arr.length===o.dk.w.length){D={arr,i:o.dk.i,set:o.dk.s};$('#deck').hidden=false;showDeck();if(o.dk.on)$('#dkcard .fc').classList.add('on')}}
+ fitCards(app);if(!scroll)return;
+ /* bài đã sửa nội dung: tìm lại đúng đoạn theo chữ, lấy đoạn gần chỗ cũ nhất */
+ let e=null,d=o.d;if(o.i!==undefined){e=els[o.i];if(!e||posTxt(e)!==o.t){const far=x=>{const k=els.indexOf(x)-o.i;return Math.min(Math.abs(k),Math.abs(k-els.length+o.n))};e=els.filter(x=>posTxt(x)===o.t).sort((a,b)=>far(a)-far(b))[0]}}
+ if(e){const g=e.closest('.gram'),w=e.closest('.word');if(g&&e.closest('.gb[hidden]'))openGram(g);if(w&&w.hidden)openWord(w.previousElementSibling);
+  while(e&&!e.getBoundingClientRect().height){e=e.parentElement;d=0}}
+ settle(()=>window.scrollTo({top:e?scrollY+e.getBoundingClientRect().top-offTop()-d:o.y,behavior:'instant'}));
+ const s=e&&e.closest('section');if(s)setCur(s.id)}
+/* chữ Hán tải xong làm trang dàn lại: căn lại tới khi chạm vào màn hình; lúc này chưa ghi đè chỗ cũ */
+function settle(go){go();const h=HOLD={},again=()=>{if(HOLD===h)go()};[120,400,1000,2000].forEach(t=>setTimeout(again,t));
+ if(document.fonts&&document.fonts.addEventListener){document.fonts.addEventListener('loadingdone',again);setTimeout(()=>document.fonts.removeEventListener('loadingdone',again),4000)}
+ setTimeout(()=>{if(HOLD===h){go();HOLD=0}},4000)}
+function showPane(id){const p=document.getElementById(id);if(!p||!p.hidden)return;const sb=p.parentElement;
+ $$(':scope>.pane',sb).forEach(x=>{x.hidden=x!==p});$$('[data-pane]',sb).forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===id))}
+function openGram(g){g.classList.add('on');$('.gth',g).setAttribute('aria-expanded','true');$('.gb',g).hidden=false}
+function openWord(c){c.classList.add('on');c.setAttribute('aria-expanded','true');c.nextElementSibling.hidden=false}
+const posSoon=()=>{clearTimeout(pt);pt=setTimeout(posSave,250)};
+['pointerdown','touchstart','wheel','keydown'].forEach(n=>addEventListener(n,()=>{HOLD=0},{capture:true,passive:true}));
+addEventListener('scroll',posSoon,{passive:true});['click','change'].forEach(n=>document.addEventListener(n,posSoon,true));
+/* iPhone hay tắt trang mà không báo pagehide nên ghi cả khi trang vừa bị ẩn */
+addEventListener('pagehide',posSave);document.addEventListener('visibilitychange',()=>{if(document.hidden)posSave()});
+try{history.scrollRestoration='manual'}catch(e){}
+/* mở trang không kèm # thì vào thẳng màn đang học dở; bấm Quay lại sẽ về trang chủ */
+function start(){const last=store.get('last','');if(!location.hash&&LASTRE.test(last)){try{history.pushState('',document.title,'#'+last)}catch(e){location.hash=last;return}}route()}
 /* search: không phân biệt dấu (pinyin không dấu vẫn tìm được) */
 const fold=s=>[...s].map(c=>c.normalize('NFD')[0].toLowerCase().replace('đ','d')).join('').replace(/[\s\-'’]/g,'');
 function fx(s){const f=[],p=[];for(let i=0;i<s.length;i++){const c=s[i];if(/[\s\-'’]/.test(c))continue;f.push(c.normalize('NFD')[0].toLowerCase().replace('đ','d'));p.push(i)}return{f:f.join(''),p}}
@@ -1070,7 +1136,7 @@ let PD=null;addEventListener('pointerdown',e=>{PD=[e.clientX,e.clientY]},{passiv
 addEventListener('pointerup',e=>{if(HELD||lk.hidden||!PD||lk.contains(e.target)||Math.hypot(e.clientX-PD[0],e.clientY-PD[1])>10)return;setTimeout(()=>{if(getSelection().isCollapsed)lkHide()},60)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!lk.hidden)lkHide()});addEventListener('resize',lkPlace);addEventListener('hashchange',lkHide);
 addEventListener('hashchange',route);
-Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;route()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});
+Promise.all([getJSON('lessons/index.json'),getJSON('textbook/index.json').catch(()=>({books:[]}))]).then(([a,b])=>{INDEX=a;TB=b;start()}).catch(()=>{app.innerHTML='<div class="load">Không tải được danh sách bài. Hãy tải lại trang.</div>'});
 }
 </script>
 </body>
