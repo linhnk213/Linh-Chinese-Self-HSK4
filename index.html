@@ -919,7 +919,7 @@ function lkHide(){LKN++;lkMark(null);lk.hidden=true;lk.innerHTML='';LKR=null}
 let ctxAll='';
 const lkChips=(chips,w)=>chips.length>1?`<div class="lkc">${chips.map(c=>`<button type="button" data-lk="${c}"${c===w?' class="cur"':''}>${c===ctxAll?'Cả cụm':c}</button>`).join('')}</div>`:'';
 const lkSet=(w,h)=>{lk.innerHTML=`${LKW(w)}<div class="lkb">${h}</div><button type="button" class="lkx" aria-label="Đóng">✕</button>`;lk.hidden=false;$('.lkx',lk).onclick=()=>{getSelection().removeAllRanges();lkHide()}};
-const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)</div>`;
+const LKF=`<div class="lks">Từ điển: <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (CC BY-SA 4.0)<br>Câu ví dụ: CPED, CRECIL, KdConv, Tatoeba (CC BY 2.0)</div>`;
 const LKW=w=>`<div class="lkw${w.length>6?' long':''}">${w}</div>`,LKP=t=>`<button type="button" class="lkp" data-say aria-label="Nghe đọc">${t?`<span>${esc(t)}</span>`:'<span>Nghe đọc</span>'}${SPK}</button>`;
 const LKTY={v:'động từ',n:'danh từ',adj:'tính từ',adv:'phó từ',conj:'liên từ',prep:'giới từ',pron:'đại từ',int:'thán từ',m:'lượng từ',part:'trợ từ'};
 const lkType=t=>t.replace(/ · bổ sung/,'').replace(/\b(adj|adv|conj|prep|pron|int|part|v|n|m)\./g,(a,k)=>LKTY[k]).replace(/\bidiom\b/,'thành ngữ').replace(/\s*\/\s*/g,' / ');
